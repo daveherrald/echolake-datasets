@@ -1,0 +1,38 @@
+title: Windows Installer Package Downloaded over Plain HTTP
+id: 8e2d4f61-5b7c-4a93-b1e6-0c9a3d7f5e21
+status: experimental
+description: |
+  Detects a successful download of a Windows Installer package over clear-text HTTP. Vendors
+  serve installers over HTTPS from their own download hosts, so a plain-HTTP installer from an
+  unfamiliar host is worth a look at who fetched it and where the link came from. In this
+  dataset an engineering workstation pulls a CAD plug-in installer twice from a host named
+  after the vendor but not owned by it.
+references:
+  - https://github.com/daveherrald/echolake-datasets/tree/main/datasets/kelsonite/kelsonite-cad-plugin-installer
+author: Dave Herrald
+date: 2026-11-05
+modified: 2026-11-06
+logsource:
+  category: proxy
+detection:
+  selection:
+    cs-method: 'GET'
+    c-uri|startswith: 'http://'
+    c-uri-extension: 'msi'
+    sc-status: 200
+  condition: selection
+fields:
+  - c-ip
+  - cs-username
+  - cs-host
+  - c-uri
+  - sc-bytes
+falsepositives:
+  - Internal software repositories that still serve packages over HTTP.
+  - Vendors that publish installers over HTTP from their own domains.
+level: medium
+tags:
+  - attack.execution
+  - attack.t1204.002
+  - attack.resource-development
+  - attack.t1583.001

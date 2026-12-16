@@ -1,0 +1,225 @@
+manifest_version: "1.0.0"
+metadata:
+  name: kelsonite-remittance-change-invoice
+  version: 1.0.0
+  description: >-
+    One working week of web proxy and mail transaction telemetry from Kelsonite Components, a
+    fictional 180-person precision-components manufacturer, with one case inside ordinary background.
+    On Monday a tooling supplier sends an invoice from its own mail server. On Wednesday afternoon a
+    follow-up in the same thread announces that the supplier's receivables have moved to an outside
+    firm and that the remittance account has changed; it arrives through that firm's relay with six
+    Received hops, an SPF soft fail, no DKIM, and a Reply-To off the supplier's domain. Every signal
+    has an innocent reading and together they are what payment-diversion fraud looks like, so the case
+    is inconclusive by design. Two replay sources, 46719 Squid access-log lines and 2004 Office 365
+    message trace rows, 2026-10-19 to 2026-10-23 UTC, plus four raw message samples including the
+    follow-up with full headers, a staff roster, and canned OSINT lookups. Everything is synthetic;
+    external addresses are RFC 5737 documentation space. One of five Kelsonite datasets that share
+    the same background week.
+  author: Dave Herrald
+  created: '2026-11-06'
+  license: CC0-1.0
+  tags:
+  - proxy
+  - squid
+  - web
+  - email
+  - o365
+  - message-trace
+  - email-headers
+  - payment-diversion
+  - inconclusive
+  - synthetic
+  - investigation-practice
+  - echolake
+  timestamp_range:
+    earliest: '2026-10-19T00:06:00Z'
+    latest: '2026-10-23T23:51:00Z'
+    field: event time per source (see files)
+  references:
+  - samples/mail/README.md
+  - osint/README.md
+  - environment/README.md
+  - ../README.md
+  - ../generator/generate.py
+files:
+  bundled: []
+  references:
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-remittance-change-invoice/1.0.0/squid_access.log.gz
+    description: >-
+      Squid native access log from KC-PRX01 (10.40.10.8:3128), the web egress for 23 workstations and
+      4 servers, with Kerberos user names on workstation requests. Epoch timestamp at line start, one
+      request per line. No case event is in the proxy log; it is the week's background, here for
+      baseline and prevalence questions and so that the absence of any visit to the relay's domain
+      can be established.
+    format: text
+    schema: raw
+    sourcetype: 'squid:access'
+    event_count: 46719
+    log_source: {vendor: Squid, product: Squid Proxy, category: proxy}
+    checksum: sha256:b91de4dea1672417a2dfb74fd8870fdcb734559252965a463949086e0b659e4f
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-remittance-change-invoice/1.0.0/o365_message_trace.csv.gz
+    description: >-
+      Office 365 message trace export for the kelsonite.com tenant, one row per recipient, header row
+      first. The timestamp and Received columns are ISO 8601 UTC. FromIP is populated on inbound rows,
+      ToIP on outbound rows, neither on internal rows. Distribution-list sends appear as one Expanded
+      row plus one Delivered row per member. Monday 2026-10-19 15:48 UTC holds the original invoice
+      from the supplier's own server and Wednesday 2026-10-21 20:02 UTC the relayed follow-up.
+    format: csv
+    schema: raw
+    sourcetype: 'o365:reporting:messagetrace'
+    event_count: 2004
+    log_source: {vendor: Microsoft, product: Exchange Online message trace, category: email}
+    checksum: sha256:8b6c6e2bfe30e21758cd71bc651d710b0a842b8f20884fb591b71c596593fed7
+defaults:
+  echo:
+    delta_factor: 1.0
+    base_time: earliest
+    target_time: now
+    prevent_future: true
+  schema: raw
+environment:
+  collection:
+    method: synthetic
+    collector: ../generator/generate.py
+    notes: >-
+      Every record was produced by the deterministic generator in ../generator/ (version 2.0.0) with
+      seed 20261022. The background week is shared with the other Kelsonite datasets; this dataset adds
+      the two invoice messages and nothing else.
+  network:
+    capture_type: proxy-log
+    capture_point: KC-PRX01, web egress for 10.40.0.0/16
+    proxy: {type: squid, host: KC-PRX01, port: 3128}
+    notes: >-
+      Active Directory integrated Squid, so the user field is populated for workstation requests and
+      empty for servers. Policy denies the streaming, webmail, social, personal-storage, adware, and
+      newly-seen categories.
+  cloud:
+    provider: Microsoft 365
+    notes: >-
+      Exchange Online tenant for kelsonite.com with a DMARC reject policy on the domain. The supplier's
+      domain publishes a DMARC policy of none, which is why a soft-failing relayed message is still delivered.
+  versions: {generator: '2.0.0', python: '3.12'}
+entities:
+- id: kelsonite
+  type: identity
+  name: Kelsonite Components
+  identity_class: organization
+  role: organization
+  sectors: [manufacturing]
+  description: >-
+    Fictional precision-components manufacturer, Active Directory domain kelsonite.local, mail domain
+    kelsonite.com on Microsoft 365, about 180 staff, US Central time. Department-coded workstation
+    names and a roster in environment/roster.csv.
+- id: pellstrom
+  type: identity
+  name: Pellstrom Tooling
+  identity_class: organization
+  role: supplier
+  description: >-
+    Tooling supplier since 2004 whose accounts-receivable mailbox sent Monday's invoice from the
+    company's own server. Its SPF record names only that server and its DMARC policy is none.
+  observables: [supplier-sender, supplier-domain, supplier-mta-ip, invoice-original]
+- id: ledgerline
+  type: identity
+  name: Ledgerline Services
+  identity_class: organization
+  role: third-party-relay
+  description: >-
+    Outsourced accounts-receivable firm whose relay carried Wednesday's follow-up and whose domain is
+    in its Reply-To. Its public site lists the supplier as a client since September 2026. Whether the
+    message that came through it was written by the supplier is the question the case cannot settle.
+  observables: [relay-domain, relay-ip, reply-to, invoice-followup, attachment]
+- id: g-oyelaran
+  type: user-account
+  account_login: g.oyelaran
+  account_type: windows-domain
+  role: recipient
+  is_privileged: false
+  description: >-
+    Grace Oyelaran, Accounts Payable Specialist, FIN, reporting to the controller. Sole recipient of
+    both invoice messages and the person who would act on the new remittance details.
+observables:
+- id: invoice-original
+  type: email-message
+  message_id: '<PT-EXCH01-48811-20261019@pellstromtooling.com>'
+  subject: 'Invoice 48811 for PO 2026-7702'
+  date: '2026-10-19T15:48:30Z'
+  is_multipart: true
+  size: 142880
+  description: Monday's legitimate invoice, FromIP 203.0.113.12 (the supplier's own outbound server), Delivered.
+- id: invoice-followup
+  type: email-message
+  message_id: '<CAK3xP9=7d1q@mail.ledgerline-services.com>'
+  subject: 'Invoice 48811 past due, updated remittance details'
+  date: '2026-10-21T20:02:51Z'
+  is_multipart: true
+  size: 96344
+  description: >-
+    Wednesday's follow-up, FromIP 203.0.113.48 (the relay), Delivered. In-Reply-To and References name
+    Monday's message id. Full headers in samples/mail/msg-20261021-pellstromtooling.eml: six Received
+    hops, SPF softfail, DKIM none, DMARC none, compauth fail, SCL 1.
+- id: supplier-sender
+  type: email-addr
+  value: ar@pellstromtooling.com
+  description: From and Return-Path on both messages.
+- id: reply-to
+  type: email-addr
+  value: pellstrom.ar@ledgerline-services.com
+  description: Reply-To on the follow-up only, at the relay's domain; replies would not reach the supplier's own mailbox.
+- id: supplier-domain
+  type: domain-name
+  value: pellstromtooling.com
+  description: Registered 2004, SPF names one address, DMARC policy none.
+- id: relay-domain
+  type: domain-name
+  value: ledgerline-services.com
+  description: Registered 2019, legitimate receivables firm per its own records and the supplier's listing on its site.
+- id: relay-ip
+  type: ipv4-addr
+  value: 203.0.113.48
+  description: FromIP on the follow-up and the first external hop in its headers.
+- id: supplier-mta-ip
+  type: ipv4-addr
+  value: 203.0.113.12
+  description: FromIP on Monday's invoice and the address the supplier's SPF record permits.
+- id: attachment
+  type: file
+  name: Invoice_48811_remit_update.pdf
+  description: PDF attached to the follow-up, described in the body as carrying the new remittance account. The trace does not see it; the sample does.
+- id: rule-remittance-change
+  type: indicator
+  name: Inbound Invoice Message Announcing Changed Remittance Details
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-remittance-change-invoice/rules/sigma/kelsonite_mail_inbound_remittance_change.yml
+  description: Entry-point Sigma rule on the message trace. One match, the follow-up at 20:02:51 UTC on 2026-10-21.
+  indicator_types: [anomalous-activity]
+  confidence: 40
+  first_seen: '2026-10-21T20:02:51Z'
+cases:
+- id: remittance-change-invoice
+  name: Supplier invoice with changed remittance details via an outsourced relay
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-remittance-change-invoice/rules/sigma/kelsonite_mail_inbound_remittance_change.yml
+  disposition: inconclusive
+  benign_explanations:
+  - The supplier publicly moved receivables to Ledgerline Services in September, which explains both the relay path and the Reply-To, and the message continues the real invoice thread from Monday by In-Reply-To.
+  - An SPF soft fail on relayed mail is ordinary when the originating domain's record omits the relay, and DKIM none means the supplier does not sign, not that a signature failed.
+  notes: >-
+    Six Received hops, SPF soft fail, DKIM none, a Reply-To off the sender's domain, a thread that was
+    real on Monday, and a remittance change are each explainable, and together they are what
+    payment-diversion fraud looks like, whether the relay was compromised, the supplier's mailbox was,
+    or nothing was. The dataset deliberately does not settle it. An out-of-band call to the supplier on
+    a known number would.
+provenance:
+  build:
+    host: triton
+    tool: ../generator/generate.py 2.0.0 (Python 3.12, standard library)
+    notes: >-
+      Deterministic generation with seed 20261022. Regenerate with `python3 ../generator/generate.py
+      --dataset kelsonite-remittance-change-invoice` and compare the sha256 values in build.json; gzip
+      members carry a zero mtime, so a rebuild is byte-identical.
+    window_utc: {start: '2026-10-19T00:00:00Z', end: '2026-10-24T00:00:00Z'}
+    campaign_utc: {t0: '2026-10-19T15:48:30Z', t_end: '2026-10-21T20:02:51Z'}
+    seed_detection: rules/sigma/kelsonite_mail_inbound_remittance_change.yml
+  verification:
+    source_counts: {squid_access: 46719, o365_message_trace: 2004}
+    total_events: 48723
+    note: Counts match build.json. Every planted row was diffed against the shared background after generation.

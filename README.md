@@ -11,6 +11,7 @@ Curated security datasets for detection engineering, threat hunting, and securit
 | [datasets/currentis-operation-black-start/](datasets/currentis-operation-black-start/) | 1 | Agentic-AI-to-OT intrusion at a fictional utility, with an IT-to-OT pivot and quiet SCADA pre-positioning (~172K events) |
 | [datasets/cloud-data-exfiltration/](datasets/cloud-data-exfiltration/) | 1 | Leaked SSH key to IMDS credential theft and S3 training-data exfiltration in AWS (~349K events) |
 | [datasets/php2shell/](datasets/php2shell/) | 1 | PHP pre-RINIT multipart exploitation: memory-exhaustion DoS, command execution, and an Apache worker hang (~277 events) |
+| [datasets/kelsonite/](datasets/kelsonite/) | 5 | Single-case investigation datasets at a fictional manufacturer that share one week of Squid proxy and Office 365 message trace background (about 48,700 events each, fully synthetic): a credential phish, a look-alike installer, a benign drawing download, a workbook sent to webmail, and a remittance-change invoice |
 | [CTID micro-emulation](#ctid-micro-emulation) | 4 | CTID micro-emulation datasets: single-technique Windows telemetry from MITRE CTID emulation plans, each published with a quality score (process injection, named pipes, two log-clearing variants) |
 | [datasets/bots/](datasets/bots/) | 8 | Splunk Boss of the SOC competition datasets (v1, v2, v3 + 2026 time-shifted variants) |
 | [datasets/splunk-detections/](datasets/splunk-detections/) | 1,866 | Splunk Security Content detection datasets with sample attack data |
@@ -43,6 +44,26 @@ Telemetry from a lab exploit of the two PHP2SHELL vulnerabilities (CVE-2026-1096
 
 See [datasets/php2shell/README.md](datasets/php2shell/README.md) for full details.
 
+## Kelsonite
+
+[datasets/kelsonite/](datasets/kelsonite/) is a family of five datasets built from one fictional
+precision-components manufacturer and one working week of Squid proxy and Office 365 message trace
+telemetry. The week is generated once and shipped five times, each copy carrying exactly one planted
+case, one entry-point Sigma rule, and one expected disposition: an open-enrollment credential phish
+with a reconnaissance prelude and a reused message id (true-positive, with an attack flow), a CAD
+plug-in installer fetched over plain HTTP from a vendor look-alike (inconclusive), a customer drawing
+package resumed from a shared file-transfer host with a bad reputation (benign-positive), a
+quarter-close workbook sent to personal webmail (inconclusive), and a supplier invoice announcing new
+remittance details through an outsourced relay (inconclusive). The 46,719 proxy lines and 2,002 trace
+rows of background are byte-identical across all five, so two datasets differ only by their case.
+Each ships raw message samples with full headers, a staff roster and host inventory, canned OSINT
+lookups scoped to its case, and the rule's conversions; the shared generator rebuilds every file byte
+for byte. The replay payloads are stored in the public
+[Hugging Face dataset repository](https://huggingface.co/datasets/daveherrald/echolake-kelsonite),
+while GitHub carries the manifests, supporting material, and generator. Each manifest pins a full
+Hugging Face commit and a SHA-256 checksum. Fully synthetic; external addresses are RFC 5737
+documentation space. See the [family README](datasets/kelsonite/README.md).
+
 ## CTID Micro-Emulation
 
 Four single-technique datasets captured by running MITRE Center for Threat-Informed Defense micro emulation plans on an instrumented Windows 11 workstation: [ctid-process_injection](datasets/ctid-process_injection/) (process injection, T1055), [ctid-named_pipes](datasets/ctid-named_pipes/) (named pipe creation and connection), [ctid-log_clearing](datasets/ctid-log_clearing/) (Security log clear, T1070.001), and [ctid-log_clearing_full](datasets/ctid-log_clearing_full/) (Security, System, and Application clears). Each ships a `badactors_quality` block and a `report.html` recording per-step attribution, so you can see which behavioral steps produced telemetry and which were blind to the sensors. A fifth plan, reflective loading, was withdrawn because the capture did not surface the technique's behavior.
@@ -63,7 +84,7 @@ See [datasets/splunk-detections/README.md](datasets/splunk-detections/README.md)
 
 ## License
 
-- **ART, PAWS, Currentis, Cloud Data Exfiltration, php2shell, and CTID datasets:** [CC0 1.0 Universal (Public Domain Dedication)](LICENSE)
+- **ART, PAWS, Currentis, Cloud Data Exfiltration, php2shell, Kelsonite, and CTID datasets:** [CC0 1.0 Universal (Public Domain Dedication)](LICENSE)
 - **BOTS datasets:** [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) by Splunk, Inc.
 - **Splunk detection datasets:** [Apache License 2.0](datasets/splunk-detections/LICENSE) by Splunk, Inc. See [attribution and modifications](datasets/splunk-detections/ATTRIBUTION.md).
 - **MITRE ATT&CK metadata:** [MITRE ATT&CK license](datasets/splunk-detections/MITRE-ATTACK-LICENSE.txt) and required copyright designation.

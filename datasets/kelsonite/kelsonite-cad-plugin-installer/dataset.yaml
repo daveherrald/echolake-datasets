@@ -1,0 +1,229 @@
+manifest_version: "1.0.0"
+metadata:
+  name: kelsonite-cad-plugin-installer
+  version: 1.0.0
+  description: >-
+    One working week of web proxy and mail transaction telemetry from Kelsonite Components, a
+    fictional 180-person precision-components manufacturer, with one case inside ordinary background.
+    On Wednesday afternoon a process engineer reads a CAD forum thread, visits the real vendor's site and
+    licensing portal, then downloads a plug-in installer over plain HTTP from a host named after the
+    vendor but registered three weeks earlier by someone else, and fetches it a second time eight
+    minutes later. The proxy establishes how the host was reached and that the vendor's own download
+    path was not used; whether the installer ran is outside this evidence, so the case is inconclusive
+    by design. Two replay sources, 46725 Squid access-log lines and 2002 Office 365 message trace
+    rows, 2026-10-19 to 2026-10-23 UTC, plus three raw message samples, a staff roster, and canned
+    OSINT lookups. Everything is synthetic; external addresses are RFC 5737 documentation space. One
+    of five Kelsonite datasets that share the same background week.
+  author: Dave Herrald
+  created: '2026-11-06'
+  license: CC0-1.0
+  tags:
+  - proxy
+  - squid
+  - web
+  - email
+  - o365
+  - message-trace
+  - lookalike-domain
+  - software-download
+  - inconclusive
+  - synthetic
+  - investigation-practice
+  - echolake
+  timestamp_range:
+    earliest: '2026-10-19T00:06:00Z'
+    latest: '2026-10-23T23:51:00Z'
+    field: event time per source (see files)
+  references:
+  - samples/mail/README.md
+  - osint/README.md
+  - environment/README.md
+  - ../README.md
+  - ../generator/generate.py
+files:
+  bundled: []
+  references:
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-cad-plugin-installer/1.0.0/squid_access.log.gz
+    description: >-
+      Squid native access log from KC-PRX01 (10.40.10.8:3128), the web egress for 23 workstations and
+      4 servers, with Kerberos user names on workstation requests. Epoch timestamp at line start, one
+      request per line. Wednesday 2026-10-21 19:12 to 19:42 UTC holds the forum visit, the two vendor
+      visits, the look-alike's index page, and the two installer fetches, all from ENG-WS02.
+    format: text
+    schema: raw
+    sourcetype: 'squid:access'
+    event_count: 46725
+    log_source: {vendor: Squid, product: Squid Proxy, category: proxy}
+    checksum: sha256:1da9c2e392128e49731e86ab5de2ce5acaa2200511b6bd1d9100846029be4027
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-cad-plugin-installer/1.0.0/o365_message_trace.csv.gz
+    description: >-
+      Office 365 message trace export for the kelsonite.com tenant, one row per recipient, header row
+      first. The timestamp and Received columns are ISO 8601 UTC. FromIP is populated on inbound rows,
+      ToIP on outbound rows, neither on internal rows. Distribution-list sends appear as one Expanded
+      row plus one Delivered row per member. No case event is in the trace; it is here so that the
+      absence of any message carrying the link can be established.
+    format: csv
+    schema: raw
+    sourcetype: 'o365:reporting:messagetrace'
+    event_count: 2002
+    log_source: {vendor: Microsoft, product: Exchange Online message trace, category: email}
+    checksum: sha256:86d2d843978a0acbaeb1d7fd567ea258ba68bee2fe9ee8ff9b88090e3fa615ff
+defaults:
+  echo:
+    delta_factor: 1.0
+    base_time: earliest
+    target_time: now
+    prevent_future: true
+  schema: raw
+environment:
+  collection:
+    method: synthetic
+    collector: ../generator/generate.py
+    notes: >-
+      Every record was produced by the deterministic generator in ../generator/ (version 2.0.0) with
+      seed 20261022. The background week is shared with the other Kelsonite datasets; this dataset adds
+      the installer sequence and nothing else.
+  network:
+    capture_type: proxy-log
+    capture_point: KC-PRX01, web egress for 10.40.0.0/16
+    proxy: {type: squid, host: KC-PRX01, port: 3128}
+    notes: >-
+      Active Directory integrated Squid, so the user field is populated for workstation requests and
+      empty for servers. Policy denies the streaming, webmail, social, personal-storage, adware, and
+      newly-seen categories. The look-alike was uncategorized all week, so nothing was blocked.
+  cloud:
+    provider: Microsoft 365
+    notes: Exchange Online tenant for kelsonite.com with a DMARC reject policy on the domain.
+  versions: {generator: '2.0.0', python: '3.12'}
+entities:
+- id: kelsonite
+  type: identity
+  name: Kelsonite Components
+  identity_class: organization
+  role: organization
+  sectors: [manufacturing]
+  description: >-
+    Fictional precision-components manufacturer, Active Directory domain kelsonite.local, mail domain
+    kelsonite.com on Microsoft 365, about 180 staff, US Central time. Department-coded workstation
+    names and a roster in environment/roster.csv.
+- id: lookalike-site
+  type: infrastructure
+  name: burrmillcad-updates.com
+  role: suspect-infrastructure
+  infrastructure_types: [unknown]
+  description: >-
+    Host named after the CAD vendor, registered 2026-09-30 by a privacy-shielded registrant through a
+    low-cost registrar at a different hosting provider from the vendor, serving plain HTTP only, with
+    a /plugins/ index listing one installer. Flagged by two reputation vendors as malware on
+    2026-10-24, after the week ends.
+  observables: [lookalike-domain, lookalike-ip, installer-url, installer-file]
+- id: vendor
+  type: identity
+  name: Burrmill Software
+  identity_class: organization
+  role: third-party-vendor
+  description: >-
+    The real CAD vendor, burrmillcad.com, whose site and licensing portal the engineer visited minutes
+    before the download. Official plug-ins are served from downloads.burrmillcad.com over HTTPS.
+  observables: [vendor-domain, vendor-licensing-domain]
+- id: eng-ws02
+  type: infrastructure
+  name: ENG-WS02
+  role: subject-host
+  infrastructure_types: [workstation]
+  description: Process engineer's workstation, 10.40.30.102, which fetched the installer twice.
+  observables: [eng-ws02-ip]
+- id: kc-prx01
+  type: infrastructure
+  name: KC-PRX01
+  role: sensor
+  infrastructure_types: [unknown]
+  description: Squid proxy at 10.40.10.8:3128, the source of the access log.
+  observables: [kc-prx01-ip]
+- id: a-quintero
+  type: user-account
+  account_login: a.quintero
+  account_type: windows-domain
+  role: subject
+  is_privileged: false
+  description: >-
+    Alejandra Quintero, Process Engineer, ENG, reporting to the engineering manager. Fetched the
+    installer at 19:34:07 UTC on 2026-10-21 and again at 19:41:52, mid-afternoon local time.
+observables:
+- id: lookalike-domain
+  type: domain-name
+  value: burrmillcad-updates.com
+  description: Host that served the installer. Registration, hosting, and the plain-HTTP-only service are in osint/lookups.json.
+  first_seen: '2026-10-21T19:33:50Z'
+  last_seen: '2026-10-21T19:41:52Z'
+- id: lookalike-ip
+  type: ipv4-addr
+  value: 198.51.100.212
+  description: Address of the look-alike, at a cloud provider the vendor does not use; appears in the proxy hierarchy field on the index fetch and the first download.
+- id: installer-url
+  type: url
+  value: http://burrmillcad-updates.com/plugins/bm-toolpath-helper-2.4.1.msi
+  description: Fetched at 19:34:07 UTC (TCP_MISS, 6.2 s) and 19:41:52 UTC (TCP_HIT, 312 ms, served from the proxy cache).
+- id: installer-file
+  type: file
+  name: bm-toolpath-helper-2.4.1.msi
+  size: 3407872
+  description: Windows Installer package, 3,407,872 bytes, content type application/x-msi. No hash is available from the proxy log.
+- id: forum-domain
+  type: domain-name
+  value: www.cadtalk-forum.net
+  description: CAD user forum visited at 19:12:30 UTC for nine minutes, the plausible source of the link.
+- id: vendor-domain
+  type: domain-name
+  value: www.burrmillcad.com
+  description: The real vendor's site, visited at 19:20:11 UTC.
+- id: vendor-licensing-domain
+  type: domain-name
+  value: licensing.burrmillcad.com
+  description: The real vendor's licensing portal, visited at 19:27:02 UTC.
+- id: eng-ws02-ip
+  type: ipv4-addr
+  value: 10.40.30.102
+  description: ENG-WS02.
+- id: kc-prx01-ip
+  type: ipv4-addr
+  value: 10.40.10.8
+  description: KC-PRX01, the Squid proxy.
+- id: rule-installer-http
+  type: indicator
+  name: Windows Installer Package Downloaded over Plain HTTP
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-cad-plugin-installer/rules/sigma/kelsonite_proxy_installer_over_plain_http.yml
+  description: Entry-point Sigma rule on the proxy log. Two matches, both from ENG-WS02, the download at 19:34:07 UTC and the cache hit at 19:41:52.
+  indicator_types: [anomalous-activity]
+  confidence: 50
+  first_seen: '2026-10-21T19:34:07Z'
+  last_seen: '2026-10-21T19:41:52Z'
+cases:
+- id: cad-plugin-installer
+  name: CAD plug-in installer from a vendor look-alike
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-cad-plugin-installer/rules/sigma/kelsonite_proxy_installer_over_plain_http.yml
+  disposition: inconclusive
+  benign_explanations:
+  - Engineers install vendor plug-ins from links found on the CAD forum, and the engineer had visited the real vendor site and its licensing portal minutes earlier, so the download looks like the end of an ordinary vendor-support session.
+  - The vendor's own download host serves installers over HTTPS, so the anomaly is the plain-HTTP fetch from a differently owned domain, not the plug-in itself; an engineer following a forum link would not notice the difference.
+  notes: >-
+    The proxy shows the host was reached after a forum thread, the domain was registered 2026-09-30 by
+    a privacy-shielded registrant at a different hosting provider from the vendor, the file was fetched
+    twice, and no message in the trace carries the link. Whether the installer executed, and what it
+    did, needs host telemetry this dataset does not carry. The case is left open on purpose; a later
+    version adding Windows event logs is intended to settle it.
+provenance:
+  build:
+    host: triton
+    tool: ../generator/generate.py 2.0.0 (Python 3.12, standard library)
+    notes: >-
+      Deterministic generation with seed 20261022. Regenerate with `python3 ../generator/generate.py
+      --dataset kelsonite-cad-plugin-installer` and compare the sha256 values in build.json; gzip
+      members carry a zero mtime, so a rebuild is byte-identical.
+    window_utc: {start: '2026-10-19T00:00:00Z', end: '2026-10-24T00:00:00Z'}
+    campaign_utc: {t0: '2026-10-21T19:12:30Z', t_end: '2026-10-21T19:41:52Z'}
+    seed_detection: rules/sigma/kelsonite_proxy_installer_over_plain_http.yml
+  verification:
+    source_counts: {squid_access: 46725, o365_message_trace: 2002}
+    total_events: 48727
+    note: Counts match build.json. Every planted line was diffed against the shared background after generation.

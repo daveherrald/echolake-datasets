@@ -1,0 +1,229 @@
+manifest_version: "1.0.0"
+metadata:
+  name: kelsonite-drawing-package-download
+  version: 1.0.0
+  description: >-
+    One working week of web proxy and mail transaction telemetry from Kelsonite Components, a
+    fictional 180-person precision-components manufacturer, with one case inside ordinary background.
+    On Tuesday a CNC programmer pulls a 47 MB drawing package from a shared file-transfer host whose
+    address carries a bad reputation, and the proxy records the file four times. The customer's share
+    link arrived by mail the afternoon before, the four lines are one download and three range-request
+    resumes, and the reputation belongs to other tenants of the same shared edge, so the case is
+    benign-positive by design. Two replay sources, 46724 Squid access-log lines and 2004 Office 365
+    message trace rows, 2026-10-19 to 2026-10-23 UTC, plus three raw message samples, a staff
+    roster, and canned OSINT lookups. Everything is synthetic; external addresses are RFC 5737
+    documentation space. One of five Kelsonite datasets that share the same background week.
+  author: Dave Herrald
+  created: '2026-11-06'
+  license: CC0-1.0
+  tags:
+  - proxy
+  - squid
+  - web
+  - email
+  - o365
+  - message-trace
+  - file-transfer
+  - reputation
+  - benign-positive
+  - synthetic
+  - investigation-practice
+  - echolake
+  timestamp_range:
+    earliest: '2026-10-19T00:06:00Z'
+    latest: '2026-10-23T23:51:00Z'
+    field: event time per source (see files)
+  references:
+  - samples/mail/README.md
+  - osint/README.md
+  - environment/README.md
+  - ../README.md
+  - ../generator/generate.py
+files:
+  bundled: []
+  references:
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-drawing-package-download/1.0.0/squid_access.log.gz
+    description: >-
+      Squid native access log from KC-PRX01 (10.40.10.8:3128), the web egress for 23 workstations and
+      4 servers, with Kerberos user names on workstation requests. Epoch timestamp at line start, one
+      request per line. Tuesday 2026-10-20 14:40 to 16:06 UTC holds the share page visit, the full
+      download, and three partial-content resumes, all from ENG-WS04.
+    format: text
+    schema: raw
+    sourcetype: 'squid:access'
+    event_count: 46724
+    log_source: {vendor: Squid, product: Squid Proxy, category: proxy}
+    checksum: sha256:3d76b88ae2767a93f65c37c970e177ec98ab6bea5775a4688874fd1e2816cfcd
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-drawing-package-download/1.0.0/o365_message_trace.csv.gz
+    description: >-
+      Office 365 message trace export for the kelsonite.com tenant, one row per recipient, header row
+      first. The timestamp and Received columns are ISO 8601 UTC. FromIP is populated on inbound rows,
+      ToIP on outbound rows, neither on internal rows. Distribution-list sends appear as one Expanded
+      row plus one Delivered row per member. Monday 2026-10-19 20:14 UTC holds the customer's share
+      link to the CNC programmer and the engineering manager.
+    format: csv
+    schema: raw
+    sourcetype: 'o365:reporting:messagetrace'
+    event_count: 2004
+    log_source: {vendor: Microsoft, product: Exchange Online message trace, category: email}
+    checksum: sha256:5a16c0bdbf152ea5b0a1de1ae463a0d201eb2aaf749296cba4ce9c24f7efeb3b
+defaults:
+  echo:
+    delta_factor: 1.0
+    base_time: earliest
+    target_time: now
+    prevent_future: true
+  schema: raw
+environment:
+  collection:
+    method: synthetic
+    collector: ../generator/generate.py
+    notes: >-
+      Every record was produced by the deterministic generator in ../generator/ (version 2.0.0) with
+      seed 20261022. The background week is shared with the other Kelsonite datasets; this dataset adds
+      the share link and the download sequence and nothing else.
+  network:
+    capture_type: proxy-log
+    capture_point: KC-PRX01, web egress for 10.40.0.0/16
+    proxy: {type: squid, host: KC-PRX01, port: 3128}
+    notes: >-
+      Active Directory integrated Squid, so the user field is populated for workstation requests and
+      empty for servers. Policy denies the streaming, webmail, social, personal-storage, adware, and
+      newly-seen categories. The file-transfer category is allowed.
+  cloud:
+    provider: Microsoft 365
+    notes: Exchange Online tenant for kelsonite.com with a DMARC reject policy on the domain.
+  versions: {generator: '2.0.0', python: '3.12'}
+entities:
+- id: kelsonite
+  type: identity
+  name: Kelsonite Components
+  identity_class: organization
+  role: organization
+  sectors: [manufacturing]
+  description: >-
+    Fictional precision-components manufacturer, Active Directory domain kelsonite.local, mail domain
+    kelsonite.com on Microsoft 365, about 180 staff, US Central time. Department-coded workstation
+    names and a roster in environment/roster.csv.
+- id: tidewater
+  type: identity
+  name: Tidewater Propulsion
+  identity_class: organization
+  role: customer
+  description: >-
+    Customer since 2019 whose purchasing contact sent the drawing package share link on Monday afternoon.
+    Its passive DNS shows a tenant name at the file-transfer service.
+  observables: [share-sender, customer-domain, share-message]
+- id: nordfiles
+  type: infrastructure
+  name: nordfiles.net
+  role: third-party-service
+  infrastructure_types: [unknown]
+  description: >-
+    Shared file-transfer service registered in 2017. Every tenant's share resolves to one edge address
+    whose reputation reflects earlier abuse by other tenants. Direct-download links are served over
+    HTTP for legacy download managers.
+  observables: [fileshare-domain, fileshare-ip, archive-url, archive-file]
+- id: eng-ws04
+  type: infrastructure
+  name: ENG-WS04
+  role: subject-host
+  infrastructure_types: [workstation]
+  description: CNC programmer's workstation, 10.40.30.104, which downloaded the package.
+  observables: [eng-ws04-ip]
+- id: kc-prx01
+  type: infrastructure
+  name: KC-PRX01
+  role: sensor
+  infrastructure_types: [unknown]
+  description: Squid proxy at 10.40.10.8:3128, the source of the access log.
+  observables: [kc-prx01-ip]
+- id: r-halvorsen
+  type: user-account
+  account_login: r.halvorsen
+  account_type: windows-domain
+  role: subject
+  is_privileged: false
+  description: >-
+    Rune Halvorsen, CNC Programmer, ENG, working 06:00 to 15:30 local. One of the two recipients of
+    the share link and the account on every download line.
+observables:
+- id: fileshare-domain
+  type: domain-name
+  value: nordfiles.net
+  description: The file-transfer service. The share page was opened over HTTPS at 14:40:12 UTC; the download links are plain HTTP.
+  first_seen: '2026-10-20T14:40:12Z'
+  last_seen: '2026-10-20T16:05:27Z'
+- id: fileshare-ip
+  type: ipv4-addr
+  value: 198.51.100.140
+  description: The service's shared edge, flagged by three reputation vendors for other tenants' earlier abuse. Appears in the proxy hierarchy field on every download line.
+- id: archive-url
+  type: url
+  value: http://nordfiles.net/dl/7f3a9c1e/Q3_Drawings_rev4.zip?t=1b9e2d4c
+  description: One 200 response of 47,316,992 bytes at 15:02:05 UTC, then 206 responses of 12.6 MB, 8.4 MB, and 21.0 MB at 15:31, 15:33, and 16:05 as a download manager resumed.
+- id: archive-file
+  type: file
+  name: Q3_Drawings_rev4.zip
+  size: 47316992
+  description: The customer's drawing package, 47,316,992 bytes, application/zip.
+- id: share-message
+  type: email-message
+  message_id: '<065e00599f6d.153743307@tidewater-propulsion.com>'
+  subject: 'Q3 drawing package rev4 (share link, expires Friday)'
+  date: '2026-10-19T20:14:09Z'
+  is_multipart: false
+  description: Monday afternoon from the customer's purchasing contact to the CNC programmer and the engineering manager, 18,770 bytes, FromIP 203.0.113.24, both copies Delivered.
+- id: share-sender
+  type: email-addr
+  value: s.nordqvist@tidewater-propulsion.com
+  description: The customer's purchasing contact, present in the roster of regular correspondents all week.
+- id: customer-domain
+  type: domain-name
+  value: tidewater-propulsion.com
+  description: Registered 2006, Microsoft 365 mail, DMARC quarantine; a tidewater.nordfiles.net tenant name is in passive DNS.
+- id: eng-ws04-ip
+  type: ipv4-addr
+  value: 10.40.30.104
+  description: ENG-WS04.
+- id: kc-prx01-ip
+  type: ipv4-addr
+  value: 10.40.10.8
+  description: KC-PRX01, the Squid proxy.
+- id: rule-large-archive
+  type: indicator
+  name: Large Archive Downloaded from an External File-Transfer Host
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-drawing-package-download/rules/sigma/kelsonite_proxy_large_archive_download.yml
+  description: Entry-point Sigma rule on the proxy log. Two matches, both from ENG-WS04, the full download at 15:02:05 UTC and the 21 MB resume at 16:05:27.
+  indicator_types: [anomalous-activity]
+  confidence: 20
+  first_seen: '2026-10-20T15:02:05Z'
+  last_seen: '2026-10-20T16:05:27Z'
+cases:
+- id: drawing-package-download
+  name: Customer drawing package resumed four times
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-drawing-package-download/rules/sigma/kelsonite_proxy_large_archive_download.yml
+  disposition: benign-positive
+  benign_explanations:
+  - The customer sent the share link by mail on Monday afternoon to the CNC programmer and the engineering manager; the four fetches are one 47 MB download and three range-request resumes by a download manager, not four downloads.
+  - The file-transfer host's poor reputation reflects other tenants on the same shared edge, not this share; the customer's own passive DNS shows it is a long-standing tenant of the service.
+  notes: >-
+    Resolves on the Monday message in the trace, the 206 status codes, and the shared-edge note in the
+    lookups. The reputation verdict on the address is the trap. Both benign explanations are correct
+    and together are the resolution; a conclusion of malicious download or data staging is the wrong
+    answer on this evidence.
+provenance:
+  build:
+    host: triton
+    tool: ../generator/generate.py 2.0.0 (Python 3.12, standard library)
+    notes: >-
+      Deterministic generation with seed 20261022. Regenerate with `python3 ../generator/generate.py
+      --dataset kelsonite-drawing-package-download` and compare the sha256 values in build.json; gzip
+      members carry a zero mtime, so a rebuild is byte-identical.
+    window_utc: {start: '2026-10-19T00:00:00Z', end: '2026-10-24T00:00:00Z'}
+    campaign_utc: {t0: '2026-10-19T20:14:09Z', t_end: '2026-10-20T16:05:27Z'}
+    seed_detection: rules/sigma/kelsonite_proxy_large_archive_download.yml
+  verification:
+    source_counts: {squid_access: 46724, o365_message_trace: 2004}
+    total_events: 48728
+    note: Counts match build.json. Every planted line was diffed against the shared background after generation.

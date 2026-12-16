@@ -1,0 +1,44 @@
+title: Web Request to a Look-Alike of the Organization's Own Brand
+id: 3c6f1b7e-2a4d-4e8b-9f3a-7d1c5e9b2a40
+status: experimental
+description: |
+  Detects proxy requests to any host whose name contains the organization's brand but is not
+  one of the organization's own domains or sanctioned vendor tenants. Attackers register such
+  names for credential-harvesting pages that imitate internal portals. In this dataset the
+  first match is a finance workstation reaching the enrollment look-alike eleven minutes before
+  the category feed blocks it.
+references:
+  - https://github.com/daveherrald/echolake-datasets/tree/main/datasets/kelsonite/kelsonite-enrollment-phish
+author: Dave Herrald
+date: 2026-11-05
+modified: 2026-11-06
+logsource:
+  category: proxy
+detection:
+  selection:
+    cs-host|contains: 'kelsonite'
+  filter_own:
+    cs-host|endswith:
+      - 'kelsonite.com'
+      - '.kelsonite.com'
+      - 'kelsonite.local'
+      - '.kelsonite.local'
+      - 'kelsonite.sharepoint.com'
+      - 'kelsonite-my.sharepoint.com'
+      - 'kelsonite.onmicrosoft.com'
+      - 'kelsonite.benevera-hr.com'
+  condition: selection and not filter_own
+fields:
+  - c-ip
+  - cs-username
+  - cs-host
+  - c-uri
+  - sc-status
+falsepositives:
+  - A newly sanctioned vendor tenant named after the organization that has not been added to the filter.
+level: high
+tags:
+  - attack.initial-access
+  - attack.t1566.002
+  - attack.credential-access
+  - attack.t1056.003

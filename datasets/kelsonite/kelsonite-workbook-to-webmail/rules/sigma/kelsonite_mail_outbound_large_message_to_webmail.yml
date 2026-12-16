@@ -1,0 +1,45 @@
+title: Large Outbound Message from a Corporate Mailbox to a Personal Webmail Address
+id: b7d1e5a3-9c4f-4b26-a8e2-6f3d0b1c7e94
+status: experimental
+description: |
+  Detects a delivered outbound message larger than 200 KB sent from the organization's domain
+  to a consumer webmail provider. People mail themselves files for convenience, and people also
+  mail themselves files on the way out the door. The message trace shows the size and the
+  recipient, not the content, so the alert resolves through the sender's role, the subject's
+  internal thread, and whatever the sender did next. In this dataset the match is a financial
+  analyst forwarding the quarter-close margin workbook to a personal address during the close.
+references:
+  - https://github.com/daveherrald/echolake-datasets/tree/main/datasets/kelsonite/kelsonite-workbook-to-webmail
+author: Dave Herrald
+date: 2026-11-05
+modified: 2026-11-06
+logsource:
+  product: m365
+  service: messagetrace
+detection:
+  selection:
+    SenderAddress|endswith: '@kelsonite.com'
+    RecipientAddress|endswith:
+      - '@gmail.com'
+      - '@outlook.com'
+      - '@hotmail.com'
+      - '@yahoo.com'
+      - '@icloud.com'
+      - '@proton.me'
+      - '@protonmail.com'
+    Status: 'Delivered'
+    Size|gte: 200000
+  condition: selection
+fields:
+  - SenderAddress
+  - RecipientAddress
+  - Subject
+  - Size
+  - ToIP
+falsepositives:
+  - Staff sending personal documents to their own accounts.
+  - Recruiting and HR correspondence with candidates who use webmail.
+level: low
+tags:
+  - attack.exfiltration
+  - attack.t1048

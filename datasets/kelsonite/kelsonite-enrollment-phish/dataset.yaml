@@ -1,0 +1,463 @@
+manifest_version: "1.0.0"
+metadata:
+  name: kelsonite-enrollment-phish
+  version: 1.0.0
+  description: >-
+    One working week of web proxy and mail transaction telemetry from Kelsonite Components, a
+    fictional 180-person precision-components manufacturer, with one attack chain inside ordinary
+    background: a credential-phishing campaign themed as the company's real open-enrollment week. A
+    reconnaissance message to HR on Tuesday from a look-alike domain, a nine-recipient wave on Thursday
+    at 13:47 UTC from a second look-alike on the same server, one finance workstation submitting
+    credentials eleven minutes before the proxy's category feed blocks the domain, and a second wave
+    on Friday with an HTML attachment that reuses the message id. SPF, DKIM, and DMARC pass for the
+    sender. Two replay sources, 46736 Squid access-log lines and 2019 Office 365 message trace rows,
+    2026-10-19 to 2026-10-23 UTC, plus four raw message samples, a staff roster, and canned OSINT
+    lookups for the invented infrastructure. Everything is synthetic; external addresses are RFC 5737
+    documentation space. One of five Kelsonite datasets that share the same background week.
+  author: Dave Herrald
+  created: '2026-11-06'
+  license: CC0-1.0
+  tags:
+  - proxy
+  - squid
+  - web
+  - email
+  - o365
+  - message-trace
+  - phishing
+  - credential-harvesting
+  - lookalike-domain
+  - synthetic
+  - investigation-practice
+  - echolake
+  mitre_attack:
+    techniques:
+    - {id: T1583.001, name: 'Acquire Infrastructure: Domains', tactics: [resource-development]}
+    - {id: T1583.003, name: 'Acquire Infrastructure: Virtual Private Server', tactics: [resource-development]}
+    - {id: T1585.002, name: 'Establish Accounts: Email Accounts', tactics: [resource-development]}
+    - {id: T1598.003, name: 'Phishing for Information: Spearphishing Link', tactics: [reconnaissance]}
+    - {id: T1566.002, name: 'Phishing: Spearphishing Link', tactics: [initial-access]}
+    - {id: T1566.001, name: 'Phishing: Spearphishing Attachment', tactics: [initial-access]}
+    - {id: T1204.001, name: 'User Execution: Malicious Link', tactics: [execution]}
+    - {id: T1204.002, name: 'User Execution: Malicious File', tactics: [execution]}
+    - {id: T1056.003, name: 'Input Capture: Web Portal Capture', tactics: [collection, credential-access]}
+    tactics: [resource-development, reconnaissance, initial-access, execution, credential-access, collection]
+  timestamp_range:
+    earliest: '2026-10-19T00:06:00Z'
+    latest: '2026-10-23T23:51:00Z'
+    field: event time per source (see files)
+  attack_flow:
+    path: attack_flow.json
+    format: stix-2.1
+    schema_version: "2.0.0"
+    description: S1-S6 open-enrollment credential phish, from infrastructure staging to the second wave
+  references:
+  - samples/mail/README.md
+  - osint/README.md
+  - environment/README.md
+  - ../README.md
+  - ../generator/generate.py
+files:
+  bundled: []
+  references:
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-enrollment-phish/1.0.0/squid_access.log.gz
+    description: >-
+      Squid native access log from KC-PRX01 (10.40.10.8:3128), the web egress for 23 workstations and
+      4 servers, with Kerberos user names on workstation requests. Epoch timestamp at line start, one
+      request per line. Tuesday 2026-10-20 16:03 UTC holds the reconnaissance click; Thursday
+      2026-10-22 13:52 to 14:24 UTC holds the phish page opens, the credential submission, and the
+      denials after the category feed update.
+    format: text
+    schema: raw
+    sourcetype: 'squid:access'
+    event_count: 46736
+    log_source: {vendor: Squid, product: Squid Proxy, category: proxy}
+    checksum: sha256:a74773e2b34f1bfdd3b44fce01f4b92a7152d11dd2605ceb8a26e47fa6a28e8d
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-enrollment-phish/1.0.0/o365_message_trace.csv.gz
+    description: >-
+      Office 365 message trace export for the kelsonite.com tenant, one row per recipient, header row
+      first. The timestamp and Received columns are ISO 8601 UTC. FromIP is populated on inbound rows,
+      ToIP on outbound rows, neither on internal rows. Distribution-list sends appear as one Expanded
+      row plus one Delivered row per member.
+    format: csv
+    schema: raw
+    sourcetype: 'o365:reporting:messagetrace'
+    event_count: 2019
+    log_source: {vendor: Microsoft, product: Exchange Online message trace, category: email}
+    checksum: sha256:54994266efc562b9ec8b487984ee35929064d3721068ec4a2967babe92eee60d
+defaults:
+  echo:
+    delta_factor: 1.0
+    base_time: earliest
+    target_time: now
+    prevent_future: true
+  schema: raw
+environment:
+  collection:
+    method: synthetic
+    collector: ../generator/generate.py
+    notes: >-
+      Every record was produced by the deterministic generator in ../generator/ (version 2.0.0) with
+      seed 20261022. The background week is shared with the other Kelsonite datasets; this dataset adds
+      the enrollment-phish sequence and nothing else.
+      Background traffic follows per-department browsing mixes and work hours in America/Chicago;
+      the planted sequences are authored explicitly in the generator source.
+  network:
+    capture_type: proxy-log
+    capture_point: KC-PRX01, web egress for 10.40.0.0/16
+    proxy: {type: squid, host: KC-PRX01, port: 3128}
+    notes: >-
+      Active Directory integrated Squid, so the user field is populated for workstation requests and
+      empty for servers. Policy denies the streaming, webmail, social, personal-storage, adware, and
+      newly-seen categories. A category feed update landed at 14:05 UTC on 2026-10-22.
+  cloud:
+    provider: Microsoft 365
+    notes: Exchange Online tenant for kelsonite.com with a DMARC reject policy on the domain.
+  versions: {generator: '2.0.0', python: '3.12'}
+entities:
+- id: kelsonite
+  type: identity
+  name: Kelsonite Components
+  identity_class: organization
+  role: victim-organization
+  sectors: [manufacturing]
+  description: >-
+    Fictional precision-components manufacturer, Active Directory domain kelsonite.local, mail domain
+    kelsonite.com on Microsoft 365, about 180 staff, US Central time. Department-coded workstation
+    names (FIN, HR, ENG, OPS, SAL, IT, DEV, EXEC) and a roster in environment/roster.csv.
+- id: phish-operator
+  type: threat-actor
+  name: Enrollment phish operator
+  role: attacker
+  threat_actor_types: [crime-syndicate]
+  description: >-
+    Unattributed operator who registered two look-alike domains on one VPS, sent a reconnaissance
+    message to HR, and ran two phishing waves timed to the company's open-enrollment week.
+- id: phish-site
+  type: infrastructure
+  name: kelsonite-benefits-portal.com
+  role: attacker-infrastructure
+  infrastructure_types: [phishing]
+  description: Credential-harvesting site, mail server, and second-stage host, all on 203.0.113.77.
+  observables: [phish-domain, phish-cdn-domain, phish-ip, phish-sender, phish-reply-to]
+- id: recon-site
+  type: infrastructure
+  name: kc-enrollment-support.com
+  role: attacker-infrastructure
+  infrastructure_types: [reconnaissance]
+  description: Earlier look-alike on the same VPS, used for the Tuesday reconnaissance message.
+  observables: [recon-domain, recon-sender]
+- id: fin-ws03
+  type: infrastructure
+  name: FIN-WS03
+  role: victim-host
+  infrastructure_types: [workstation]
+  description: Senior accountant's workstation, 10.40.20.103, from which credentials were submitted.
+  observables: [fin-ws03-ip]
+- id: fin-ws04
+  type: infrastructure
+  name: FIN-WS04
+  role: victim-host
+  infrastructure_types: [workstation]
+  description: Accounts payable workstation, 10.40.20.104, whose click after the block was denied.
+  observables: [fin-ws04-ip]
+- id: hr-ws01
+  type: infrastructure
+  name: HR-WS01
+  role: victim-host
+  infrastructure_types: [workstation]
+  description: HR manager's workstation, 10.40.20.111, which opened the page for five seconds without submitting.
+  observables: [hr-ws01-ip]
+- id: hr-ws02
+  type: infrastructure
+  name: HR-WS02
+  role: victim-host
+  infrastructure_types: [workstation]
+  description: HR generalist's workstation, 10.40.20.112, which opened the reconnaissance link on Tuesday.
+  observables: [hr-ws02-ip]
+- id: kc-prx01
+  type: infrastructure
+  name: KC-PRX01
+  role: sensor
+  infrastructure_types: [server]
+  description: Squid proxy at 10.40.10.8:3128, the source of the access log and the enforcement point for the category block.
+  observables: [kc-prx01-ip]
+- id: d-abernathy
+  type: user-account
+  account_login: d.abernathy
+  account_type: windows-domain
+  role: victim
+  is_privileged: false
+  description: Dana Abernathy, Senior Accountant, FIN. Submitted credentials to the harvesting page at 13:59:02 UTC.
+- id: g-oyelaran
+  type: user-account
+  account_login: g.oyelaran
+  account_type: windows-domain
+  role: victim
+  is_privileged: false
+  description: Grace Oyelaran, Accounts Payable Specialist, FIN. Clicked after the block.
+- id: m-sandoval
+  type: user-account
+  account_login: m.sandoval
+  account_type: windows-domain
+  role: victim
+  is_privileged: false
+  description: Marisol Sandoval, HR Manager. Received the reconnaissance message and opened the phish page without submitting.
+- id: j-whitcombe
+  type: user-account
+  account_login: j.whitcombe
+  account_type: windows-domain
+  role: victim
+  is_privileged: false
+  description: Jordan Whitcombe, HR Generalist. Opened the reconnaissance link once on Tuesday.
+observables:
+- id: phish-domain
+  type: domain-name
+  value: kelsonite-benefits-portal.com
+  description: Look-alike of the company name registered 2026-10-18, hosting the enrollment credential-harvesting page.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [resource-development, initial-access, credential-access]
+  techniques: [T1583.001, T1566.002, T1056.003]
+  confidence: 95
+  first_seen: '2026-10-22T13:47:01Z'
+  last_seen: '2026-10-23T12:15:33Z'
+- id: phish-cdn-domain
+  type: domain-name
+  value: cdn-assets.kelsonite-benefits-portal.com
+  description: Second-stage host the harvesting page redirects to after the form submit; denied twice in one second at 14:10:33 UTC.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [credential-access]
+  techniques: [T1056.003]
+  confidence: 90
+  first_seen: '2026-10-22T14:10:33Z'
+- id: recon-domain
+  type: domain-name
+  value: kc-enrollment-support.com
+  description: Registered 2026-10-12 on the same VPS; source of the Tuesday message asking HR to confirm its enrollment contact.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [reconnaissance]
+  techniques: [T1598.003]
+  confidence: 85
+  first_seen: '2026-10-20T15:48:02Z'
+- id: phish-ip
+  type: ipv4-addr
+  value: 203.0.113.77
+  description: VPS at Vantrel Hosting behind both attacker domains, their mail server, and the second-stage host. Appears in the proxy hierarchy field on Tuesday and Thursday and as FromIP on three trace rows.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [resource-development]
+  techniques: [T1583.003]
+  confidence: 90
+  first_seen: '2026-10-20T15:48:02Z'
+- id: phish-sender
+  type: email-addr
+  value: hr-enrollment@kelsonite-benefits-portal.com
+  description: Sender of both waves. SPF, DKIM, and DMARC pass because the operator controls the domain.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [initial-access]
+  techniques: [T1566.002]
+  confidence: 95
+  first_seen: '2026-10-22T13:47:01Z'
+- id: recon-sender
+  type: email-addr
+  value: support@kc-enrollment-support.com
+  description: Sender of the Tuesday reconnaissance message.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [reconnaissance]
+  techniques: [T1598.003]
+  confidence: 85
+  first_seen: '2026-10-20T15:48:02Z'
+- id: phish-reply-to
+  type: email-addr
+  value: kelsonite.benefits.desk@gmail.com
+  description: Free-webmail Reply-To on the phish, the mailbox the operator reads.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [resource-development]
+  techniques: [T1585.002]
+  confidence: 80
+- id: phish-message-wave1
+  type: email-message
+  message_id: '<20261022134701.4F2A9B1C@kelsonite-benefits-portal.com>'
+  subject: 'Action required: complete your 2027 benefits enrollment by Friday'
+  date: '2026-10-22T13:47:01Z'
+  is_multipart: false
+  description: Wave one, nine recipients across finance, HR, operations, sales, and the COO. Seven delivered, one quarantined, one filtered as spam.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [initial-access]
+  techniques: [T1566.002]
+  confidence: 95
+- id: phish-message-wave2
+  type: email-message
+  message_id: '<20261022134701.4F2A9B1C@kelsonite-benefits-portal.com>'
+  subject: 'Final notice: benefits enrollment closes today'
+  date: '2026-10-23T12:15:33Z'
+  is_multipart: true
+  description: Wave two, six recipients in engineering, operations, and sales, with an HTML attachment. Reuses wave one's message id, a kit artifact the trace exposes. Full headers in samples/mail/msg-20261023-kelsonite-benefits-portal.eml.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [initial-access]
+  techniques: [T1566.001]
+  confidence: 95
+- id: phish-attachment
+  type: file
+  name: Enrollment_Form_2027.htm
+  description: HTML attachment whose script decodes and opens the harvesting URL.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [initial-access, execution]
+  techniques: [T1566.001, T1204.002]
+  confidence: 90
+- id: phish-url
+  type: url
+  value: https://kelsonite-benefits-portal.com/enroll/confirm
+  description: Landing page in both waves; the form posts credentials back to the same host and then redirects to the second-stage host.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [credential-access]
+  techniques: [T1056.003]
+  confidence: 90
+- id: recon-message
+  type: email-message
+  message_id: '<a7f1e2c9d0b84f6e9a1d@kc-enrollment-support.com>'
+  subject: 'Enrollment platform migration: confirm your HR contact'
+  date: '2026-10-20T15:48:02Z'
+  is_multipart: false
+  description: Tuesday reconnaissance to the two HR mailboxes; one recipient opened the link once at 16:03:41 UTC.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [reconnaissance]
+  techniques: [T1598.003]
+  confidence: 85
+- id: fin-ws03-ip
+  type: ipv4-addr
+  value: 10.40.20.103
+  description: FIN-WS03, the workstation that submitted credentials.
+- id: fin-ws04-ip
+  type: ipv4-addr
+  value: 10.40.20.104
+  description: FIN-WS04, whose clicks after the block were denied.
+- id: hr-ws01-ip
+  type: ipv4-addr
+  value: 10.40.20.111
+  description: HR-WS01, which opened the page without submitting.
+- id: hr-ws02-ip
+  type: ipv4-addr
+  value: 10.40.20.112
+  description: HR-WS02, which opened the reconnaissance link.
+- id: kc-prx01-ip
+  type: ipv4-addr
+  value: 10.40.10.8
+  description: KC-PRX01, the Squid proxy.
+- id: rule-brand-lookalike
+  type: indicator
+  name: Web Request to a Look-Alike of the Organization's Own Brand
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-enrollment-phish/rules/sigma/kelsonite_proxy_brand_lookalike_request.yml
+  description: Entry-point Sigma rule on the proxy log. First match is HR-WS01 at 13:52:10 UTC on 2026-10-22; the credential submission from FIN-WS03 follows at 13:58:41.
+  indicator_types: [malicious-activity]
+  kill_chain_phases: [initial-access, credential-access]
+  techniques: [T1566.002, T1056.003]
+  confidence: 80
+  first_seen: '2026-10-22T13:52:10Z'
+kill_chain:
+- id: S1
+  name: Infrastructure staged
+  description: >-
+    Two look-alike domains registered on 2026-10-12 and 2026-10-18 through a low-cost registrar with a
+    privacy-shielded registrant, both resolving to one VPS, with a mail server, a TLS certificate, and a
+    free-webmail reply address prepared before the week begins.
+  tactic: resource-development
+  techniques: [T1583.001, T1583.003, T1585.002]
+  assets: [phish-site, recon-site, phish-operator]
+  observables: [phish-domain, recon-domain, phish-ip, phish-reply-to]
+  execution_start: '2026-10-12T19:30:02Z'
+  execution_end: '2026-10-21T22:15:00Z'
+  next: [S2]
+- id: S2
+  name: Reconnaissance message to HR
+  description: >-
+    A message from the support address of the first look-alike asks the two HR mailboxes to confirm
+    their enrollment contact. One HR user opens the link once at 16:03 UTC. The same sending address
+    appears again on Thursday as FromIP of the phish.
+  tactic: reconnaissance
+  techniques: [T1598.003]
+  assets: [hr-ws02, j-whitcombe, m-sandoval]
+  observables: [recon-message, recon-sender, recon-domain, hr-ws02-ip]
+  execution_start: '2026-10-20T15:48:02Z'
+  execution_end: '2026-10-20T16:03:41Z'
+  next: [S3]
+- id: S3
+  name: Wave one delivered
+  description: >-
+    Nine recipients in finance, HR, operations, sales, and the executive office receive the enrollment
+    notice at 13:47:01 UTC, two days after HR's real all-staff announcement about open enrollment.
+    Seven are delivered, the COO's copy is quarantined, and one is filtered as spam.
+  tactic: initial-access
+  techniques: [T1566.002]
+  assets: [kelsonite, phish-operator]
+  observables: [phish-message-wave1, phish-sender, phish-url]
+  execution_start: '2026-10-22T13:47:01Z'
+  execution_end: '2026-10-22T13:47:01Z'
+  next: [S4]
+- id: S4
+  name: Link opened and credentials submitted
+  description: >-
+    HR opens and closes the page at 13:52. The senior accountant opens it at 13:58:41, fetches the
+    favicon in clear text, submits the form at 13:59:02, and is redirected toward the second-stage host.
+    The entry rule fires on the first tunnel. The domain is still uncategorized, so every request is allowed.
+  tactic: credential-access
+  techniques: [T1204.001, T1056.003]
+  assets: [fin-ws03, d-abernathy, hr-ws01, m-sandoval, kc-prx01]
+  observables: [phish-url, phish-domain, fin-ws03-ip, hr-ws01-ip, kc-prx01-ip, rule-brand-lookalike]
+  execution_start: '2026-10-22T13:52:10Z'
+  execution_end: '2026-10-22T13:59:31Z'
+  next: [S5]
+- id: S5
+  name: Second stage and later clicks blocked
+  description: >-
+    The proxy's category feed update at 14:05 UTC classifies the registrable domain as phishing. The
+    second-stage host is denied twice at 14:10:33, five retries from the open tab follow over ten
+    minutes, and accounts payable's click at 14:21 is denied over HTTPS and in clear text.
+  tactic: execution
+  techniques: [T1204.001]
+  assets: [fin-ws03, fin-ws04, g-oyelaran, kc-prx01]
+  observables: [phish-cdn-domain, fin-ws04-ip]
+  execution_start: '2026-10-22T14:10:33Z'
+  execution_end: '2026-10-22T14:23:48Z'
+  next: [S6]
+- id: S6
+  name: Wave two with an HTML attachment
+  description: >-
+    Six new recipients in engineering, operations, and sales receive a final-notice variant at
+    12:15:33 UTC on Friday carrying an HTML attachment that opens the same harvesting URL. Four are
+    delivered and two quarantined. The message id is the one used on Thursday.
+  tactic: initial-access
+  techniques: [T1566.001]
+  assets: [kelsonite, phish-operator]
+  observables: [phish-message-wave2, phish-attachment]
+  execution_start: '2026-10-23T12:15:33Z'
+  execution_end: '2026-10-23T12:15:33Z'
+cases:
+- id: enrollment-phish
+  name: Open-enrollment credential phish
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-enrollment-phish/rules/sigma/kelsonite_proxy_brand_lookalike_request.yml
+  disposition: true-positive
+  benign_explanations:
+  - HR's real open enrollment runs the same week through the Benevera vendor tenant, so an enrollment link in the inbox is expected and the theme matches Monday's legitimate all-staff announcement.
+  - The proxy blocked the domain at 14:05 UTC, which reads as "blocked, no impact" unless the earlier allowed tunnels and the favicon fetch at 13:58 are read as the credential submission they are.
+  - SPF, DKIM, and DMARC all pass for the sending domain, because the operator owns it.
+  notes: >-
+    Scope is nine wave-one and six wave-two recipients. One account (d.abernathy) submitted credentials
+    from FIN-WS03 at 13:59:02 UTC. Two others opened the page without submitting (m.sandoval at 13:52,
+    g.oyelaran after the block). The Tuesday reconnaissance message from the same VPS and the reused
+    message id on Friday are the pivots that turn one alert into the campaign. Use of the captured
+    credential is outside this version's telemetry.
+provenance:
+  build:
+    host: triton
+    tool: ../generator/generate.py 2.0.0 (Python 3.12, standard library)
+    notes: >-
+      Deterministic generation with seed 20261022. Regenerate with `python3 ../generator/generate.py
+      --dataset kelsonite-enrollment-phish` and compare the sha256 values in build.json; gzip members
+      carry a zero mtime, so a rebuild is byte-identical.
+    window_utc: {start: '2026-10-19T00:00:00Z', end: '2026-10-24T00:00:00Z'}
+    campaign_utc: {t0: '2026-10-20T15:48:02Z', t_end: '2026-10-23T12:15:33Z'}
+    seed_detection: rules/sigma/kelsonite_proxy_brand_lookalike_request.yml
+  verification:
+    source_counts: {squid_access: 46736, o365_message_trace: 2019}
+    total_events: 48755
+    note: Counts match build.json. Every planted line was diffed against the shared background after generation.
