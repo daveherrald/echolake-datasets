@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -12,6 +13,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote, urlsplit
 
 import yaml
 
@@ -113,6 +115,30 @@ def channel_from_path(path: str) -> str:
     return channel
 
 
+def local_payload_path(entry: dict[str, Any]) -> str:
+    """Map a bundled path or published Hub reference to its retained source file."""
+
+    authored_path = entry.get("path")
+    if isinstance(authored_path, str):
+        return authored_path
+    uri = entry.get("uri")
+    if not isinstance(uri, str):
+        raise ValueError("ART payload entry must contain path or uri")
+    parsed = urlsplit(uri)
+    marker = "/data/"
+    if parsed.scheme != "https" or marker not in parsed.path:
+        raise ValueError(f"Cannot map ART payload reference to retained source: {uri}")
+    return "data/" + unquote(parsed.path.rsplit(marker, 1)[1])
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def inspect_xml(path: Path, relative_path: str) -> FileFacts:
     channel = channel_from_path(relative_path)
     count = 0
@@ -186,8 +212,9 @@ def expected_file_entry(facts: FileFacts, current: dict[str, Any]) -> dict[str, 
     }
     log_source["event_ids"] = list(facts.event_ids)
 
+    identity = {"uri": current["uri"]} if "uri" in current else {"path": facts.path}
     entry: dict[str, Any] = {
-        "path": facts.path,
+        **identity,
         "description": channel["description"],
         "format": "xml",
         "sourcetype": "XmlWinEventLog",
@@ -227,11 +254,21 @@ def expected_manifest(
 ) -> dict[str, Any]:
     files = data.setdefault("files", {})
     bundled = files.get("bundled", [])
-    if len(bundled) != len(facts):
+    references = files.get("references", [])
+    current_files = references or bundled
+    if bundled and references:
+        raise ValueError("ART manifest cannot mix bundled files and remote references")
+    if len(current_files) != len(facts):
         raise ValueError("Manifest file list changed while deriving facts")
-    files["bundled"] = [
-        expected_file_entry(fact, current) for fact, current in zip(facts, bundled)
+    expected_files = [
+        expected_file_entry(fact, current)
+        for fact, current in zip(facts, current_files)
     ]
+    if references:
+        files["bundled"] = []
+        files["references"] = expected_files
+    else:
+        files["bundled"] = expected_files
 
     metadata = data.setdefault("metadata", {})
     time_range = payload_range(facts)
@@ -386,7 +423,7 @@ def collection_facts(manifest_count: int, file_count: int, event_count: int) -> 
             "## Current package facts",
             "",
             f"- Datasets: {manifest_count:,}",
-            f"- Bundled Windows Event XML files: {file_count:,}",
+            f"- Published Windows Event XML files: {file_count:,}",
             f"- Packaged events: {event_count:,}",
             "- EchoLake schema: `raw`",
             "- EchoLake sourcetype: `XmlWinEventLog`",
@@ -476,8 +513,13 @@ def main() -> int:
             original = yaml.safe_load(manifest_path.read_text(encoding="utf-8"))
             if not isinstance(original, dict):
                 raise ValueError(f"Manifest root is not a mapping: {manifest_path}")
-            current_files = (original.get("files") or {}).get("bundled") or []
-            declared_paths = [entry["path"] for entry in current_files]
+            authored_files = original.get("files") or {}
+            bundled = authored_files.get("bundled") or []
+            references = authored_files.get("references") or []
+            if bundled and references:
+                raise ValueError(f"Manifest mixes bundled and remote payloads: {manifest_path}")
+            current_files = references or bundled
+            declared_paths = [local_payload_path(entry) for entry in current_files]
             if len(declared_paths) != len(set(declared_paths)):
                 raise ValueError(f"Manifest has duplicate payload paths: {manifest_path}")
             data_dir = dataset_dir / "data"
@@ -493,10 +535,18 @@ def main() -> int:
                     f"Payload declarations differ for {dataset_dir.name}; "
                     f"undeclared={missing}, missing={orphaned}"
                 )
-            facts = [
-                inspect_xml(dataset_dir / entry["path"], entry["path"])
-                for entry in current_files
-            ]
+            facts = []
+            for entry, relative_path in zip(current_files, declared_paths):
+                local_path = dataset_dir / relative_path
+                checksum = entry.get("checksum")
+                if references:
+                    expected_checksum = f"sha256:{sha256(local_path)}"
+                    if checksum != expected_checksum:
+                        raise ValueError(
+                            f"Retained source checksum differs for {local_path}: "
+                            f"manifest={checksum!r} local={expected_checksum!r}"
+                        )
+                facts.append(inspect_xml(local_path, relative_path))
             updated = expected_manifest(dataset_dir.name, original, facts)
             total_events = sum(fact.event_count for fact in facts)
             if analysis_claims_empty(dataset_dir, total_events):
