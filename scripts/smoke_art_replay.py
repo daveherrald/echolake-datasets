@@ -7,6 +7,7 @@ import gzip
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from echolake.core.config import (
     Config,
@@ -72,6 +73,18 @@ def replay(output_dir: Path, *, no_shift: bool):
     return EchoEngine(config).run()
 
 
+def replay_output_path(output_dir: Path, name: str) -> Path:
+    """Resolve output from a bundled filename or a hash-prefixed remote cache name."""
+
+    candidates = [output_dir / name, *sorted(output_dir.glob(f"*_{name}"))]
+    existing = list(dict.fromkeys(path for path in candidates if path.is_file()))
+    if len(existing) != 1:
+        raise AssertionError(
+            f"Expected one replay output for {name}, found {len(existing)}: {existing}"
+        )
+    return existing[0]
+
+
 def assert_output(
     output_dir: Path,
     expected_by_name: dict[str, int],
@@ -80,9 +93,7 @@ def assert_output(
 ) -> None:
     for name, expected in expected_by_name.items():
         source = DATASET_DIR / "data" / name
-        output = output_dir / name
-        if not output.is_file():
-            raise AssertionError(f"Missing replay output: {output}")
+        output = replay_output_path(output_dir, name)
         actual = event_count(output)
         if actual != expected:
             raise AssertionError(f"{name}: output has {actual} events, expected {expected}")
@@ -92,8 +103,16 @@ def assert_output(
 
 def main() -> None:
     manifest = DatasetManifest.from_file(DATASET_DIR / "dataset.yaml")
-    entries = manifest.files.bundled
-    expected_by_name = {Path(item.path).name: item.event_count or 0 for item in entries}
+    expected_by_name = {
+        Path(item.path).name: item.event_count or 0
+        for item in manifest.files.bundled
+    }
+    expected_by_name.update(
+        {
+            Path(urlsplit(str(item.uri)).path).name: item.event_count or 0
+            for item in manifest.files.references
+        }
+    )
     channels = set(expected_by_name)
     if channels != EXPECTED_CHANNELS:
         raise SystemExit(
@@ -130,7 +149,9 @@ def main() -> None:
         if failures:
             raise SystemExit("Shifted ART replay failed: " + "; ".join(failures))
         assert_output(output_dir, expected_by_name, unchanged=False)
-        shifted_timestamp = first_timestamp(output_dir / source_with_events.name)
+        shifted_timestamp = first_timestamp(
+            replay_output_path(output_dir, source_with_events.name)
+        )
         if shifted_timestamp == source_timestamp:
             raise SystemExit("Shifted ART replay left the first event timestamp unchanged")
 
