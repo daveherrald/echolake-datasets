@@ -1,0 +1,216 @@
+manifest_version: "1.0.0"
+metadata:
+  name: kelsonite-workbook-to-webmail
+  version: 1.0.0
+  description: >-
+    One working week of web proxy and mail transaction telemetry from Kelsonite Components, a
+    fictional 180-person precision-components manufacturer, with one case inside ordinary background.
+    On Thursday afternoon, during quarter close, a financial analyst forwards the quarter-close margin
+    workbook to a personal webmail address fourteen minutes after receiving it from the controller,
+    then tries a personal storage site three times and is denied. The trace shows size, recipient, and
+    timing, not content or intent, so the case is inconclusive by design. Two replay sources, 46722
+    Squid access-log lines and 2085 Office 365 message trace rows, 2026-10-19 to 2026-10-23 UTC, plus
+    three raw message samples, a staff roster, and canned OSINT lookups. Everything is synthetic;
+    external addresses are RFC 5737 documentation space. One of five Kelsonite datasets that share
+    the same background week.
+  author: Dave Herrald
+  created: '2026-11-06'
+  license: CC0-1.0
+  tags:
+  - proxy
+  - squid
+  - web
+  - email
+  - o365
+  - message-trace
+  - data-handling
+  - webmail
+  - inconclusive
+  - synthetic
+  - investigation-practice
+  - echolake
+  timestamp_range:
+    earliest: '2026-10-19T00:06:00Z'
+    latest: '2026-10-23T23:51:00Z'
+    field: event time per source (see files)
+  references:
+  - samples/mail/README.md
+  - osint/README.md
+  - environment/README.md
+  - ../README.md
+  - ../generator/generate.py
+files:
+  bundled: []
+  references:
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-workbook-to-webmail/1.0.0/squid_access.log.gz
+    description: >-
+      Squid native access log from KC-PRX01 (10.40.10.8:3128), the web egress for 23 workstations and
+      4 servers, with Kerberos user names on workstation requests. Epoch timestamp at line start, one
+      request per line. Thursday 2026-10-22 15:40 UTC holds three denied requests from FIN-WS02 to a
+      personal storage site, half an hour after the webmail send.
+    format: text
+    schema: raw
+    sourcetype: 'squid:access'
+    event_count: 46722
+    log_source: {vendor: Squid, product: Squid Proxy, category: proxy}
+    checksum: sha256:3ebd78e593224b795fd5f167c928ab43b58273a05ee1310e90d5982440534ae8
+  - uri: https://huggingface.co/datasets/daveherrald/echolake-kelsonite/resolve/b65c693deb88f4c5255a9fd3c25aa1841afa7be3/releases/kelsonite-workbook-to-webmail/1.0.0/o365_message_trace.csv.gz
+    description: >-
+      Office 365 message trace export for the kelsonite.com tenant, one row per recipient, header row
+      first. The timestamp and Received columns are ISO 8601 UTC. FromIP is populated on inbound rows,
+      ToIP on outbound rows, neither on internal rows. Distribution-list sends appear as one Expanded
+      row plus one Delivered row per member. Thursday 2026-10-22 14:58 UTC holds the controller's
+      workbook to two analysts, 15:12 the outbound copy to webmail, and 15:04 to 15:22 a burst of
+      quarter-close threads around it.
+    format: csv
+    schema: raw
+    sourcetype: 'o365:reporting:messagetrace'
+    event_count: 2085
+    log_source: {vendor: Microsoft, product: Exchange Online message trace, category: email}
+    checksum: sha256:713db6378895ed8d6215b4766def8b3fc170fcf7c841aa56ba67cb4aa245c0a2
+defaults:
+  echo:
+    delta_factor: 1.0
+    base_time: earliest
+    target_time: now
+    prevent_future: true
+  schema: raw
+environment:
+  collection:
+    method: synthetic
+    collector: ../generator/generate.py
+    notes: >-
+      Every record was produced by the deterministic generator in ../generator/ (version 2.0.0) with
+      seed 20261022. The background week is shared with the other Kelsonite datasets; this dataset adds
+      the workbook messages, the quarter-close burst, and the storage-site denials and nothing else.
+  network:
+    capture_type: proxy-log
+    capture_point: KC-PRX01, web egress for 10.40.0.0/16
+    proxy: {type: squid, host: KC-PRX01, port: 3128}
+    notes: >-
+      Active Directory integrated Squid, so the user field is populated for workstation requests and
+      empty for servers. Policy denies the streaming, webmail, social, personal-storage, adware, and
+      newly-seen categories, which is why the storage site was denied and why mail was the path that worked.
+  cloud:
+    provider: Microsoft 365
+    notes: Exchange Online tenant for kelsonite.com with a DMARC reject policy on the domain. No data-loss-prevention policy is in effect.
+  versions: {generator: '2.0.0', python: '3.12'}
+entities:
+- id: kelsonite
+  type: identity
+  name: Kelsonite Components
+  identity_class: organization
+  role: organization
+  sectors: [manufacturing]
+  description: >-
+    Fictional precision-components manufacturer, Active Directory domain kelsonite.local, mail domain
+    kelsonite.com on Microsoft 365, about 180 staff, US Central time. Department-coded workstation
+    names and a roster in environment/roster.csv.
+- id: fin-ws02
+  type: infrastructure
+  name: FIN-WS02
+  role: subject-host
+  infrastructure_types: [workstation]
+  description: Financial analyst's workstation, 10.40.20.102, the source of the three denied storage-site requests.
+  observables: [fin-ws02-ip]
+- id: kc-prx01
+  type: infrastructure
+  name: KC-PRX01
+  role: sensor
+  infrastructure_types: [unknown]
+  description: Squid proxy at 10.40.10.8:3128, the source of the access log and the enforcement point for the personal-storage denial.
+  observables: [kc-prx01-ip]
+- id: l-ferreira
+  type: user-account
+  account_login: l.ferreira
+  account_type: windows-domain
+  role: subject
+  is_privileged: false
+  description: >-
+    Lucas Ferreira, Financial Analyst, FIN, reporting to the controller. Forwarded the workbook to a
+    personal address at 15:12:40 UTC on 2026-10-22 and tried a personal storage site at 15:40.
+- id: p-nakagawa
+  type: user-account
+  account_login: p.nakagawa
+  account_type: windows-domain
+  role: originator
+  is_privileged: false
+  description: >-
+    Priya Nakagawa, Controller, FIN. Sent the workbook to two analysts at 14:58:17 UTC and is the
+    analyst's manager, so also the person who can say whether taking it home was expected.
+observables:
+- id: workbook-internal
+  type: email-message
+  message_id: '<DM6PR12MB3178C22A3124B176D840@DM6PR12MB3178.namprd12.prod.outlook.com>'
+  subject: 'Q3 margin bridge v7 (final)'
+  date: '2026-10-22T14:58:17Z'
+  is_multipart: true
+  size: 312004
+  description: The controller's internal send to the analyst and the senior accountant, 312,004 bytes, two Delivered rows.
+- id: workbook-outbound
+  type: email-message
+  message_id: '<CH2PR12MB42314C7C81B2C94AA1B4@CH2PR12MB4231.namprd12.prod.outlook.com>'
+  subject: 'FW: Q3 margin bridge v7 (final)'
+  date: '2026-10-22T15:12:40Z'
+  is_multipart: true
+  size: 318470
+  description: The forward to the personal address fourteen minutes later, 318,470 bytes, Delivered, ToIP 203.0.113.49. The size difference is the forwarding wrapper, so the attachment went intact.
+- id: personal-address
+  type: email-addr
+  value: lucasferreira.fin@gmail.com
+  description: Consumer webmail address whose local part matches the analyst's name; no other message to it appears in the week.
+- id: webmail-mx-ip
+  type: ipv4-addr
+  value: 203.0.113.49
+  description: ToIP on the outbound row, the webmail provider's inbound exchanger in this dataset's addressing.
+- id: storage-domain
+  type: domain-name
+  value: www.driftbin.io
+  description: Consumer file-storage site, personal-storage category, denied three times from FIN-WS02 at 15:40:12, 15:40:21, and 15:40:43 UTC.
+  first_seen: '2026-10-22T15:40:12Z'
+  last_seen: '2026-10-22T15:40:43Z'
+- id: fin-ws02-ip
+  type: ipv4-addr
+  value: 10.40.20.102
+  description: FIN-WS02.
+- id: kc-prx01-ip
+  type: ipv4-addr
+  value: 10.40.10.8
+  description: KC-PRX01, the Squid proxy.
+- id: rule-webmail-large-outbound
+  type: indicator
+  name: Large Outbound Message from a Corporate Mailbox to a Personal Webmail Address
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-workbook-to-webmail/rules/sigma/kelsonite_mail_outbound_large_message_to_webmail.yml
+  description: Entry-point Sigma rule on the message trace. One match, the outbound row at 15:12:40 UTC.
+  indicator_types: [anomalous-activity]
+  confidence: 40
+  first_seen: '2026-10-22T15:12:40Z'
+cases:
+- id: workbook-to-webmail
+  name: Quarter-close workbook forwarded to a personal mailbox
+  rule: https://github.com/daveherrald/echolake-datasets/blob/main/datasets/kelsonite/kelsonite-workbook-to-webmail/rules/sigma/kelsonite_mail_outbound_large_message_to_webmail.yml
+  disposition: inconclusive
+  benign_explanations:
+  - It is quarter close; the analyst received the workbook from the controller fourteen minutes earlier, the finance team was in a burst of close threads at the time, and taking the file home for the weekend is a common habit.
+  - Three denied attempts to reach a personal storage site half an hour later read as the same intent by another route, not as exfiltration tradecraft; the proxy blocked them and the analyst stopped.
+  notes: >-
+    The trace shows size, recipient, and timing, not content. The sequence (receive, forward to self,
+    try a storage site, stop) is consistent with convenience and with the first step of taking data on
+    the way out, and nothing in this evidence separates the two. Resolution needs the controller's
+    answer or data-loss-prevention context that this dataset does not carry. The case is left open on
+    purpose.
+provenance:
+  build:
+    host: triton
+    tool: ../generator/generate.py 2.0.0 (Python 3.12, standard library)
+    notes: >-
+      Deterministic generation with seed 20261022. Regenerate with `python3 ../generator/generate.py
+      --dataset kelsonite-workbook-to-webmail` and compare the sha256 values in build.json; gzip
+      members carry a zero mtime, so a rebuild is byte-identical.
+    window_utc: {start: '2026-10-19T00:00:00Z', end: '2026-10-24T00:00:00Z'}
+    campaign_utc: {t0: '2026-10-22T14:58:17Z', t_end: '2026-10-22T15:40:43Z'}
+    seed_detection: rules/sigma/kelsonite_mail_outbound_large_message_to_webmail.yml
+  verification:
+    source_counts: {squid_access: 46722, o365_message_trace: 2085}
+    total_events: 48807
+    note: Counts match build.json. Every planted line was diffed against the shared background after generation.

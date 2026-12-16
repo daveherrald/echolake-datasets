@@ -1,0 +1,21 @@
+name: kelsonite logsources (source mapping)
+priority: 20
+# Maps the two logsources used by the Kelsonite rules to source filters for Splunk and Lucene
+# conversions. Replace the sources with your own index or sourcetype names. Loki needs no
+# pipeline because it matches on the stream directly.
+transformations:
+  - id: squid_access_source
+    type: add_condition
+    conditions:
+      source: 'squid:access'
+    rule_conditions:
+      - type: logsource
+        category: proxy
+  - id: messagetrace_source
+    type: add_condition
+    conditions:
+      source: 'o365:reporting:messagetrace'
+    rule_conditions:
+      - type: logsource
+        product: m365
+        service: messagetrace

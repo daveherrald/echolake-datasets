@@ -1,0 +1,38 @@
+title: Large Archive Downloaded from an External File-Transfer Host
+id: 5a9c3e17-6d2b-4f58-8e4a-1b7f0c2d9a63
+status: experimental
+description: |
+  Detects a compressed archive larger than 20 MB fetched through the proxy. Large archives from
+  file-transfer services are how customers and suppliers exchange drawing packages, and also how
+  tooling and staged data move, so the alert needs the sender, the share, and the requesting user's
+  role to resolve. In this dataset the match is a CNC programmer pulling a customer's drawing
+  package four times as a download manager resumes it.
+references:
+  - https://github.com/daveherrald/echolake-datasets/tree/main/datasets/kelsonite/kelsonite-drawing-package-download
+author: Dave Herrald
+date: 2026-11-05
+modified: 2026-11-06
+logsource:
+  category: proxy
+detection:
+  selection:
+    cs-method: 'GET'
+    c-uri-extension:
+      - 'zip'
+      - '7z'
+      - 'rar'
+    sc-bytes|gte: 20000000
+  condition: selection
+fields:
+  - c-ip
+  - cs-username
+  - cs-host
+  - c-uri
+  - sc-bytes
+  - sc-status
+falsepositives:
+  - Engineering, marketing, and IT staff exchanging large packages with outside parties as part of their work.
+level: low
+tags:
+  - attack.command-and-control
+  - attack.t1105

@@ -8,6 +8,7 @@ on:
     paths:
       - "datasets/**"
       - "scripts/validate_datasets.py"
+      - "scripts/verify_remote_payloads.py"
       - "scripts/generate_splunk_metadata.py"
       - "scripts/acquire_bots_checksums.py"
       - "scripts/data/**"
@@ -54,3 +55,24 @@ jobs:
 
       - name: Validate all datasets offline
         run: python scripts/validate_datasets.py
+
+  verify-kelsonite-remote:
+    name: verify-kelsonite-remote
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out datasets
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install manifest parser
+        run: python -m pip install certifi PyYAML
+
+      - name: Verify commit-pinned Kelsonite payloads
+        run: python scripts/verify_remote_payloads.py datasets/kelsonite

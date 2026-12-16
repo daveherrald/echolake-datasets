@@ -1,0 +1,45 @@
+title: Inbound Invoice Message Announcing Changed Remittance Details
+id: e4f8a2c6-1d7b-4e35-9a0c-3b6d8f2e5c17
+status: experimental
+description: |
+  Detects a delivered inbound message from outside the organization whose subject announces an
+  invoice together with new payment or remittance details. Changed banking details on an existing
+  supplier relationship is the signature of payment-diversion fraud and also of ordinary finance
+  outsourcing, so the alert resolves through the message headers, the supplier's known mail path,
+  and an out-of-band call. In this dataset the match is a supplier invoice relayed through a newly
+  engaged receivables firm with an SPF soft fail and an off-domain Reply-To.
+references:
+  - https://github.com/daveherrald/echolake-datasets/tree/main/datasets/kelsonite/kelsonite-remittance-change-invoice
+author: Dave Herrald
+date: 2026-11-05
+modified: 2026-11-06
+logsource:
+  product: m365
+  service: messagetrace
+detection:
+  selection:
+    Status: 'Delivered'
+    Subject|contains: 'invoice'
+  selection_change:
+    Subject|contains:
+      - 'remittance'
+      - 'bank detail'
+      - 'banking detail'
+      - 'payment detail'
+      - 'new account'
+      - 'updated account'
+  filter_internal:
+    SenderAddress|endswith: '@kelsonite.com'
+  condition: selection and selection_change and not filter_internal
+fields:
+  - SenderAddress
+  - RecipientAddress
+  - Subject
+  - FromIP
+  - MessageId
+falsepositives:
+  - Suppliers that legitimately change banks or outsource receivables.
+level: low
+tags:
+  - attack.initial-access
+  - attack.t1566

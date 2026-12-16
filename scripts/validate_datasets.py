@@ -19,7 +19,12 @@ from echolake.datasets.validation import validate_manifest_files
 
 IDENTIFIER = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 SHA256_CHECKSUM = re.compile(r"^sha256:[0-9a-f]{64}$")
-MIGRATED_REMOTE_FAMILIES = {"bots", "splunk-detections"}
+HUGGING_FACE_COMMIT_URL = re.compile(
+    r"^https://huggingface\.co/datasets/"
+    r"[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*/"
+    r"resolve/[0-9a-f]{40}/[^?#]+$"
+)
+MIGRATED_REMOTE_FAMILIES = {"bots", "kelsonite", "splunk-detections"}
 MAX_ERROR_DETAILS = 100
 
 
@@ -176,6 +181,20 @@ def authored_remote_contract(authored: dict[str, Any], manifest: str) -> list[Fi
                     "remote_checksum_missing_or_invalid",
                     f"$.files.references[{index}].checksum",
                     "Remote references require sha256 followed by 64 lowercase hexadecimal characters.",
+                )
+            )
+        uri = reference.get("uri") if isinstance(reference, dict) else None
+        if (
+            isinstance(uri, str)
+            and uri.startswith("https://huggingface.co/datasets/")
+            and not HUGGING_FACE_COMMIT_URL.fullmatch(uri)
+        ):
+            findings.append(
+                Finding(
+                    manifest,
+                    "hugging_face_reference_not_commit_pinned",
+                    f"$.files.references[{index}].uri",
+                    "Hugging Face references must use a full 40-character commit in the resolve URL.",
                 )
             )
     return findings
