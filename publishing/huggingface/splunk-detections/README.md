@@ -11,6 +11,14 @@ tags:
 
 Integrity-pinned sample attack data used by the EchoLake catalog of Splunk Security Content detection datasets.
 
+## Source and attribution
+
+Payloads come from [Splunk attack_data](https://github.com/splunk/attack_data)
+at commit `f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3` and retain the upstream Apache-2.0 license. EchoLake adds
+an integrity-pinned catalog and replay metadata. Detection rule provenance stays
+in the GitHub catalog.
+
+
 This repository is the immutable payload distribution layer for the
 [EchoLake dataset catalog](https://github.com/daveherrald/echolake-datasets).
 The GitHub catalog carries manifests, provenance, documentation, and integrity

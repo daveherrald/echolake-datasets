@@ -32,7 +32,7 @@ The following analytic detects a suspicious PowerShell command that allows inbou
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021/allow_inbound_traffic_in_firewall_rule/windows-xml.log) | `sha256:222761a0c0bab79c3f39b580929e9bbb181247ffa3d43cdad1bd39ec1152caa2` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021/allow_inbound_traffic_in_firewall_rule/windows-xml.log) | `sha256:222761a0c0bab79c3f39b580929e9bbb181247ffa3d43cdad1bd39ec1152caa2` |
 
 ## Provenance
 

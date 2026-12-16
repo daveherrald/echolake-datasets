@@ -34,7 +34,7 @@ The following analytic detects a suspicious process accessing the registry entri
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/browser_list/ar3_4663_redline_reg.log) | `sha256:a4c4a324e4fab15ffa65fdbc3da954a2c8dffdb6568fa0c45b204f72eac5f9d4` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/browser_list/ar3_4663_redline_reg.log) | `sha256:a4c4a324e4fab15ffa65fdbc3da954a2c8dffdb6568fa0c45b204f72eac5f9d4` |
 
 ## Provenance
 

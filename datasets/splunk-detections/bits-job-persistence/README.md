@@ -34,8 +34,8 @@ The following analytic detects the use of `bitsadmin.exe` to schedule a BITS job
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1197/atomic_red_team/windows-sysmon.log) | `sha256:e1e8d4b4cbb87c0fbc37509e7d2330f59335fb3583009c03b2e5d8684581e05b` |
-| crowdstrike | `crowdstrike:events:sensor` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1197/atomic_red_team/crowdstrike_falcon.log) | `sha256:3390c5c563047be0b069ad8ef84b3a229e30c8f319a0e1eec5c51ca1346e9619` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1197/atomic_red_team/windows-sysmon.log) | `sha256:e1e8d4b4cbb87c0fbc37509e7d2330f59335fb3583009c03b2e5d8684581e05b` |
+| crowdstrike | `crowdstrike:events:sensor` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1197/atomic_red_team/crowdstrike_falcon.log) | `sha256:3390c5c563047be0b069ad8ef84b3a229e30c8f319a0e1eec5c51ca1346e9619` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic identifies access denied error when attempting to invoke 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.004/aws_invoke_model_access_denied/cloudtrail.json) | `sha256:8da5f22e842c0c8cad3213028beffb8893e1de186ae07012c5b262390b98c112` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.004/aws_invoke_model_access_denied/cloudtrail.json) | `sha256:8da5f22e842c0c8cad3213028beffb8893e1de186ae07012c5b262390b98c112` |
 
 ## Provenance
 

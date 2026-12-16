@@ -51,8 +51,8 @@ compromise of the system.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log) | `sha256:8f13a7382e2c6c2b32353971cd642fad77e929c7c26e37989bbeace4a0f381f5` |
-| not_applicable | `cisco:nvm:flowdata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_network_visibility_module/cisco_nvm_flowdata/nvm_flowdata.log) | `sha256:f427b5cc3a60bb3b41ae1c679bda85c1bb9aba78cc9468b94d3eec36adedfaaa` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log) | `sha256:8f13a7382e2c6c2b32353971cd642fad77e929c7c26e37989bbeace4a0f381f5` |
+| not_applicable | `cisco:nvm:flowdata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_network_visibility_module/cisco_nvm_flowdata/nvm_flowdata.log) | `sha256:f427b5cc3a60bb3b41ae1c679bda85c1bb9aba78cc9468b94d3eec36adedfaaa` |
 
 ## Provenance
 

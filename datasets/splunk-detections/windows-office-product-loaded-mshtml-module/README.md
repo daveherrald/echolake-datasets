@@ -33,7 +33,7 @@ The following analytic detects the loading of the mshtml.dll module into an Offi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/macro/windows-sysmon_mshtml.log) | `sha256:4a4df1d3f5aeea41696c1a69d57e77db3147cfb667e4a99ef3940f0719af3f59` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/macro/windows-sysmon_mshtml.log) | `sha256:4a4df1d3f5aeea41696c1a69d57e77db3147cfb667e4a99ef3940f0719af3f59` |
 
 ## Provenance
 

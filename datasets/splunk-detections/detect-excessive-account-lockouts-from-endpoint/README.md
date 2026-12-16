@@ -31,9 +31,9 @@ The following analytic detects endpoints causing a high number of account lockou
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Security | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-security.log) | `sha256:e60b409cbf58884ac39da3199a0187003b74f1b1d80b0018016b3098aedbfcc0` |
-| WinEventLog:System | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-system.log) | `sha256:663be837e4226e235edc796982a4343c12c780257198f9dcbc2752c1117bddbe` |
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-xml.log) | `sha256:35b70e753d2c0eb3a0dc4bea2abfbc5bfdc78b7249f86ed4898a9cec965c6a28` |
+| WinEventLog:Security | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-security.log) | `sha256:e60b409cbf58884ac39da3199a0187003b74f1b1d80b0018016b3098aedbfcc0` |
+| WinEventLog:System | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-system.log) | `sha256:663be837e4226e235edc796982a4343c12c780257198f9dcbc2752c1117bddbe` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/account_lockout/windows-xml.log) | `sha256:35b70e753d2c0eb3a0dc4bea2abfbc5bfdc78b7249f86ed4898a9cec965c6a28` |
 
 ## Provenance
 

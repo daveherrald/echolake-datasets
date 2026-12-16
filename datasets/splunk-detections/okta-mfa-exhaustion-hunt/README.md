@@ -33,7 +33,7 @@ The following analytic detects patterns of successful and failed Okta MFA push a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/okta_multiple_failed_mfa_pushes/okta_multiple_failed_mfa_pushes.log) | `sha256:dda3d9c1afb6f538ffd04f666b05f1d386d38620c61cac1e6af504e625951515` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/okta_multiple_failed_mfa_pushes/okta_multiple_failed_mfa_pushes.log) | `sha256:dda3d9c1afb6f538ffd04f666b05f1d386d38620c61cac1e6af504e625951515` |
 
 ## Provenance
 

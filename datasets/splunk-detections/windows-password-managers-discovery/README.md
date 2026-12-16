@@ -36,7 +36,7 @@ The following analytic identifies command-line activity that searches for files 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_search_pwd_db/dir-db-sysmon.log) | `sha256:901ae07769f5f22a14fbfa7ccdea76303f8d81732ad65e2d8bb1137a3862d84e` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_search_pwd_db/dir-db-sysmon.log) | `sha256:901ae07769f5f22a14fbfa7ccdea76303f8d81732ad65e2d8bb1137a3862d84e` |
 
 ## Provenance
 

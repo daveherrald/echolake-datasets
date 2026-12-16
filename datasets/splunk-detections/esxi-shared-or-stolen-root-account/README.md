@@ -32,7 +32,7 @@ This detection monitors for signs of a shared or potentially compromised root ac
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/esxi_stolen_root_account/esxi_stolen_root_account.log) | `sha256:2b0f7cdb0270d0c04621928f1fa89263aeb8790e3d465813a62c6354be5bd91a` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/esxi_stolen_root_account/esxi_stolen_root_account.log) | `sha256:2b0f7cdb0270d0c04621928f1fa89263aeb8790e3d465813a62c6354be5bd91a` |
 
 ## Provenance
 

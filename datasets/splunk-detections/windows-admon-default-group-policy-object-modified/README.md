@@ -32,7 +32,7 @@ The following analytic detects modifications to the default Group Policy Objects
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| ActiveDirectory | `ActiveDirectory` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security.log) | `sha256:fdc974ea7d27a19b7d2d4a54a6e8c7552fa2a06cde02eb4de3ab9f95f53901a0` |
+| ActiveDirectory | `ActiveDirectory` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security.log) | `sha256:fdc974ea7d27a19b7d2d4a54a6e8c7552fa2a06cde02eb4de3ab9f95f53901a0` |
 
 ## Provenance
 

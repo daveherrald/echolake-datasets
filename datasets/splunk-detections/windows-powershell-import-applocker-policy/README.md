@@ -32,7 +32,7 @@ The following analytic detects the import of Windows PowerShell Applocker cmdlet
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/import_applocker_policy/windows-powershell-xml2.log) | `sha256:74a0d3fb973083f0e94622051e5a5e27bcd3bb25989a751ca9e1ba17ae8a42db` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/import_applocker_policy/windows-powershell-xml2.log) | `sha256:74a0d3fb973083f0e94622051e5a5e27bcd3bb25989a751ca9e1ba17ae8a42db` |
 
 ## Provenance
 

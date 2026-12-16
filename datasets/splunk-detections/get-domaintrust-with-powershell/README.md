@@ -33,7 +33,7 @@ The following analytic identifies the execution of the Get-DomainTrust command f
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1482/discovery/windows-sysmon.log) | `sha256:7625586dbaad2f4a2e4ca417cf9422dd757e174b8f0abd1c8d57a1335f0707a3` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1482/discovery/windows-sysmon.log) | `sha256:7625586dbaad2f4a2e4ca417cf9422dd757e174b8f0abd1c8d57a1335f0707a3` |
 
 ## Provenance
 

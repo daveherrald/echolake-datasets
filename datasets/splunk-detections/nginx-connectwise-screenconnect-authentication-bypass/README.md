@@ -34,7 +34,7 @@ The following analytic detects attempts to exploit the ConnectWise ScreenConnect
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/screenconnect/nginx_screenconnect.log) | `sha256:b521fb6ae93a3bf8b49db6099d94a7866774b66e7cb1800b7a5df10d3fb31b08` |
+| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/screenconnect/nginx_screenconnect.log) | `sha256:b521fb6ae93a3bf8b49db6099d94a7866774b66e7cb1800b7a5df10d3fb31b08` |
 
 ## Provenance
 

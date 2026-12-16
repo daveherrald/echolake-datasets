@@ -33,7 +33,7 @@ The following analytic detects the assignment of the ApplicationImpersonation ro
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| O365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/application_impersonation_role_assigned/application_impersonation_role_assigned.log) | `sha256:162cf92dc3d877e337bbd5ac884c2ea713df0d6d045c5815d5ec17772434e68a` |
+| O365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/application_impersonation_role_assigned/application_impersonation_role_assigned.log) | `sha256:162cf92dc3d877e337bbd5ac884c2ea713df0d6d045c5815d5ec17772434e68a` |
 
 ## Provenance
 

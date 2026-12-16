@@ -33,7 +33,7 @@ The following analytic identifies ICMP traffic to external IP addresses with tot
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| pan:traffic | `pan:traffic` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1095/palologs/large_icmp.log) | `sha256:79b4c41305fd2cedc9f50656885aafcd85efb2e9d09abe715b774299640f7c18` |
+| pan:traffic | `pan:traffic` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1095/palologs/large_icmp.log) | `sha256:79b4c41305fd2cedc9f50656885aafcd85efb2e9d09abe715b774299640f7c18` |
 
 ## Provenance
 

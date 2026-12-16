@@ -32,7 +32,7 @@ The following analytic detects suspicious PowerShell script execution involving 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/asyncrat_crypto_pwh_namespace/windows-powershell-xml.log) | `sha256:7616cda17c5804f4bcd2e780db02bcdd7491a7ff9fb5c751f649201fcc56ae31` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/asyncrat_crypto_pwh_namespace/windows-powershell-xml.log) | `sha256:7616cda17c5804f4bcd2e780db02bcdd7491a7ff9fb5c751f649201fcc56ae31` |
 
 ## Provenance
 

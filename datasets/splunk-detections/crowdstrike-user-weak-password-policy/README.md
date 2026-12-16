@@ -31,7 +31,7 @@ The following analytic detects CrowdStrike alerts for weak password policy viola
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/non_adminweak_password_policy/crowdstrike_user_weak_password_cleaned.log) | `sha256:3f459af031221a6a216c407e921ccc2a51e8ec9925cf5b70fd8e920e240e29a7` |
+| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/non_adminweak_password_policy/crowdstrike_user_weak_password_cleaned.log) | `sha256:3f459af031221a6a216c407e921ccc2a51e8ec9925cf5b70fd8e920e240e29a7` |
 
 ## Provenance
 

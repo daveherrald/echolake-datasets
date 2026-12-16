@@ -36,7 +36,7 @@ The following analytic detects the creation of scheduled tasks on Windows system
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Security | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/tasksched/windows-security.log) | `sha256:43de4c250c95ef580b714d85e89a7486100e78adb6b1500c1c0d55117842d2af` |
+| WinEventLog:Security | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/tasksched/windows-security.log) | `sha256:43de4c250c95ef580b714d85e89a7486100e78adb6b1500c1c0d55117842d2af` |
 
 ## Provenance
 

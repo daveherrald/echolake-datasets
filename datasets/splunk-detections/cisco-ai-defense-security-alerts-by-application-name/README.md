@@ -31,7 +31,7 @@ The search surfaces alerts from the Cisco AI Defense product for potential attac
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| cisco_ai_defense | `cisco:ai:defense` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/cisco_ai_defense_alerts/cisco_ai_defense_alerts.json) | `sha256:1a04b1e34ac93143e65403b31bcc656418675fc339191bb8dc71532664f54eb4` |
+| cisco_ai_defense | `cisco:ai:defense` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/cisco_ai_defense_alerts/cisco_ai_defense_alerts.json) | `sha256:1a04b1e34ac93143e65403b31bcc656418675fc339191bb8dc71532664f54eb4` |
 
 ## Provenance
 

@@ -32,8 +32,8 @@ This detection identifies when an Active Directory Group Policy is disabled usin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_disabled/windows-security.log) | `sha256:b3f947cdc16b83c88123eefa289f113a9fc8fc384c146503e0283682de2dd387` |
-| ActiveDirectory | `ActiveDirectory` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_disabled/windows-admon.log) | `sha256:8b9d67957273186e7aac339508b036a4f84f747a2eb8980abae4a8686119b729` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_disabled/windows-security.log) | `sha256:b3f947cdc16b83c88123eefa289f113a9fc8fc384c146503e0283682de2dd387` |
+| ActiveDirectory | `ActiveDirectory` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_disabled/windows-admon.log) | `sha256:8b9d67957273186e7aac339508b036a4f84f747a2eb8980abae4a8686119b729` |
 
 ## Provenance
 

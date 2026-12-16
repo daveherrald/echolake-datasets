@@ -33,7 +33,7 @@ The following analytic detects modifications to the registry key `HKLM\SYSTEM\Cu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.010/atomic_red_team/sysmon.log) | `sha256:cba7e1da30f22edd4261e0304427209b8052cdf818c3cd2af09b2a88bcf72ffd` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.010/atomic_red_team/sysmon.log) | `sha256:cba7e1da30f22edd4261e0304427209b8052cdf818c3cd2af09b2a88bcf72ffd` |
 
 ## Provenance
 

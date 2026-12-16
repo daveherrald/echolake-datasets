@@ -33,7 +33,7 @@ The following analytic detects Google Drive or Google Docs files shared external
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| http:gsuite | `gws:reports:drive` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567.002/gsuite_share_drive/gdrive_share_external.log) | `sha256:9bb1068085fb4c31751bfca61bc88444d78c18e2a9535d040ceb5dd8b20cdb1f` |
+| http:gsuite | `gws:reports:drive` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567.002/gsuite_share_drive/gdrive_share_external.log) | `sha256:9bb1068085fb4c31751bfca61bc88444d78c18e2a9535d040ceb5dd8b20cdb1f` |
 
 ## Provenance
 

@@ -36,7 +36,7 @@ The following analytic detects instances where the PaperCut NG application (pc-a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/papercut/papercutng-app-spawn_windows-sysmon.log) | `sha256:a45f2d037622fb5d11305a5e3e21fe3032c8ffd4bbf115b07293c8317a6bcc21` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/papercut/papercutng-app-spawn_windows-sysmon.log) | `sha256:a45f2d037622fb5d11305a5e3e21fe3032c8ffd4bbf115b07293c8317a6bcc21` |
 
 ## Provenance
 

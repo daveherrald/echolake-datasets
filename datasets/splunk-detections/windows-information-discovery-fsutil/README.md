@@ -37,7 +37,7 @@ If confirmed malicious, this activity could enable attackers to map the file sys
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_fsutil/fsutil-fsinfo-sysmon.log) | `sha256:3a0b01252e95deb0ead87c44a206338388469c63eb1cabb05c387da5dec66b92` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_fsutil/fsutil-fsinfo-sysmon.log) | `sha256:3a0b01252e95deb0ead87c44a206338388469c63eb1cabb05c387da5dec66b92` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects instances where a user has initiated an eDiscover
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114/o365_export_pst_file/o365_export_pst_file.json) | `sha256:922f890f21279e6dcec8ec0f765e3451cb0715ba0640f014267c5d582998a16b` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114/o365_export_pst_file/o365_export_pst_file.json) | `sha256:922f890f21279e6dcec8ec0f765e3451cb0715ba0640f014267c5d582998a16b` |
 
 ## Provenance
 

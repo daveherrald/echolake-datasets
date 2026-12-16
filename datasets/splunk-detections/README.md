@@ -18,6 +18,11 @@
 
 The immutable source definitions are recorded in [upstream.lock.yaml](upstream.lock.yaml). Each dataset README links to its pinned rule and sample objects.
 
+## Distribution
+
+Replay payloads are published in the public [EchoLake Splunk Security Content Attack Data repository on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections).
+Every manifest pins the full Hub commit and records a SHA-256 checksum. Each Hub release also has a commit-addressed S3 mirror.
+
 ## Metadata maintenance
 
 Check generated manifests and documentation:

@@ -31,7 +31,7 @@ The following analytic identifies instances where new IP addresses are added to 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.007/o365_bypass_mfa_via_trusted_ip/o365_bypass_mfa_via_trusted_ip.json) | `sha256:3e2a4a78e1ceb4ec7e7848e08be5bb68dee392fe0c6577076db48d3612c69217` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.007/o365_bypass_mfa_via_trusted_ip/o365_bypass_mfa_via_trusted_ip.json) | `sha256:3e2a4a78e1ceb4ec7e7848e08be5bb68dee392fe0c6577076db48d3612c69217` |
 
 ## Provenance
 

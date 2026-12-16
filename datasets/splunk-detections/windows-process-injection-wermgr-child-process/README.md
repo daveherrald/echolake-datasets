@@ -34,7 +34,7 @@ The following analytic identifies a suspicious instance of wermgr.exe spawning a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/qbot_wermgr/sysmon_wermgr.log) | `sha256:b00aca6d98aa28f1198f93a2ea33d30b1613ec6ff78e0e7ef3014a9058c76a14` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/qbot_wermgr/sysmon_wermgr.log) | `sha256:b00aca6d98aa28f1198f93a2ea33d30b1613ec6ff78e0e7ef3014a9058c76a14` |
 
 ## Provenance
 

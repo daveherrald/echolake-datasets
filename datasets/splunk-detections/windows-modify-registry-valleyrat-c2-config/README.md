@@ -31,7 +31,7 @@ The following analytic detects modifications to theregistry related to ValleyRAT
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/valleyrat_c2_reg2/valleyrat_c2_reg2.log) | `sha256:a0ef4c6d298121d75ceec84b949ec022c14c239f8c1f9a49d2076924771ee487` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/valleyrat_c2_reg2/valleyrat_c2_reg2.log) | `sha256:a0ef4c6d298121d75ceec84b949ec022c14c239f8c1f9a49d2076924771ee487` |
 
 ## Provenance
 

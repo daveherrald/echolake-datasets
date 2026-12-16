@@ -35,7 +35,7 @@ The following analytic detects the creation of screen capture files by the Braod
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1113/braodo_screenshot/braodo_screenshot.log) | `sha256:c1f557f9b6d157631d4100a5a0d669aad5d27cd53a99ae74a7e7b3b2edff0eb4` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1113/braodo_screenshot/braodo_screenshot.log) | `sha256:c1f557f9b6d157631d4100a5a0d669aad5d27cd53a99ae74a7e7b3b2edff0eb4` |
 
 ## Provenance
 

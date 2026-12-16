@@ -33,7 +33,7 @@ The following analytic detects the creation of RAR Self-Extracting (SFX) files b
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1027.013/rar_sfx_execution/rar_sfx.log) | `sha256:0d6d47389ba99ef2ca5905e6e9a06a245cbd6e690c075dd42724dcc51c386c5c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1027.013/rar_sfx_execution/rar_sfx.log) | `sha256:0d6d47389ba99ef2ca5905e6e9a06a245cbd6e690c075dd42724dcc51c386c5c` |
 
 ## Provenance
 

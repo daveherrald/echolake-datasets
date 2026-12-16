@@ -31,7 +31,7 @@ The following analytic detects the pulling of known Kubernetes security scanner 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| kubernetes | `kube:objects:events` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1526/kubernetes_kube_hunter/kubernetes_kube_hunter.json) | `sha256:2c941b815ccafdb139be08892c5e5e0215d6f1be43b28a9b675d317a2574ec25` |
+| kubernetes | `kube:objects:events` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1526/kubernetes_kube_hunter/kubernetes_kube_hunter.json) | `sha256:2c941b815ccafdb139be08892c5e5e0215d6f1be43b28a9b675d317a2574ec25` |
 
 ## Provenance
 

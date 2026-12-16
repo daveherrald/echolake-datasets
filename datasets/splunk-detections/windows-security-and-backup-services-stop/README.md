@@ -37,7 +37,7 @@ The following analytic detects the suspicious termination of known services comm
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1490/known_services_killed_by_ransomware/windows-xml.log) | `sha256:25bdf63c8ae037553f385770e07ee0b16fd12decc420845fd10d31d004e05fa6` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1490/known_services_killed_by_ransomware/windows-xml.log) | `sha256:25bdf63c8ae037553f385770e07ee0b16fd12decc420845fd10d31d004e05fa6` |
 
 ## Provenance
 

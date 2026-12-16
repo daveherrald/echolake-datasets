@@ -36,7 +36,7 @@ The following analytic detects Microsoft Office applications dropping or creatin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/fin7/fin7_macro_js_1/sysmon.log) | `sha256:83cd40659e20de5a75837bc2bd0d9f9fb2f8ca5879021b605f17c60fbbdbd0d1` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/fin7/fin7_macro_js_1/sysmon.log) | `sha256:83cd40659e20de5a75837bc2bd0d9f9fb2f8ca5879021b605f17c60fbbdbd0d1` |
 
 ## Provenance
 

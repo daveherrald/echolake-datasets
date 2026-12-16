@@ -38,8 +38,8 @@ This data is essential for detecting supply chain attacks like Shai-Hulud that i
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.001/npm/workflow_yml_sysmon.log) | `sha256:3a57a9a1933720890fd70c23684349f82d9182f33044ffff7009c7330b001e71` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.001/npm/windows_workflow_sysmon.log) | `sha256:7d97125aa89a44a943604a166b58c8852d95f44d30fa0309cb3d92f2c6c8d6ca` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.001/npm/workflow_yml_sysmon.log) | `sha256:3a57a9a1933720890fd70c23684349f82d9182f33044ffff7009c7330b001e71` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.001/npm/windows_workflow_sysmon.log) | `sha256:7d97125aa89a44a943604a166b58c8852d95f44d30fa0309cb3d92f2c6c8d6ca` |
 
 ## Provenance
 

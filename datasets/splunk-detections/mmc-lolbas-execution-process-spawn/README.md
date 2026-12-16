@@ -36,7 +36,7 @@ The following analytic identifies `mmc.exe` spawning a LOLBAS execution process.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.003/lateral_movement_lolbas/windows-sysmon.log) | `sha256:da2b86cd70747a8be6befb0c7cc0206996d55f5c7adff411a6938378f211806a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.003/lateral_movement_lolbas/windows-sysmon.log) | `sha256:da2b86cd70747a8be6befb0c7cc0206996d55f5c7adff411a6938378f211806a` |
 
 ## Provenance
 

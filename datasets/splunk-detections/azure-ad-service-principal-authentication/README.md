@@ -32,7 +32,7 @@ The following analytic identifies authentication events of service principals in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azure_ad_service_principal_authentication/azure_ad_service_principal_authentication.log) | `sha256:9134a3a6c8fa2ef745ad24bc7a6e32351c984a28450e8c50b9be6b2523dd4d78` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azure_ad_service_principal_authentication/azure_ad_service_principal_authentication.log) | `sha256:9134a3a6c8fa2ef745ad24bc7a6e32351c984a28450e8c50b9be6b2523dd4d78` |
 
 ## Provenance
 

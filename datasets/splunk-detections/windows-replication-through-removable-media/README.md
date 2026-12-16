@@ -37,7 +37,7 @@ The following analytic detects the creation or dropping of executable or script 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/chaos_ransomware/spread_in_root_drives/sysmon.log) | `sha256:e12d3fc9ababe97039a5c027170b19e68242aa0cbee867ac8f9d9f22b34b73a9` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/chaos_ransomware/spread_in_root_drives/sysmon.log) | `sha256:e12d3fc9ababe97039a5c027170b19e68242aa0cbee867ac8f9d9f22b34b73a9` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic identifies the creation or modification of Image File Exe
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.012/atomic_red_team/windows-application.log) | `sha256:36e0587543a58992ace73ecbe1749603815757d999e0c4862976decd2c03f320` |
+| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.012/atomic_red_team/windows-application.log) | `sha256:36e0587543a58992ace73ecbe1749603815757d999e0c4862976decd2c03f320` |
 
 ## Provenance
 

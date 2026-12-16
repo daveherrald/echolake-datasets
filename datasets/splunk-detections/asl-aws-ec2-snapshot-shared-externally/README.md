@@ -32,7 +32,7 @@ The following analytic detects when an EC2 snapshot is shared publicly by analyz
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_snapshot_exfil/asl_ocsf_cloudtrail.json) | `sha256:dec5e0ff02540423cc1e46df46277d4cc50102a174e7c01d8c148528e3aee7d6` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_snapshot_exfil/asl_ocsf_cloudtrail.json) | `sha256:dec5e0ff02540423cc1e46df46277d4cc50102a174e7c01d8c148528e3aee7d6` |
 
 ## Provenance
 

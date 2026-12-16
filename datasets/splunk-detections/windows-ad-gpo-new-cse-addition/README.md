@@ -32,8 +32,8 @@ This detection identifies when a a new client side extension is added to an Acti
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_new_cse/windows-security.log) | `sha256:871146857c0bcf2e68262d7b31c21a8fda4a828d79f0c3c58b4f8ad313f8bd88` |
-| ActiveDirectory | `ActiveDirectory` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_new_cse/windows-admon.log) | `sha256:2e6a95b12f7cf520acc039c756e5370eb1a82a87539a7854a8020da2bda80a89` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_new_cse/windows-security.log) | `sha256:871146857c0bcf2e68262d7b31c21a8fda4a828d79f0c3c58b4f8ad313f8bd88` |
+| ActiveDirectory | `ActiveDirectory` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_new_cse/windows-admon.log) | `sha256:2e6a95b12f7cf520acc039c756e5370eb1a82a87539a7854a8020da2bda80a89` |
 
 ## Provenance
 

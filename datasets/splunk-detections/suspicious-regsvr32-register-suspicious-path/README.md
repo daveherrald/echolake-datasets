@@ -39,7 +39,7 @@ The following analytic detects the use of Regsvr32.exe to register DLLs from sus
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.010/atomic_red_team/windows-sysmon.log) | `sha256:b0d914a6318d8f6bb663430890ae71c1b3b462a5f698c0a3ff87552697dc40b7` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.010/atomic_red_team/windows-sysmon.log) | `sha256:b0d914a6318d8f6bb663430890ae71c1b3b462a5f698c0a3ff87552697dc40b7` |
 
 ## Provenance
 

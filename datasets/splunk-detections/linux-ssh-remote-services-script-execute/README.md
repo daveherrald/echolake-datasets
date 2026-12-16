@@ -33,7 +33,7 @@ The following analytic detects the use of SSH to move laterally and execute a sc
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.004/atomic_red_team/linux-sysmon.log) | `sha256:5e95992f72e785344c18a10ca80a7465ce16eec4e4307566169c3619f98e6c1e` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.004/atomic_red_team/linux-sysmon.log) | `sha256:5e95992f72e785344c18a10ca80a7465ce16eec4e4307566169c3619f98e6c1e` |
 
 ## Provenance
 

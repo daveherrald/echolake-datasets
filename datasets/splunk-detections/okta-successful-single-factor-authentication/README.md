@@ -33,7 +33,7 @@ The following analytic identifies successful single-factor authentication events
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| okta_log | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/okta_single_factor_auth/okta_single_factor_auth.log) | `sha256:9a52cf20e183507921b96d11058b7e4d657a4bb97a449e0a0f5fdfbdaa435900` |
+| okta_log | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/okta_single_factor_auth/okta_single_factor_auth.log) | `sha256:9a52cf20e183507921b96d11058b7e4d657a4bb97a449e0a0f5fdfbdaa435900` |
 
 ## Provenance
 

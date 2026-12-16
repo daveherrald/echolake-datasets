@@ -31,7 +31,7 @@ The following analytic detects multiple CrowdStrike LOW severity alerts, indicat
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/multiple_low_alert/crowdstrike_multiple_low_cleaned.log) | `sha256:29e03792cd236700448f35ed579afef23888c9717be829881f730317f0e3715d` |
+| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/multiple_low_alert/crowdstrike_multiple_low_cleaned.log) | `sha256:29e03792cd236700448f35ed579afef23888c9717be829881f730317f0e3715d` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the deletion of a service from the Windows Regist
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/service_deletion/sysmon.log) | `sha256:fc347ede68b78146b004acc3a57ecfadd5c39c734e46f21084a57e6658fcb4a5` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/service_deletion/sysmon.log) | `sha256:fc347ede68b78146b004acc3a57ecfadd5c39c734e46f21084a57e6658fcb4a5` |
 
 ## Provenance
 

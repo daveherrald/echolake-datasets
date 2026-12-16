@@ -31,7 +31,7 @@ The following analytic detects an unusual number of Kerberos Ticket Granting Tic
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1589.002/kerberos_user_enumeration/windows-xml.log) | `sha256:e9d5b9349bc3a1785a3105fc142e3add2ec51432726679541f068ec6f2e56a5f` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1589.002/kerberos_user_enumeration/windows-xml.log) | `sha256:e9d5b9349bc3a1785a3105fc142e3add2ec51432726679541f068ec6f2e56a5f` |
 
 ## Provenance
 

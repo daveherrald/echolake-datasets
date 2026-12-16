@@ -28,6 +28,7 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parents[1]
 BOTS_ROOT = REPO_ROOT / "datasets" / "bots"
 OUTPUT_PATH = REPO_ROOT / "scripts" / "data" / "bots_sha256.json"
+RELEASES_LOCK_PATH = REPO_ROOT / "publishing" / "huggingface" / "releases.lock.json"
 BUCKET = "echolake-datasets"
 KEY_RE = re.compile(r"^native/bots[^/]*/.+$")
 DIGEST_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -99,16 +100,84 @@ def load_yaml(path: Path) -> dict[str, Any]:
     return value
 
 
+def bots_release() -> dict[str, str] | None:
+    """Return the locked BOTS release, when the manifests have been cut over."""
+
+    if not RELEASES_LOCK_PATH.exists():
+        return None
+    try:
+        lock = json.loads(RELEASES_LOCK_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as error:
+        raise AcquisitionError(f"Cannot read release lock {RELEASES_LOCK_PATH}: {error}") from error
+    release = (lock.get("releases") or {}).get("bots")
+    if release is None:
+        return None
+    if not isinstance(release, dict):
+        raise AcquisitionError("Locked BOTS release is not a JSON object")
+    required = {"repo_id", "commit"}
+    if not required.issubset(release) or not all(
+        isinstance(release[field], str) and release[field] for field in required
+    ):
+        raise AcquisitionError("Locked BOTS release lacks repo_id or commit")
+    return release
+
+
+def source_s3_uri(
+    uri: str,
+    *,
+    manifest_path: Path,
+    dataset: str,
+    version: str,
+    release: dict[str, str] | None,
+) -> str:
+    """Map a native or locked Hub reference to its audited source S3 URI."""
+
+    parsed = urlsplit(uri)
+    source_prefix = f"s3://{BUCKET}/native/{dataset}/"
+    if uri.startswith(source_prefix):
+        source_uri = uri
+    elif release is not None:
+        hub_prefix = (
+            f"https://huggingface.co/datasets/{release['repo_id']}/resolve/"
+            f"{release['commit']}/releases/{dataset}/{version}/"
+        )
+        if not uri.startswith(hub_prefix):
+            raise AcquisitionError(
+                f"Unsupported BOTS reference in {manifest_path}: {uri}"
+            )
+        source_uri = source_prefix + uri[len(hub_prefix) :]
+    else:
+        raise AcquisitionError(f"Unsupported BOTS reference in {manifest_path}: {uri}")
+
+    source = urlsplit(source_uri)
+    key = source.path.lstrip("/")
+    if (
+        parsed.query
+        or parsed.fragment
+        or source.scheme != "s3"
+        or source.netloc != BUCKET
+        or source.query
+        or source.fragment
+        or not KEY_RE.fullmatch(key)
+    ):
+        raise AcquisitionError(f"Unsupported BOTS reference in {manifest_path}: {uri}")
+    return source_uri
+
+
 def manifest_uris() -> list[str]:
-    """Return the sorted, globally unique native BOTS S3 references."""
+    """Return audited S3 identities for every current BOTS manifest reference."""
 
     manifest_paths = sorted(BOTS_ROOT.glob("*/dataset.yaml"))
     if not manifest_paths:
         raise AcquisitionError(f"No BOTS manifests found under {BOTS_ROOT}")
 
+    release = bots_release()
     owners: dict[str, Path] = {}
     for manifest_path in manifest_paths:
         manifest = load_yaml(manifest_path)
+        metadata = manifest.get("metadata") or {}
+        dataset = str(metadata.get("name") or manifest_path.parent.name)
+        version = str(metadata.get("version") or "1.0.0")
         references = (manifest.get("files") or {}).get("references")
         if not isinstance(references, list) or not references:
             raise AcquisitionError(f"No files.references entries in {manifest_path}")
@@ -118,23 +187,19 @@ def manifest_uris() -> list[str]:
                     f"Invalid files.references[{index}] URI in {manifest_path}"
                 )
             uri = reference["uri"]
-            parsed = urlsplit(uri)
-            key = parsed.path.lstrip("/")
-            if (
-                parsed.scheme != "s3"
-                or parsed.netloc != BUCKET
-                or parsed.query
-                or parsed.fragment
-                or not KEY_RE.fullmatch(key)
-            ):
+            source_uri = source_s3_uri(
+                uri,
+                manifest_path=manifest_path,
+                dataset=dataset,
+                version=version,
+                release=release,
+            )
+            if source_uri in owners:
                 raise AcquisitionError(
-                    f"Unsupported BOTS reference in {manifest_path}: {uri}"
+                    f"Duplicate BOTS reference {source_uri} in "
+                    f"{owners[source_uri]} and {manifest_path}"
                 )
-            if uri in owners:
-                raise AcquisitionError(
-                    f"Duplicate BOTS reference {uri} in {owners[uri]} and {manifest_path}"
-                )
-            owners[uri] = manifest_path
+            owners[source_uri] = manifest_path
     return sorted(owners)
 
 

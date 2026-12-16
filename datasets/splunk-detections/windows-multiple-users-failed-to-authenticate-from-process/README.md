@@ -33,7 +33,7 @@ The following analytic detects a source process failing to authenticate with 30 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/purplesharp_multiple_users_from_process_xml/windows-security.log) | `sha256:b9886899bdceb4c3c99aa19eeb23ef00da7df93013e9526815d40bdd1c2c81c1` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/purplesharp_multiple_users_from_process_xml/windows-security.log) | `sha256:b9886899bdceb4c3c99aa19eeb23ef00da7df93013e9526815d40bdd1c2c81c1` |
 
 ## Provenance
 

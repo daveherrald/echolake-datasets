@@ -33,7 +33,7 @@ The following analytic identifies the execution of malicious PowerShell commands
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/malicious_powershell_executed_as_a_service/windows-xml.log) | `sha256:17ecd8e5711484349afaa259d7b1167a360370dd9c417c3fb52d1dbf1ab792c3` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/malicious_powershell_executed_as_a_service/windows-xml.log) | `sha256:17ecd8e5711484349afaa259d7b1167a360370dd9c417c3fb52d1dbf1ab792c3` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic detects the creation of AWS KMS keys with an encryption p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1486/aws_kms_key/asl_ocsf_cloudtrail.json) | `sha256:434647abfc8e32a81f53b03904f60cffbe8116b496a8bbf8e9d963c1228076d0` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1486/aws_kms_key/asl_ocsf_cloudtrail.json) | `sha256:434647abfc8e32a81f53b03904f60cffbe8116b496a8bbf8e9d963c1228076d0` |
 
 ## Provenance
 

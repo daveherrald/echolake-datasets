@@ -38,7 +38,7 @@ Security teams should investigate any instances of such process executions, espe
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/execution_from_rdp_share/execution_from_rdp_share.log) | `sha256:0faecc0797d5b9c320965de44fa7d722abff0f8387df570f65da2e8cb7e7a923` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/execution_from_rdp_share/execution_from_rdp_share.log) | `sha256:0faecc0797d5b9c320965de44fa7d722abff0f8387df570f65da2e8cb7e7a923` |
 
 ## Provenance
 

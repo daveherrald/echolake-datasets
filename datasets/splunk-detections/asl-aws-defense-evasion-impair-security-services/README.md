@@ -31,7 +31,7 @@ The following analytic detects the deletion of critical AWS Security Services co
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/aws_delete_security_services/asl_ocsf_cloudtrail.json) | `sha256:f1fe5bf10e485ba2a28ba03c9a8395b0e674449bc25deb571a2708e8691dbe42` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/aws_delete_security_services/asl_ocsf_cloudtrail.json) | `sha256:f1fe5bf10e485ba2a28ba03c9a8395b0e674449bc25deb571a2708e8691dbe42` |
 
 ## Provenance
 

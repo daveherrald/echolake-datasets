@@ -38,7 +38,7 @@ This technique can be used by attackers to execute arbitrary commands through SS
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ssh_proxy_command/sshproxycommand_windows-sysmon.log) | `sha256:19ba4ba374556d3b04abbd22867dfac95a68a6efc4f68fafb741f2500d922d1f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ssh_proxy_command/sshproxycommand_windows-sysmon.log) | `sha256:19ba4ba374556d3b04abbd22867dfac95a68a6efc4f68fafb741f2500d922d1f` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ Detects the disabling of critical encryption enforcement settings on an ESXi hos
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/esxi_encryption_modified/esxi_encryption_modified.log) | `sha256:0e2ff09e1ad025b09d3b1f1f69f27b0c3f7f8c5d9cb803f0509de7d1c932b943` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/esxi_encryption_modified/esxi_encryption_modified.log) | `sha256:0e2ff09e1ad025b09d3b1f1f69f27b0c3f7f8c5d9cb803f0509de7d1c932b943` |
 
 ## Provenance
 

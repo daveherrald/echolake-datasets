@@ -31,7 +31,7 @@ The following analytic detects the use of the Win32_ScheduledJob WMI class via P
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/win32_scheduledjob_windows-powershell.log) | `sha256:a1ec87412118b5e48d32eadb5c7a66809e431917f76192b3867735951f5df7c7` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/win32_scheduledjob_windows-powershell.log) | `sha256:a1ec87412118b5e48d32eadb5c7a66809e431917f76192b3867735951f5df7c7` |
 
 ## Provenance
 

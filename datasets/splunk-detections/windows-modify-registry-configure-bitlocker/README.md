@@ -31,7 +31,7 @@ This analytic is developed to detect suspicious registry modifications targeting
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/bitlocker_registry_setting/fve-reg.log) | `sha256:2798be4b152c5ae2daf820ad783bed4dd48b59567bb4c7ddb6e41516c26fd288` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/bitlocker_registry_setting/fve-reg.log) | `sha256:2798be4b152c5ae2daf820ad783bed4dd48b59567bb4c7ddb6e41516c26fd288` |
 
 ## Provenance
 

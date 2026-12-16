@@ -38,7 +38,7 @@ same source, which is indicative of active exploitation or reconnaissance agains
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/static_tundra/static_tundra.log) | `sha256:37e5b7a2f14d0784ac0005bb6a71f446952e5552599d98bc2d47fcc9830bd45c` |
+| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/static_tundra/static_tundra.log) | `sha256:37e5b7a2f14d0784ac0005bb6a71f446952e5552599d98bc2d47fcc9830bd45c` |
 
 ## Provenance
 

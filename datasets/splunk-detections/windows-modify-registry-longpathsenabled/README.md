@@ -31,7 +31,7 @@ The following analytic detects a modification to the Windows registry setting "L
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/blackbyte/longpathsenabled/longpath_sysmon.log) | `sha256:710570474e24b169dfb5f45840d051c555a78271f52d8224646871a32cbb0ba8` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/blackbyte/longpathsenabled/longpath_sysmon.log) | `sha256:710570474e24b169dfb5f45840d051c555a78271f52d8224646871a32cbb0ba8` |
 
 ## Provenance
 

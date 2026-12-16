@@ -33,7 +33,7 @@ The following analytic detects the use of PowerView commandlets to discover Wind
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1018/windows_powerview_constrained_delegation_discovery/windows-xml.log) | `sha256:ccd53d097b64b76d990ee1fe9d09d7f52401115e4fa5a9116dade6948e1dac56` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1018/windows_powerview_constrained_delegation_discovery/windows-xml.log) | `sha256:ccd53d097b64b76d990ee1fe9d09d7f52401115e4fa5a9116dade6948e1dac56` |
 
 ## Provenance
 

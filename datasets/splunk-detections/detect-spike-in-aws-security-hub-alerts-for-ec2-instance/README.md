@@ -32,7 +32,7 @@ The following analytic identifies a spike in the number of AWS Security Hub aler
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_securityhub_finding | `aws:securityhub:finding` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/security_hub_ec2_spike/security_hub_ec2_spike.json) | `sha256:879955e21cf56bc8c2815d26b745cdd433c6fd849296d2e7d9634fd4dcce4e56` |
+| aws_securityhub_finding | `aws:securityhub:finding` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/security_hub_ec2_spike/security_hub_ec2_spike.json) | `sha256:879955e21cf56bc8c2815d26b745cdd433c6fd849296d2e7d9634fd4dcce4e56` |
 
 ## Provenance
 

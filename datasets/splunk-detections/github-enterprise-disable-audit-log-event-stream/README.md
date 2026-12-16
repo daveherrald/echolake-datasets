@@ -33,7 +33,7 @@ The following analytic detects when a user disables audit log event streaming in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| http:github | `httpevent` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/github_audit_log_stream_disabled/github.json) | `sha256:20348499251f61ded67ad724efe0e59d3937af1d970438afc9a3bed0e2dc301f` |
+| http:github | `httpevent` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/github_audit_log_stream_disabled/github.json) | `sha256:20348499251f61ded67ad724efe0e59d3937af1d970438afc9a3bed0e2dc301f` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects the addition of new printer drivers by monitoring
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Microsoft-Windows-PrintService/Operational | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_operational.log) | `sha256:b12a10215b2034ab1bd7e5d0d8ec1a15325fcec531cadab8d4d88f89b02462b7` |
+| WinEventLog:Microsoft-Windows-PrintService/Operational | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_operational.log) | `sha256:b12a10215b2034ab1bd7e5d0d8ec1a15325fcec531cadab8d4d88f89b02462b7` |
 
 ## Provenance
 

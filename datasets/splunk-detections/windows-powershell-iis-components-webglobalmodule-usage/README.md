@@ -32,7 +32,7 @@ The following analytic detects the usage of PowerShell Cmdlets - New-WebGlobalMo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/4104_windows-powershell.log) | `sha256:aed9de1b1b28b5b012dd0412b99b9335488d8d74ff5df043ba12b2b994e8d876` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/4104_windows-powershell.log) | `sha256:aed9de1b1b28b5b012dd0412b99b9335488d8d74ff5df043ba12b2b994e8d876` |
 
 ## Provenance
 

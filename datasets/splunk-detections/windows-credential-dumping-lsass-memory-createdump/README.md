@@ -35,7 +35,7 @@ The following analytic detects the use of CreateDump.exe to perform a process du
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.001/atomic_red_team/createdump_windows-sysmon.log) | `sha256:b898327b2b446ba63c13934d50c899eb4b2ee2c722a7c6c4a1dae6c515720001` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.001/atomic_red_team/createdump_windows-sysmon.log) | `sha256:b898327b2b446ba63c13934d50c899eb4b2ee2c722a7c6c4a1dae6c515720001` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic detects CrowdStrike alerts for non-admin accounts with du
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/user_duplicate_password/crowdstrike_user_dup_pwd_cleaned.log) | `sha256:c311054d83d50958e2da48b6d5939f77bcdd064b119359f675400d96d0d8da16` |
+| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/user_duplicate_password/crowdstrike_user_dup_pwd_cleaned.log) | `sha256:c311054d83d50958e2da48b6d5939f77bcdd064b119359f675400d96d0d8da16` |
 
 ## Provenance
 

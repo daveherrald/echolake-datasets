@@ -32,7 +32,7 @@ The following analytic detects the execution of `pkexec` without any command-lin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/pkexec/linux-sysmon.log) | `sha256:fbfff0259a3c7cb00ca277e21ec7fcf3bcab8ca5789747a8168115521eb86c28` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/pkexec/linux-sysmon.log) | `sha256:fbfff0259a3c7cb00ca277e21ec7fcf3bcab8ca5789747a8168115521eb86c28` |
 
 ## Provenance
 

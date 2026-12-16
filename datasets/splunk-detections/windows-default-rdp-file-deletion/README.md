@@ -32,7 +32,7 @@ This detection identifies the deletion of the Default.rdp file from a user’s D
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070.004/rdp_deletion/rdp_file_deleted.log) | `sha256:25af6d9241545d5923e6153b0b12bb52ca0b590abdfa3623ca3e9036572ad4d9` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070.004/rdp_deletion/rdp_file_deleted.log) | `sha256:25af6d9241545d5923e6153b0b12bb52ca0b590abdfa3623ca3e9036572ad4d9` |
 
 ## Provenance
 

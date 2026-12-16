@@ -34,7 +34,7 @@ The following analytic detects failed authentication attempts during the Multi-F
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| gws:reports:login | `gws:reports:login` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/gcp_failed_mfa/gws_login.log) | `sha256:b5e9d7610c13ecb9f542ae66f53807e59a5eae84945c8c943b0f0f609aa1eba1` |
+| gws:reports:login | `gws:reports:login` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/gcp_failed_mfa/gws_login.log) | `sha256:b5e9d7610c13ecb9f542ae66f53807e59a5eae84945c8c943b0f0f609aa1eba1` |
 
 ## Provenance
 

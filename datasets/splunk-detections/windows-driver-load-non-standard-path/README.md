@@ -36,7 +36,7 @@ The following analytic detects the loading of new Kernel Mode Drivers from non-s
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/xml7045_windows-system.log) | `sha256:2caf5413bcc5327ec94744ece2e1bccd7f6415ab8e753ff1b021c98ac2095637` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/xml7045_windows-system.log) | `sha256:2caf5413bcc5327ec94744ece2e1bccd7f6415ab8e753ff1b021c98ac2095637` |
 
 ## Provenance
 

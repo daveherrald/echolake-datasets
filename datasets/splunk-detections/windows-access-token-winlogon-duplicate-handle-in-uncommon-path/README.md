@@ -32,7 +32,7 @@ The following analytic detects a process attempting to duplicate the handle of w
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/brute_duplicate_token/sysmon.log) | `sha256:9b3b95129e5798f2f5d77fdb316ea3f1d19298d29ba6c7ada245a6512ccb2d17` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/brute_duplicate_token/sysmon.log) | `sha256:9b3b95129e5798f2f5d77fdb316ea3f1d19298d29ba6c7ada245a6512ccb2d17` |
 
 ## Provenance
 

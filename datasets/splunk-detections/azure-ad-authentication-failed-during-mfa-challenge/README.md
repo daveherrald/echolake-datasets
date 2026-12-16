@@ -33,7 +33,7 @@ The following analytic identifies failed authentication attempts against an Azur
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/azuread/azure-audit.log) | `sha256:b48398c6c372ba551d569328915058cc6c66554d3b17ce0db297231cecc622fa` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/azuread/azure-audit.log) | `sha256:b48398c6c372ba551d569328915058cc6c66554d3b17ce0db297231cecc622fa` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic identifies a successful single-factor authentication even
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azuread/azure-audit.log) | `sha256:ff4d058c040d14bf97f22959a5b8d1f1ca330fc797a6afd6c3c2776166f302bd` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azuread/azure-audit.log) | `sha256:ff4d058c040d14bf97f22959a5b8d1f1ca330fc797a6afd6c3c2776166f302bd` |
 
 ## Provenance
 

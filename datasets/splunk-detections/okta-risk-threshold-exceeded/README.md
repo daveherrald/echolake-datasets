@@ -34,7 +34,7 @@ The following correlation identifies when a user exceeds a risk threshold based 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| risk_data | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/okta_account_takeover_risk_events/okta_risk.log) | `sha256:828c9f21376292ed36c98262c272fcef1e009ac177c890b8e795dd2a850dad34` |
+| risk_data | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/okta_account_takeover_risk_events/okta_risk.log) | `sha256:828c9f21376292ed36c98262c272fcef1e009ac177c890b8e795dd2a850dad34` |
 
 ## Provenance
 

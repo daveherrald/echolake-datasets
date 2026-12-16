@@ -33,7 +33,7 @@ The following analytic detects process injection into Notepad.exe using Sysmon E
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/sliver/T1055_windows-sysmon.log) | `sha256:1d689c147913ff7f81668a72d37de72c4448ddb3e9a675adaa766cdd1a7fbd6c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/sliver/T1055_windows-sysmon.log) | `sha256:1d689c147913ff7f81668a72d37de72c4448ddb3e9a675adaa766cdd1a7fbd6c` |
 
 ## Provenance
 

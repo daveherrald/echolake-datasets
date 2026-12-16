@@ -34,7 +34,7 @@ The following analytic identifies a local successful authentication event on a W
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1558/windows_kerberos_local_successful_logon/windows-xml.log) | `sha256:e69fc32bb7ec626f5580cb84aefe09244472bb500c84572a800856c5842a0e11` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1558/windows_kerberos_local_successful_logon/windows-xml.log) | `sha256:e69fc32bb7ec626f5580cb84aefe09244472bb500c84572a800856c5842a0e11` |
 
 ## Provenance
 

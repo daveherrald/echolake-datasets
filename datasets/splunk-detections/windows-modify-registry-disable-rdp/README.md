@@ -32,7 +32,7 @@ This analytic is developed to detect suspicious registry modifications that disa
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/disable_rdp/fdenytsconnection-reg.log) | `sha256:04e68b9e1c4289af5b62ba325aa9c753313a520469e176c98a8bc113b1972c1b` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/disable_rdp/fdenytsconnection-reg.log) | `sha256:04e68b9e1c4289af5b62ba325aa9c753313a520469e176c98a8bc113b1972c1b` |
 
 ## Provenance
 

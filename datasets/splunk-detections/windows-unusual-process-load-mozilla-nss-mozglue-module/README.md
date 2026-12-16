@@ -34,7 +34,7 @@ The following analytic identifies processes loading Mozilla NSS-Mozglue librarie
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.003/moz_lib_loaded/mozilla_lib.log) | `sha256:59040b1f2da45ee7a761755281a29f257f3bcb9d993584e7fdc08ed366ed86a0` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.003/moz_lib_loaded/mozilla_lib.log) | `sha256:59040b1f2da45ee7a761755281a29f257f3bcb9d993584e7fdc08ed366ed86a0` |
 
 ## Provenance
 

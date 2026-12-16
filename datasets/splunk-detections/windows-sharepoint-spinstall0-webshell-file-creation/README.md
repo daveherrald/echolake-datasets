@@ -32,7 +32,7 @@ This detection identifies the creation or modification of the "spinstall0.aspx" 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.003/sharepoint_webshell/sysmon_spinstall0.log) | `sha256:ae25e647c1fc51c2290a5782b620fe923f62f6d9d74dd9df935a7cbed79f930f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.003/sharepoint_webshell/sysmon_spinstall0.log) | `sha256:ae25e647c1fc51c2290a5782b620fe923f62f6d9d74dd9df935a7cbed79f930f` |
 
 ## Provenance
 

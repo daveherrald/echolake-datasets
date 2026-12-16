@@ -31,7 +31,7 @@ The following analytic detects potential exploitation of the Adobe ColdFusion vu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/adobe/cve_2023_29360_coldfusion.log) | `sha256:e5cb42faee35dab437a43f451f70564b982bbeadcb4524360296c37aebf6ec7c` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/adobe/cve_2023_29360_coldfusion.log) | `sha256:e5cb42faee35dab437a43f451f70564b982bbeadcb4524360296c37aebf6ec7c` |
 
 ## Provenance
 

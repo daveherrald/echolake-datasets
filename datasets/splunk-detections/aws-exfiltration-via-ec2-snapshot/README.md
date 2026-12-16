@@ -35,7 +35,7 @@ The following analytic detects a series of AWS API calls related to EC2 snapshot
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_snapshot_exfil/aws_cloudtrail_events.json) | `sha256:ac343623bd299b4cbd29b1d718e91b51f00da71fee4fe3de26dca83205676cca` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_snapshot_exfil/aws_cloudtrail_events.json) | `sha256:ac343623bd299b4cbd29b1d718e91b51f00da71fee4fe3de26dca83205676cca` |
 
 ## Provenance
 

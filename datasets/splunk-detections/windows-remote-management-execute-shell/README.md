@@ -32,7 +32,7 @@ The following analytic detects the execution of winrshost.exe initiating CMD or 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.006/wirm_execute_shell/winrshost_pwh.log) | `sha256:548ad04f39f8ec27feb9b17c8099168c145f2e06bff0141b6dff597ece2fd093` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.006/wirm_execute_shell/winrshost_pwh.log) | `sha256:548ad04f39f8ec27feb9b17c8099168c145f2e06bff0141b6dff597ece2fd093` |
 
 ## Provenance
 

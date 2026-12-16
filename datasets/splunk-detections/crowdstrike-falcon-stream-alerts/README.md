@@ -31,7 +31,7 @@ The following analytic is to leverage alerts from CrowdStrike Falcon Event Strea
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/event_stream_events/stream_events.log) | `sha256:2ea730acfa2e472b06208196d9e0c914ce0e192788b220f45b0d10389f449d6b` |
+| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/event_stream_events/stream_events.log) | `sha256:2ea730acfa2e472b06208196d9e0c914ce0e192788b220f45b0d10389f449d6b` |
 
 ## Provenance
 

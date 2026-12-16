@@ -43,7 +43,7 @@ The following analytic identifies the bulk creation of ransomware notes (e.g., .
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/clop/clop_a/windows-sysmon.log) | `sha256:b765f9864bd642603dc8a7a4bd3c23e5b036e4ebed9d2f0ac0716f69870996d3` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/clop/clop_a/windows-sysmon.log) | `sha256:b765f9864bd642603dc8a7a4bd3c23e5b036e4ebed9d2f0ac0716f69870996d3` |
 
 ## Provenance
 

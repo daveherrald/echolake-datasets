@@ -32,7 +32,7 @@ The following analytic detects the execution of the 'c89' command with elevated 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/c89/sysmon_linux.log) | `sha256:0864c729df3a740bb86c474d18d53c3ee48a2e17f5e15ade19d172175d1d1462` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/c89/sysmon_linux.log) | `sha256:0864c729df3a740bb86c474d18d53c3ee48a2e17f5e15ade19d172175d1d1462` |
 
 ## Provenance
 

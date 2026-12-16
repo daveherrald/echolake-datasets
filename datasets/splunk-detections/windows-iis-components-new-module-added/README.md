@@ -32,7 +32,7 @@ The following analytic detects the addition of new IIS modules on a Windows IIS 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| IIS:Configuration:Operational | `IIS:Configuration:Operational` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/IIS-Configuration-Operational.log) | `sha256:264fa3f2c40a79d7cdfd6499acbe91dce9c45a0689c5a0658248204c74cf7883` |
+| IIS:Configuration:Operational | `IIS:Configuration:Operational` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/IIS-Configuration-Operational.log) | `sha256:264fa3f2c40a79d7cdfd6499acbe91dce9c45a0689c5a0658248204c74cf7883` |
 
 ## Provenance
 

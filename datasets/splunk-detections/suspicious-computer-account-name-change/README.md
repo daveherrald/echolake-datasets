@@ -34,7 +34,7 @@ The following analytic detects a suspicious computer account name change in Acti
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/suspicious_computer_account_name_change/windows-xml.log) | `sha256:2ae30662d9290b21e69d3f936844766e82ddda30e469254f03816eabd44afac8` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.002/suspicious_computer_account_name_change/windows-xml.log) | `sha256:2ae30662d9290b21e69d3f936844766e82ddda30e469254f03816eabd44afac8` |
 
 ## Provenance
 

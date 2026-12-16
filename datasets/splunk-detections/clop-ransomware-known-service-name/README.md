@@ -32,7 +32,7 @@ The following analytic identifies the creation of a service with a known name us
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/clop/clop_a/windows-xml.log) | `sha256:77fe4eec48969d5ce0516b692c84ef7ac6155e4796c3acbb60a649be7d5521a3` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/clop/clop_a/windows-xml.log) | `sha256:77fe4eec48969d5ce0516b692c84ef7ac6155e4796c3acbb60a649be7d5521a3` |
 
 ## Provenance
 

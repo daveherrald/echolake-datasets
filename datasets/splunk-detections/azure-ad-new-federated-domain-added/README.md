@@ -34,7 +34,7 @@ The following analytic detects the addition of a new federated domain within an 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.002/new_federated_domain/azure-audit.log) | `sha256:9fa58c9a97146f00c4ca51d24128336f46d0b3ff11528d89fd03a232b4e0e378` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.002/new_federated_domain/azure-audit.log) | `sha256:9fa58c9a97146f00c4ca51d24128336f46d0b3ff11528d89fd03a232b4e0e378` |
 
 ## Provenance
 

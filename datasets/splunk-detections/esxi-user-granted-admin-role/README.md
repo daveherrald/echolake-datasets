@@ -33,7 +33,7 @@ This detection identifies when a user is granted the Administrator role on an ES
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/esxi_admin_role/esxi_admin_role.log) | `sha256:07eddeb84bba145ac2345c65744f2017dd8b0873312576787ce072dec2ca2aa5` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/esxi_admin_role/esxi_admin_role.log) | `sha256:07eddeb84bba145ac2345c65744f2017dd8b0873312576787ce072dec2ca2aa5` |
 
 ## Provenance
 

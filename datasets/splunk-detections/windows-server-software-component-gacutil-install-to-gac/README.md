@@ -33,7 +33,7 @@ The following analytic detects the use of GACUtil.exe to add a DLL into the Glob
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/gacutil_windows-sysmon.log) | `sha256:aee0aef0cb385d96a0c8d2df1bcd8e068a217ec6d326d422f2158d6d7db9d2f9` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/gacutil_windows-sysmon.log) | `sha256:aee0aef0cb385d96a0c8d2df1bcd8e068a217ec6d326d422f2158d6d7db9d2f9` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic detects the loading of known vulnerable Windows drivers, 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1014/windows-system.log) | `sha256:33e6f72f893a469c4aaff50a94d37c157e51b1f2bcf6bacb90a1c44f23781735` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1014/windows-system.log) | `sha256:33e6f72f893a469c4aaff50a94d37c157e51b1f2bcf6bacb90a1c44f23781735` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects the deletion of Linux service unit configuration 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/awfulshred/test1/sysmon_linux.log) | `sha256:397b280dfd3393d982b06930d929a6ae66e4a618fb3324a4d9a20beae740f97a` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/awfulshred/test1/sysmon_linux.log) | `sha256:397b280dfd3393d982b06930d929a6ae66e4a618fb3324a4d9a20beae740f97a` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic detects the execution of AppCmd.exe to install a new modu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/appcmd_install-windows-sysmon.log) | `sha256:40ce3e928d36f590e2ae6dbc9567fb6716f86d967a27fc5ff379af6d7350ef23` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.004/appcmd_install-windows-sysmon.log) | `sha256:40ce3e928d36f590e2ae6dbc9567fb6716f86d967a27fc5ff379af6d7350ef23` |
 
 ## Provenance
 

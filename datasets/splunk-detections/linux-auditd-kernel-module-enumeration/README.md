@@ -34,7 +34,7 @@ The following analytic identifies the use of the 'kmod' process to list kernel m
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1082/linux_auditd_lsmod_new/linux_auditd_new_lsmod.log) | `sha256:abf7f579f94d3e6f0298870555cb985f36e65c29eb9b470b50e1d1f94ed54a9a` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1082/linux_auditd_lsmod_new/linux_auditd_new_lsmod.log) | `sha256:abf7f579f94d3e6f0298870555cb985f36e65c29eb9b470b50e1d1f94ed54a9a` |
 
 ## Provenance
 

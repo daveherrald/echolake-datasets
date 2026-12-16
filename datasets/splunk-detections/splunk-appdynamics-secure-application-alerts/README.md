@@ -41,7 +41,7 @@ By leveraging this information, SOC teams can proactively mitigate security thre
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| AppDynamics Security | `appdynamics_security` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/cisco_secure_app_alerts.log) | `sha256:5f0085892bb50f84cdd9d1d39d45ba888238f4e80820f8da08d82753cca8cfba` |
+| AppDynamics Security | `appdynamics_security` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/cisco_secure_app_alerts.log) | `sha256:5f0085892bb50f84cdd9d1d39d45ba888238f4e80820f8da08d82753cca8cfba` |
 
 ## Provenance
 

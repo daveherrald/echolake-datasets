@@ -32,7 +32,7 @@ The following analytic identifies more than 10 GetPasswordData API calls within 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552/aws_getpassworddata/aws_cloudtrail_events.json) | `sha256:433d484e50f0e48ca86aea8bd6b38b7bfa971705799bc8be05932638122eac99` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552/aws_getpassworddata/aws_cloudtrail_events.json) | `sha256:433d484e50f0e48ca86aea8bd6b38b7bfa971705799bc8be05932638122eac99` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the creation of new .sys files on disk. It levera
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/sysmon_sys_filemod.log) | `sha256:4496bfa4c35bc7cf82cc13661ff6549892b6e76288a5df2cdf2ddfe13fd63362` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/sysmon_sys_filemod.log) | `sha256:4496bfa4c35bc7cf82cc13661ff6549892b6e76288a5df2cdf2ddfe13fd63362` |
 
 ## Provenance
 

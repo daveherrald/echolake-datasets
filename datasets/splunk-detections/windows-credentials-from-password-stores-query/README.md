@@ -36,7 +36,7 @@ The following analytic detects the execution of the Windows OS tool cmdkey.exe, 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_cmdkeylist/cmdkey-sysmon.log) | `sha256:994506c80a916ed0c429d016e12fe5083b81be8e57bc173503acf432b19e18cd` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winpeas/winpeas_cmdkeylist/cmdkey-sysmon.log) | `sha256:994506c80a916ed0c429d016e12fe5083b81be8e57bc173503acf432b19e18cd` |
 
 ## Provenance
 

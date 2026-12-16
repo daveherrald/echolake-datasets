@@ -36,7 +36,7 @@ The following analytic detects rundll32.exe loading a DLL export function by ord
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.011/atomic_red_team/ordinal_windows-sysmon.log) | `sha256:441b465a0e8fb2c2989b11a37aed0485c17dbc75db54eae46fd54f16e4590450` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.011/atomic_red_team/ordinal_windows-sysmon.log) | `sha256:441b465a0e8fb2c2989b11a37aed0485c17dbc75db54eae46fd54f16e4590450` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the addition of new service principal accounts in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_added_service_principal/o365_add_service_principal.log) | `sha256:9c4201dc70e59f59da00d4d21e4a5eca34244ffdc1399ec89acb07857f668a46` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_added_service_principal/o365_add_service_principal.log) | `sha256:9c4201dc70e59f59da00d4d21e4a5eca34244ffdc1399ec89acb07857f668a46` |
 
 ## Provenance
 

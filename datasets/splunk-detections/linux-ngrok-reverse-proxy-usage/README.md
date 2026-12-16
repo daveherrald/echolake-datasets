@@ -33,7 +33,7 @@ The following analytic detects the use of Ngrok on a Linux operating system. It 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ngrok/ngrok_linux-sysmon.log) | `sha256:0957347f2d0dec5dd3c6c78ebe6d4eb9c97a8f36ca65dac08f954bbf69c4737f` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ngrok/ngrok_linux-sysmon.log) | `sha256:0957347f2d0dec5dd3c6c78ebe6d4eb9c97a8f36ca65dac08f954bbf69c4737f` |
 
 ## Provenance
 

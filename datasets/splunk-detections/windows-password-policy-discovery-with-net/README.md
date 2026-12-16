@@ -33,7 +33,7 @@ The following analytic identifies the execution of `net.exe` with command line a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1201/pwd_policy_discovery/windows-sysmon.log) | `sha256:4ea9da4b4b229b1d84cac23d7feffad45f58ae4adda44a943254c0ef3a38aa5a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1201/pwd_policy_discovery/windows-sysmon.log) | `sha256:4ea9da4b4b229b1d84cac23d7feffad45f58ae4adda44a943254c0ef3a38aa5a` |
 
 ## Provenance
 

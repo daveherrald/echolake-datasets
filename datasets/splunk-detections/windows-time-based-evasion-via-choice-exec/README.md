@@ -34,7 +34,7 @@ The following analytic detects the use of choice.exe in batch files as a delay t
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1497.003/time_delay_using_choice_exe/snakekeylogger_choice.log) | `sha256:089bdef853a88aea6b1cd7864997df84dbd2fd120fc9a839f7024bbe351e1113` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1497.003/time_delay_using_choice_exe/snakekeylogger_choice.log) | `sha256:089bdef853a88aea6b1cd7864997df84dbd2fd120fc9a839f7024bbe351e1113` |
 
 ## Provenance
 

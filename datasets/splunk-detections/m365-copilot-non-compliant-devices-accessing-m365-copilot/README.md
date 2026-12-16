@@ -31,7 +31,7 @@ Detects M365 Copilot access from non-compliant or unmanaged devices that violate
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| AuditLogs.SignIns | `o365:graph:api` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/m365_copilot/m365_copilot_access.log) | `sha256:8e4810642666d461b9233e58035946a915a83e5b1f205a8824c35d608a2be823` |
+| AuditLogs.SignIns | `o365:graph:api` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/m365_copilot/m365_copilot_access.log) | `sha256:8e4810642666d461b9233e58035946a915a83e5b1f205a8824c35d608a2be823` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ This detection identifies the use of a remote tool to download virtual machine d
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1005/esxi_vm_download/esxi_vm_download.log) | `sha256:a50666c61f331226509ef462349fc891e46caaad70b1767422aee048f664acef` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1005/esxi_vm_download/esxi_vm_download.log) | `sha256:a50666c61f331226509ef462349fc891e46caaad70b1767422aee048f664acef` |
 
 ## Provenance
 

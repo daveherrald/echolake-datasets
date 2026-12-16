@@ -31,7 +31,7 @@ The following analytic detects the creation of a new Azure Automation account wi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| mscs:azure:audit | `mscs:azure:audit` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/azure_automation_account/azure-activity.log) | `sha256:0c6eb451f9b2857f4d5641e234d26681d41de8ab2cefef8ab9d6c365a99fda72` |
+| mscs:azure:audit | `mscs:azure:audit` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/azure_automation_account/azure-activity.log) | `sha256:0c6eb451f9b2857f4d5641e234d26681d41de8ab2cefef8ab9d6c365a99fda72` |
 
 ## Provenance
 

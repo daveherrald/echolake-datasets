@@ -33,7 +33,7 @@ The following analytic detects the assignment of the 'full_access_as_app' permis
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/full_access_as_app_permission_assigned/full_access_as_app_permission_assigned.log) | `sha256:6afa35e2e8d1d0339d040995dfe23c4387babcf589dc4d21cdd9b32e979c3f14` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/full_access_as_app_permission_assigned/full_access_as_app_permission_assigned.log) | `sha256:6afa35e2e8d1d0339d040995dfe23c4387babcf589dc4d21cdd9b32e979c3f14` |
 
 ## Provenance
 

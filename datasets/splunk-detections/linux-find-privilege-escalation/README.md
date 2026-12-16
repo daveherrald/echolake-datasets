@@ -32,7 +32,7 @@ The following analytic detects the use of the 'find' command with 'sudo' and '-e
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/find/sysmon_linux.log) | `sha256:d8b7ccba84d3d1c7ec679d4b4d71a206e96f1f46214509cc58444374b0f6eb51` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/find/sysmon_linux.log) | `sha256:d8b7ccba84d3d1c7ec679d4b4d71a206e96f1f46214509cc58444374b0f6eb51` |
 
 ## Provenance
 

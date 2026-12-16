@@ -32,7 +32,7 @@ The following analytic identifies potential AWS S3 exfiltration behavior by corr
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_exfil | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_exfil_risk_events/aws_risk.log) | `sha256:44d5e85a9b293178fa05301414cbd4ae84b5d7228ee08e3ad87ecaa346ea31d2` |
+| aws_exfil | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_exfil_risk_events/aws_risk.log) | `sha256:44d5e85a9b293178fa05301414cbd4ae84b5d7228ee08e3ad87ecaa346ea31d2` |
 
 ## Provenance
 

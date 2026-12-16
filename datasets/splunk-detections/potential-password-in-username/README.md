@@ -33,7 +33,7 @@ The following analytic identifies instances where users may have mistakenly ente
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| /var/log/secure | `linux_secure` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.001/password_in_username/linux_secure.log) | `sha256:f699ec722465432009c6133752ee739812e7b97b1d97d733243c5fe85d9062f0` |
+| /var/log/secure | `linux_secure` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.001/password_in_username/linux_secure.log) | `sha256:f699ec722465432009c6133752ee739812e7b97b1d97d733243c5fe85d9062f0` |
 
 ## Provenance
 

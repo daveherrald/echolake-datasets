@@ -31,7 +31,7 @@ The following analytic detects emails in Gsuite containing links to known abuse 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_url/gsuite_susp_url.log) | `sha256:65630ad3fff8065d987a7c9b99a29ad04df46168f97331e7f27a1a4858614002` |
+| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_url/gsuite_susp_url.log) | `sha256:65630ad3fff8065d987a7c9b99a29ad04df46168f97331e7f27a1a4858614002` |
 
 ## Provenance
 

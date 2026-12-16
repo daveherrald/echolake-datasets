@@ -34,7 +34,7 @@ This analysis detects the use of debugger tools within a production environment.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1036/debugger_execution/debugger.log) | `sha256:738a7150e94b4d761efe1021713027b068965e68d68493ed534ce6173b2e9659` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1036/debugger_execution/debugger.log) | `sha256:738a7150e94b4d761efe1021713027b068965e68d68493ed534ce6173b2e9659` |
 
 ## Provenance
 

@@ -35,7 +35,7 @@ The following analytic identifies a suspicious process that is recursively delet
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/swift_slicer/sysmon.log) | `sha256:4173ffa800f02ccd25bc1e9d9bbc35eeb40883d6e8886377db63e34bbe6ce09b` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/swift_slicer/sysmon.log) | `sha256:4173ffa800f02ccd25bc1e9d9bbc35eeb40883d6e8886377db63e34bbe6ce09b` |
 
 ## Provenance
 

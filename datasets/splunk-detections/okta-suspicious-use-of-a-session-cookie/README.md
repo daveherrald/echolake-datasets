@@ -33,7 +33,7 @@ The following analytic identifies suspicious use of a session cookie by detectin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1539/okta_web_session_multiple_ip/okta_web_session_multiple_ip.log) | `sha256:88262a0ccadd5699a50f60d2f6ab628c601ba508db3eccee9e02b0f1266697c9` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1539/okta_web_session_multiple_ip/okta_web_session_multiple_ip.log) | `sha256:88262a0ccadd5699a50f60d2f6ab628c601ba508db3eccee9e02b0f1266697c9` |
 
 ## Provenance
 

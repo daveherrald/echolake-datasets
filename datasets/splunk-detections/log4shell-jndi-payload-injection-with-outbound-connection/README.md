@@ -33,8 +33,8 @@ The following analytic detects Log4Shell JNDI payload injections via outbound co
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| nginx | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/log4j_proxy_logs/log4j_proxy_logs.log) | `sha256:36f9c6971ea83da6c3283a2413f8aa73caaa680c53e90a54b8e44fe29ffed89a` |
-| stream:Splunk_IP | `stream:ip` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/log4j_network_logs/log4j_network_logs.log) | `sha256:0b9ad1d7f14f33fc46f80921c20f9d563a4156f9f8cb6e7b111ba64144015b47` |
+| nginx | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/log4j_proxy_logs/log4j_proxy_logs.log) | `sha256:36f9c6971ea83da6c3283a2413f8aa73caaa680c53e90a54b8e44fe29ffed89a` |
+| stream:Splunk_IP | `stream:ip` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/log4j_network_logs/log4j_network_logs.log) | `sha256:0b9ad1d7f14f33fc46f80921c20f9d563a4156f9f8cb6e7b111ba64144015b47` |
 
 ## Provenance
 

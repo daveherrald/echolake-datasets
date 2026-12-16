@@ -31,7 +31,7 @@ The following analytic identifies anomalous GetObject API activity in AWS, indic
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1530/aws_exfil_high_no_getobject/cloudtrail.json) | `sha256:c71e5bf5d092955415d3a94f446681a1bc55a66f0d765b2cf9b3718edbf7461b` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1530/aws_exfil_high_no_getobject/cloudtrail.json) | `sha256:c71e5bf5d092955415d3a94f446681a1bc55a66f0d765b2cf9b3718edbf7461b` |
 
 ## Provenance
 

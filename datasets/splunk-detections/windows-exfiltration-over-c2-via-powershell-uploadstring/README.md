@@ -32,7 +32,7 @@ The following analytic identifies potential data exfiltration using the PowerShe
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winter-vivern/pwh_uploadstring/windows-powershell-xml.log) | `sha256:9f3b8e132ecf1d75f1b1e91233c58d59787de713efbf4cf6568fa270a278054f` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/winter-vivern/pwh_uploadstring/windows-powershell-xml.log) | `sha256:9f3b8e132ecf1d75f1b1e91233c58d59787de713efbf4cf6568fa270a278054f` |
 
 ## Provenance
 

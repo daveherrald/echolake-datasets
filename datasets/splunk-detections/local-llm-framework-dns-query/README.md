@@ -33,7 +33,7 @@ These queries can reveal unauthorized AI tool usage or data exfiltration risks o
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/local_llms/sysmon_dns.log) | `sha256:fad7741b9a15fe3b0e32740381bf724427997262f4b052e546598964fff35f2c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/local_llms/sysmon_dns.log) | `sha256:fad7741b9a15fe3b0e32740381bf724427997262f4b052e546598964fff35f2c` |
 
 ## Provenance
 

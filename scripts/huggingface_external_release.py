@@ -16,6 +16,7 @@ import io
 import json
 import ssl
 import sys
+import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import date
@@ -92,11 +93,30 @@ def write_if_changed(path: Path, content: str) -> None:
     path.write_text(content, encoding="utf-8")
 
 
+def locked_release(slug: str) -> dict[str, str] | None:
+    """Return a published release lock entry when one exists."""
+
+    path = PUBLISHING_ROOT / "releases.lock.json"
+    if not path.exists():
+        return None
+    lock = json.loads(path.read_text(encoding="utf-8"))
+    release = (lock.get("releases") or {}).get(slug)
+    if release is None:
+        return None
+    if not isinstance(release, dict):
+        raise ValueError(f"locked {slug} release is not a mapping")
+    for field in ("repo_id", "commit"):
+        if not isinstance(release.get(field), str) or not release[field]:
+            raise ValueError(f"locked {slug} release lacks {field}")
+    return release
+
+
 def bots_records() -> tuple[list[dict[str, Any]], int, int]:
     audit = json.loads(BOTS_AUDIT_PATH.read_text(encoding="utf-8"))
     objects = audit.get("objects")
     if not isinstance(objects, dict):
         raise ValueError("BOTS checksum audit lacks objects")
+    release = locked_release("bots")
     records: list[dict[str, Any]] = []
     manifest_count = 0
     for manifest_path in sorted(BOTS_ROOT.glob("*/dataset.yaml")):
@@ -109,29 +129,41 @@ def bots_records() -> tuple[list[dict[str, Any]], int, int]:
         for index, reference in enumerate(references):
             uri = str(reference["uri"])
             parsed = urlsplit(uri)
-            key = parsed.path.lstrip("/")
-            prefix = f"native/{dataset}/"
-            if parsed.scheme != "s3" or parsed.netloc != "echolake-datasets":
+            source_prefix = f"s3://echolake-datasets/native/{dataset}/"
+            if uri.startswith(source_prefix):
+                source_uri = uri
+                relative = uri[len(source_prefix) :]
+            elif release is not None:
+                hub_prefix = (
+                    f"https://huggingface.co/datasets/{release['repo_id']}/resolve/"
+                    f"{release['commit']}/releases/{dataset}/{version}/"
+                )
+                if not uri.startswith(hub_prefix):
+                    raise ValueError(f"unsupported BOTS release source: {uri}")
+                relative = uri[len(hub_prefix) :]
+                source_uri = source_prefix + relative
+            else:
                 raise ValueError(f"unsupported BOTS source: {uri}")
-            if not key.startswith(prefix):
-                raise ValueError(f"BOTS source does not match dataset {dataset}: {uri}")
-            record = objects.get(uri)
+            if parsed.query or parsed.fragment or not relative:
+                raise ValueError(f"unsupported BOTS source: {uri}")
+            record = objects.get(source_uri)
             if not isinstance(record, dict):
-                raise ValueError(f"BOTS audit record missing: {uri}")
+                raise ValueError(f"BOTS audit record missing: {source_uri}")
             digest = str(record.get("sha256") or "")
             if reference.get("checksum") != f"sha256:{digest}":
-                raise ValueError(f"BOTS manifest and audit checksum differ: {uri}")
+                raise ValueError(
+                    f"BOTS manifest and audit checksum differ: {source_uri}"
+                )
             size = record.get("size")
             if not isinstance(size, int) or size < 0:
-                raise ValueError(f"BOTS audit size is invalid: {uri}")
-            relative = key[len(prefix) :]
+                raise ValueError(f"BOTS audit size is invalid: {source_uri}")
             records.append(
                 {
                     "dataset": dataset,
                     "dataset_version": version,
                     "manifest": manifest_path.relative_to(REPOSITORY_ROOT).as_posix(),
                     "reference_index": index,
-                    "source_uri": uri,
+                    "source_uri": source_uri,
                     "path_in_repo": (
                         Path("releases") / dataset / version / relative
                     ).as_posix(),
@@ -235,6 +267,26 @@ def card(
     records: list[dict[str, Any]],
 ) -> str:
     total_bytes = sum(record["bytes"] for record in records)
+    if config.slug == "bots":
+        source_text = """## Source and attribution
+
+Boss of the SOC datasets were created and published by Splunk under CC0-1.0.
+The original projects are [botsv1](https://github.com/splunk/botsv1),
+[botsv2](https://github.com/splunk/botsv2), and
+[botsv3](https://github.com/splunk/botsv3). EchoLake adds replay manifests,
+integrity metadata, and documented time-shifted variants.
+"""
+    else:
+        revision = json.loads(
+            SPLUNK_CATALOG_PATH.read_text(encoding="utf-8")
+        )["attack_data_revision"]
+        source_text = f"""## Source and attribution
+
+Payloads come from [Splunk attack_data](https://github.com/splunk/attack_data)
+at commit `{revision}` and retain the upstream Apache-2.0 license. EchoLake adds
+an integrity-pinned catalog and replay metadata. Detection rule provenance stays
+in the GitHub catalog.
+"""
     return f"""---
 license: {config.license_id}
 pretty_name: {config.title}
@@ -247,6 +299,8 @@ tags:
 # {config.title}
 
 {config.description}
+
+{source_text}
 
 This repository is the immutable payload distribution layer for the
 [EchoLake dataset catalog](https://github.com/daveherrald/echolake-datasets).
@@ -416,6 +470,27 @@ def upload(config: ExternalReleaseConfig, batch_size: int, limit: int | None) ->
     print(f"Upload complete for {config.slug}; current commit {info.sha}")
 
 
+def upload_metadata(config: ExternalReleaseConfig) -> None:
+    try:
+        from huggingface_hub import CommitOperationAdd, HfApi
+    except ImportError as error:
+        raise ValueError("upload-metadata requires huggingface_hub") from error
+    load_release(config)
+    publishing = PUBLISHING_ROOT / config.slug
+    operations = [
+        CommitOperationAdd(path_in_repo=name, path_or_fileobj=publishing / name)
+        for name in ("README.md", "SHA256SUMS", "release.json")
+    ]
+    api = HfApi()
+    result = api.create_commit(
+        repo_id=config.repo_id,
+        repo_type="dataset",
+        operations=operations,
+        commit_message=f"Finalize {config.release_tag} release metadata",
+    )
+    print(f"Release metadata committed for {config.slug}: {result.oid}")
+
+
 def verify_hub(config: ExternalReleaseConfig, commit: str, workers: int) -> None:
     try:
         from huggingface_hub import HfApi, get_token
@@ -431,6 +506,22 @@ def verify_hub(config: ExternalReleaseConfig, commit: str, workers: int) -> None
     if token:
         headers["Authorization"] = f"Bearer {token}"
     context = tls_context()
+    publishing = PUBLISHING_ROOT / config.slug
+    for name in ("README.md", "SHA256SUMS", "release.json"):
+        source = publishing / name
+        url = (
+            f"https://huggingface.co/datasets/{config.repo_id}/resolve/{commit}/"
+            f"{name}"
+        )
+        request = Request(url, headers=headers)
+        digest = hashlib.sha256()
+        size = 0
+        with urlopen(request, timeout=120, context=context) as response:
+            while chunk := response.read(CHUNK_SIZE):
+                digest.update(chunk)
+                size += len(chunk)
+        if size != source.stat().st_size or digest.hexdigest() != local_sha256(source):
+            raise ValueError(f"Hub release metadata mismatch: {name}")
     state = {"files": 0, "bytes": 0}
     lock = Lock()
 
@@ -685,7 +776,14 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "command",
-        choices=("build", "upload", "verify-hub", "mirror-s3", "verify-s3"),
+        choices=(
+            "build",
+            "upload",
+            "upload-metadata",
+            "verify-hub",
+            "mirror-s3",
+            "verify-s3",
+        ),
     )
     parser.add_argument("release", choices=sorted(CONFIGS))
     parser.add_argument("--workers", type=int, default=16)
@@ -703,6 +801,8 @@ def main() -> int:
             build(config, args.workers)
         elif args.command == "upload":
             upload(config, args.batch_size, args.limit)
+        elif args.command == "upload-metadata":
+            upload_metadata(config)
         elif args.command == "verify-hub":
             if not args.commit:
                 raise ValueError("verify-hub requires --commit")
@@ -717,6 +817,7 @@ def main() -> int:
             verify_s3(config, args.commit, args.workers)
     except Exception as error:
         print(f"ERROR {error}", file=sys.stderr)
+        traceback.print_exc()
         return 1
     return 0
 

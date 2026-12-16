@@ -31,7 +31,7 @@ The following analytic identifies attempts to delete AWS Bedrock Knowledge Bases
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/aws_delete_knowledge_base/cloudtrail.json) | `sha256:0074532dade6167059a8b32c6fc31cf16e545d2668686e5c636818b9c77742b5` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/aws_delete_knowledge_base/cloudtrail.json) | `sha256:0074532dade6167059a8b32c6fc31cf16e545d2668686e5c636818b9c77742b5` |
 
 ## Provenance
 

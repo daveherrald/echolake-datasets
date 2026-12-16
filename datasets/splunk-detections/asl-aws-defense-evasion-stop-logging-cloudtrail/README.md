@@ -31,7 +31,7 @@ The following analytic detects `StopLogging` events within AWS CloudTrail logs, 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/asl_ocsf_cloudtrail_2.json) | `sha256:55fa99d9d926006e1be1fe9a696f488e52c2c2341cbd0b3b13791f6cb0daacc8` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/asl_ocsf_cloudtrail_2.json) | `sha256:55fa99d9d926006e1be1fe9a696f488e52c2c2341cbd0b3b13791f6cb0daacc8` |
 
 ## Provenance
 

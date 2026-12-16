@@ -35,7 +35,7 @@ The following analytic detects the addition of NOPASSWD entries to the /etc/sudo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548.003/linux_auditd_nopasswd/linux_auditd_nopasswd2.log) | `sha256:e972c9035a39ee1eb85b9f2b3e7d1fd3d3603714005e34b55e36b1e721b1e117` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548.003/linux_auditd_nopasswd/linux_auditd_nopasswd2.log) | `sha256:e972c9035a39ee1eb85b9f2b3e7d1fd3d3603714005e34b55e36b1e721b1e117` |
 
 ## Provenance
 

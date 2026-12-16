@@ -33,7 +33,7 @@ The following analytic identifies a source endpoint failing to authenticate with
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/purplesharp_invalid_users_kerberos_xml/windows-security.log) | `sha256:5fdf6d4ff1d9495d7b99621de2ac537d4e07d6000d6c24a6b82878ce75085360` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/purplesharp_invalid_users_kerberos_xml/windows-security.log) | `sha256:5fdf6d4ff1d9495d7b99621de2ac537d4e07d6000d6c24a6b82878ce75085360` |
 
 ## Provenance
 

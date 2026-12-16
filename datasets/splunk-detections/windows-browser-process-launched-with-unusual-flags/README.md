@@ -31,7 +31,7 @@ The following analytic detects the use of unusual browser flags, specifically --
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1185/browser_unusual_flag/castle_chrome_shell32.log) | `sha256:c786c3ff82efdd1a76a939fbf18003f576975252fe8e1983d750e22a790a152e` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1185/browser_unusual_flag/castle_chrome_shell32.log) | `sha256:c786c3ff82efdd1a76a939fbf18003f576975252fe8e1983d750e22a790a152e` |
 
 ## Provenance
 

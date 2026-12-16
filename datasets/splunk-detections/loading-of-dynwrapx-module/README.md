@@ -32,7 +32,7 @@ The following analytic detects the loading of the dynwrapx.dll module, which is 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/remcos/remcos_dynwrapx/sysmon_dynwraper.log) | `sha256:36c4ba6a10f1517631d4057f7167bf34d3d39ab98fe78032c0d0463805dafd11` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/remcos/remcos_dynwrapx/sysmon_dynwraper.log) | `sha256:36c4ba6a10f1517631d4057f7167bf34d3d39ab98fe78032c0d0463805dafd11` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ launched more than 5 minutes (300 seconds) after initialization.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_isovalent/cisco_isovalent_process_exec_delayed_shell.log) | `sha256:b4ba624e3b8b822c95f5a53ed659b83d25e72f7cb9087d0d0d91e1d1311766f0` |
+| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_isovalent/cisco_isovalent_process_exec_delayed_shell.log) | `sha256:b4ba624e3b8b822c95f5a53ed659b83d25e72f7cb9087d0d0d91e1d1311766f0` |
 
 ## Provenance
 

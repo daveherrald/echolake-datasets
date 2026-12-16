@@ -32,7 +32,7 @@ The following analytic identifies processes accessing Intelliform Storage Regist
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.001/ie_intelliform_storage/storage2_sim.log) | `sha256:044f999a446c05689259ab5505af841b60274be6489d44b7d9bd539f80eb7f50` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.001/ie_intelliform_storage/storage2_sim.log) | `sha256:044f999a446c05689259ab5505af841b60274be6489d44b7d9bd539f80eb7f50` |
 
 ## Provenance
 

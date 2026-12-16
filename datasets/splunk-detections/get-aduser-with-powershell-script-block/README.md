@@ -32,7 +32,7 @@ The following analytic detects the execution of the `Get-AdUser` PowerShell cmdl
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/AD_discovery/aduser_powershell.log) | `sha256:35aed8d325d2bee434ca6d21bbc0481ddeba9283d7513fd8ae37c93f223936ad` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/AD_discovery/aduser_powershell.log) | `sha256:35aed8d325d2bee434ca6d21bbc0481ddeba9283d7513fd8ae37c93f223936ad` |
 
 ## Provenance
 

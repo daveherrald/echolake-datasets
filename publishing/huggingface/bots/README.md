@@ -11,6 +11,15 @@ tags:
 
 Native multi-source security telemetry from Splunk Boss of the SOC, including original and documented time-shifted EchoLake releases.
 
+## Source and attribution
+
+Boss of the SOC datasets were created and published by Splunk under CC0-1.0.
+The original projects are [botsv1](https://github.com/splunk/botsv1),
+[botsv2](https://github.com/splunk/botsv2), and
+[botsv3](https://github.com/splunk/botsv3). EchoLake adds replay manifests,
+integrity metadata, and documented time-shifted variants.
+
+
 This repository is the immutable payload distribution layer for the
 [EchoLake dataset catalog](https://github.com/daveherrald/echolake-datasets).
 The GitHub catalog carries manifests, provenance, documentation, and integrity

@@ -34,7 +34,7 @@ The following analytic detects the suspicious disable or modify system firewall.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.004/linux_auditd_disable_firewall/linux_auditd_disable_firewall.log) | `sha256:a8a78f7b79d3d633336ba6073f7725fe91cd0a7adcc25eeec77b828d865793ba` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.004/linux_auditd_disable_firewall/linux_auditd_disable_firewall.log) | `sha256:a8a78f7b79d3d633336ba6073f7725fe91cd0a7adcc25eeec77b828d865793ba` |
 
 ## Provenance
 

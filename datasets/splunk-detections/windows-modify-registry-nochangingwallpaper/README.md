@@ -31,7 +31,7 @@ The following analytic detects modifications to the Windows registry aimed at pr
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/no_changing_wallpaper/NoChangingWallPaper.log) | `sha256:2741e106fd85b907949e588eb3da7e06db615f54252a76e688329960a9bdf590` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/no_changing_wallpaper/NoChangingWallPaper.log) | `sha256:2741e106fd85b907949e588eb3da7e06db615f54252a76e688329960a9bdf590` |
 
 ## Provenance
 

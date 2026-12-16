@@ -32,7 +32,7 @@ The following analytic detects the use of the 'dd' command to overwrite files on
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_dd_file_overwrite/sysmon_linux.log) | `sha256:fae1004c0fbba3c4852d202052f87803a9e19f032e0982339f789baf4fd9d322` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_dd_file_overwrite/sysmon_linux.log) | `sha256:fae1004c0fbba3c4852d202052f87803a9e19f032e0982339f789baf4fd9d322` |
 
 ## Provenance
 

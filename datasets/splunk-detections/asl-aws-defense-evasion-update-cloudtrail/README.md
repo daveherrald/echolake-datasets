@@ -31,7 +31,7 @@ The following analytic detects `UpdateTrail` events within AWS CloudTrail logs, 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/update_cloudtrail/asl_ocsf_cloudtrail.json) | `sha256:024c28304af04d4681278e00f1a1db1d240b95a84c4cba0434eaa71b337249b3` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/update_cloudtrail/asl_ocsf_cloudtrail.json) | `sha256:024c28304af04d4681278e00f1a1db1d240b95a84c4cba0434eaa71b337249b3` |
 
 ## Provenance
 

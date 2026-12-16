@@ -33,7 +33,7 @@ The following analytic identifies any user failing to authenticate from 10 or mo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/generic_password_spray/password_spray_attack.log) | `sha256:0b1f90ae5e05cac0d21aa10dbc921734b74e9259674f79c9484ea54d77930807` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/generic_password_spray/password_spray_attack.log) | `sha256:0b1f90ae5e05cac0d21aa10dbc921734b74e9259674f79c9484ea54d77930807` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic identifies potential DLL search order hijacking or DLL si
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1574.001/atomic_red_team/windows-sysmon.log) | `sha256:40453c0adea0094eec5d7bcbc16c1218ce45e8a4fd0d596e9a8a7f9437b8750a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1574.001/atomic_red_team/windows-sysmon.log) | `sha256:40453c0adea0094eec5d7bcbc16c1218ce45e8a4fd0d596e9a8a7f9437b8750a` |
 
 ## Provenance
 

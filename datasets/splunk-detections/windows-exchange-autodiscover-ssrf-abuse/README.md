@@ -35,7 +35,7 @@ This analytic identifies potential exploitation attempts of ProxyShell (CVE-2021
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| ms:iis:splunk | `ms:iis:splunk` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/proxyshell/proxyshell.log) | `sha256:8e65adece8da112eac659bd03ca8bd652d8f237601a077f316f97a2cee805b6c` |
+| ms:iis:splunk | `ms:iis:splunk` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/proxyshell/proxyshell.log) | `sha256:8e65adece8da112eac659bd03ca8bd652d8f237601a077f316f97a2cee805b6c` |
 
 ## Provenance
 

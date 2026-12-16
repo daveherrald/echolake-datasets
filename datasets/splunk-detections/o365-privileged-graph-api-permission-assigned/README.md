@@ -32,7 +32,7 @@ The following analytic detects the assignment of critical Graph API permissions 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/o365_privileged_graph_perm_assigned/o365_privileged_graph_perm_assigned.log) | `sha256:54cfe81e08be3c9d04af3f9bfd41aa340b15d7c7a83fd0083797facc7c9287e0` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/o365_privileged_graph_perm_assigned/o365_privileged_graph_perm_assigned.log) | `sha256:54cfe81e08be3c9d04af3f9bfd41aa340b15d7c7a83fd0083797facc7c9287e0` |
 
 ## Provenance
 

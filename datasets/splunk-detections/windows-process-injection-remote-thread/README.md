@@ -35,7 +35,7 @@ The following analytic detects suspicious remote thread execution in processes s
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/qbot_wermgr2/sysmon_wermgr2.log) | `sha256:50587c0d0e97729ffbd7ae7d5f0ca310db8aeb3084f99a358d4be1930200583e` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/qbot_wermgr2/sysmon_wermgr2.log) | `sha256:50587c0d0e97729ffbd7ae7d5f0ca310db8aeb3084f99a358d4be1930200583e` |
 
 ## Provenance
 

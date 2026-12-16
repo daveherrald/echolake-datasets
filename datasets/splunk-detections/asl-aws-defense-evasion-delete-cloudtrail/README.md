@@ -31,7 +31,7 @@ The following analytic detects AWS `DeleteTrail` events within CloudTrail logs. 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/asl_ocsf_cloudtrail.json) | `sha256:c93dfba3aad5dcf528ff58e2c6461e8804bbe14539ae4b5c55240fb0d8d68235` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/asl_ocsf_cloudtrail.json) | `sha256:c93dfba3aad5dcf528ff58e2c6461e8804bbe14539ae4b5c55240fb0d8d68235` |
 
 ## Provenance
 

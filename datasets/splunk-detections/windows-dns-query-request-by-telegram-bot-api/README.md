@@ -33,7 +33,7 @@ The following analytic detects the execution of a DNS query by a process to the 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1102.002/telegram_api_dns/telegram_dns.log) | `sha256:4b4cd5c56ab3a86c83fd2a1c63e572b8a1baaf0eff29d8dfce32d628ffb9092d` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1102.002/telegram_api_dns/telegram_dns.log) | `sha256:4b4cd5c56ab3a86c83fd2a1c63e572b8a1baaf0eff29d8dfce32d628ffb9092d` |
 
 ## Provenance
 

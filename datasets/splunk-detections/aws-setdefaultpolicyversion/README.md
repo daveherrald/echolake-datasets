@@ -31,7 +31,7 @@ The following analytic detects when a user sets a default policy version in AWS.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_setdefaultpolicyversion/aws_cloudtrail_events.json) | `sha256:2efef04769c68629d65daedfb44d3776c76f5ef5007ad8ddced9ca89ca15672d` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_setdefaultpolicyversion/aws_cloudtrail_events.json) | `sha256:2efef04769c68629d65daedfb44d3776c76f5ef5007ad8ddced9ca89ca15672d` |
 
 ## Provenance
 

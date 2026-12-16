@@ -34,7 +34,7 @@ The following analytic detects the use of the Nishang Invoke-PowerShellTCPOneLin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log) | `sha256:8f71b2a0ef81892551cd6a9ad115b8ec5c42d9f2071547b064c496511898c4e9` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log) | `sha256:8f71b2a0ef81892551cd6a9ad115b8ec5c42d9f2071547b064c496511898c4e9` |
 
 ## Provenance
 

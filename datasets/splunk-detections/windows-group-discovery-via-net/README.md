@@ -45,8 +45,8 @@ The following analytic identifies the execution of `net.exe` with command-line a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-sysmon.log) | `sha256:4372514fa4f0ef23f31e22a050be452392756165077abad62297ad2475143146` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.001/atomic_red_team/windows-sysmon.log) | `sha256:ffee39348e7c01954c0b3689e2eaf309a395cd5aca7f1365a651f6fa4c99216c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-sysmon.log) | `sha256:4372514fa4f0ef23f31e22a050be452392756165077abad62297ad2475143146` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.001/atomic_red_team/windows-sysmon.log) | `sha256:ffee39348e7c01954c0b3689e2eaf309a395cd5aca7f1365a651f6fa4c99216c` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ Detects potentially malicious installation of VMware Installation Bundles (VIBs)
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.006/esxi_malicious_vib/esxi_malicious_vib_forced_install.log) | `sha256:137f78ea3cb76f7b5a2545b7f9b7b3d46e305f931fa4f2042af1539fd0091eff` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.006/esxi_malicious_vib/esxi_malicious_vib_forced_install.log) | `sha256:137f78ea3cb76f7b5a2545b7f9b7b3d46e305f931fa4f2042af1539fd0091eff` |
 
 ## Provenance
 

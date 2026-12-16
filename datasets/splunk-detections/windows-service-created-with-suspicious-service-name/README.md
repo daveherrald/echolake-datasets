@@ -39,7 +39,7 @@ The following analytic detects the creation of a Windows Service with a known su
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/sliver/sliver_windows-system.log) | `sha256:980b20185c9227ef910aaabe435b0ac9e2e6102b3a8cb40c07180fbdca385191` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/sliver/sliver_windows-system.log) | `sha256:980b20185c9227ef910aaabe435b0ac9e2e6102b3a8cb40c07180fbdca385191` |
 
 ## Provenance
 

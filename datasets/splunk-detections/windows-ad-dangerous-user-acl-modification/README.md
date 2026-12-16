@@ -32,7 +32,7 @@ This detection monitors the addition of the following ACLs to an Active Director
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/dacl_abuse/user_dacl_mod_windows-security-xml.log) | `sha256:0fc9b1cd976eff8d6f80a3a9d0e1442eddde2287f89ada10a29ff66e56338d34` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/dacl_abuse/user_dacl_mod_windows-security-xml.log) | `sha256:0fc9b1cd976eff8d6f80a3a9d0e1442eddde2287f89ada10a29ff66e56338d34` |
 
 ## Provenance
 

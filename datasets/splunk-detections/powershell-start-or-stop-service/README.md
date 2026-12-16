@@ -32,7 +32,7 @@ The following analytic identifies the use of PowerShell's Start-Service or Stop-
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/start_stop_service_windows-powershell.log) | `sha256:1c8afc387daee51d92e5477a71e083af7aee474c30dd31725131362261c23520` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/start_stop_service_windows-powershell.log) | `sha256:1c8afc387daee51d92e5477a71e083af7aee474c30dd31725131362261c23520` |
 
 ## Provenance
 

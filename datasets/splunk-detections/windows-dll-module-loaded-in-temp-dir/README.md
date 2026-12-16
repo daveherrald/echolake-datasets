@@ -32,7 +32,7 @@ The following analytic detects instances where a Dynamic Link Library (DLL) is l
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/dll_loaded_in_temp/module_loaded_in_temp.log) | `sha256:f190e90bdefef1523b5af5bade0c217c33efbd0eb8497ea2e812f805c8b1ef72` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/dll_loaded_in_temp/module_loaded_in_temp.log) | `sha256:f190e90bdefef1523b5af5bade0c217c33efbd0eb8497ea2e812f805c8b1ef72` |
 
 ## Provenance
 

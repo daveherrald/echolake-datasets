@@ -34,7 +34,7 @@ The following analytic identifies changes to the Directory Services Restore Mode
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/dsrm_account/windows-sysmon.log) | `sha256:fd1b721d76d5a0d718f08554ccaa162a01acca882c30cef0bf60b1576dcf7378` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/dsrm_account/windows-sysmon.log) | `sha256:fd1b721d76d5a0d718f08554ccaa162a01acca882c30cef0bf60b1576dcf7378` |
 
 ## Provenance
 

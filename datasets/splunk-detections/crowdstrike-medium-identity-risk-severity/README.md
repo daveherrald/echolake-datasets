@@ -31,7 +31,7 @@ The following analytic detects CrowdStrike alerts for Medium Identity Risk Sever
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/riskscore/crowdstrike_riskscore_cleaned.log) | `sha256:41b1a5593ef48a53e359c94e6ba0e319495f81270d6f4681f85001fda79a8fcc` |
+| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/riskscore/crowdstrike_riskscore_cleaned.log) | `sha256:41b1a5593ef48a53e359c94e6ba0e319495f81270d6f4681f85001fda79a8fcc` |
 
 ## Provenance
 

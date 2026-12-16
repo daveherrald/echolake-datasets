@@ -34,7 +34,7 @@ The following analytic identifies URL requests associated with CVE-2022-22965 (S
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/spring4shell_nginx.log) | `sha256:bed7cb8c1272a9593b091be4beb7eefe356ff5a56562dad0fb5f74623db4d340` |
+| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/spring4shell_nginx.log) | `sha256:bed7cb8c1272a9593b091be4beb7eefe356ff5a56562dad0fb5f74623db4d340` |
 
 ## Provenance
 

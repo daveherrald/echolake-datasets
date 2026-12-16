@@ -40,7 +40,7 @@ This means they could steal sensitive data, bypass security tools, and keep acce
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1587.003/add_store_cert/addstore_cert.log) | `sha256:c31b0e86dd5ed796d2f2bcab64c479fe15a895bd0597961dc3746ad8603e4065` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1587.003/add_store_cert/addstore_cert.log) | `sha256:c31b0e86dd5ed796d2f2bcab64c479fe15a895bd0597961dc3746ad8603e4065` |
 
 ## Provenance
 

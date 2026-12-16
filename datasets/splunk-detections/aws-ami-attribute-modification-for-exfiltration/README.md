@@ -32,7 +32,7 @@ The following analytic detects suspicious modifications to AWS AMI attributes, s
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_ami_shared_public/aws_cloudtrail_events.json) | `sha256:f2402c34740a6c324cf61a7523bc8f19abb5a60e3a3426f8b17df620593866cf` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/aws_ami_shared_public/aws_cloudtrail_events.json) | `sha256:f2402c34740a6c324cf61a7523bc8f19abb5a60e3a3426f8b17df620593866cf` |
 
 ## Provenance
 

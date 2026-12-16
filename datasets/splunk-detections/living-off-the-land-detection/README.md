@@ -35,7 +35,7 @@ The following correlation identifies multiple risk events associated with the "L
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| lotl | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218/living_off_the_land/lolbinrisk.log) | `sha256:af1e390e9bbe73e7fa7af7cf63527bbc4617e3a9893f13287d546887f319ac0b` |
+| lotl | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218/living_off_the_land/lolbinrisk.log) | `sha256:af1e390e9bbe73e7fa7af7cf63527bbc4617e3a9893f13287d546887f319ac0b` |
 
 ## Provenance
 

@@ -35,7 +35,7 @@ against Cisco devices exposing Smart Install.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| stream:tcp | `stream:tcp` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/cisco/cisco_smart_install/stream_tcp.log) | `sha256:7f6455cfe9d2ae34714f6540e19fa79f9dae20b2c7690fc6049024c299e6c7e6` |
+| stream:tcp | `stream:tcp` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/cisco/cisco_smart_install/stream_tcp.log) | `sha256:7f6455cfe9d2ae34714f6540e19fa79f9dae20b2c7690fc6049024c299e6c7e6` |
 
 ## Provenance
 

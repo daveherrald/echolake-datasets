@@ -31,7 +31,7 @@ The following analytic detects a CrowdStrike alert with MEDIUM severity indicate
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/medium_alert/crowdstrike_medium_clean.log) | `sha256:a42df9fd01f9452a5098d8d089a47a18aca2c886e1dffea6e2a62dd0b1cff426` |
+| CrowdStrike:Event:Streams | `CrowdStrike:Event:Streams:JSON` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/medium_alert/crowdstrike_medium_clean.log) | `sha256:a42df9fd01f9452a5098d8d089a47a18aca2c886e1dffea6e2a62dd0b1cff426` |
 
 ## Provenance
 

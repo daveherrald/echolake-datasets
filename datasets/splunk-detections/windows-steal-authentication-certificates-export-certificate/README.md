@@ -33,7 +33,7 @@ The following analytic detects the use of the PowerShell cmdlet 'export-certific
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log) | `sha256:f4d5f9368fe075b6f89fe007dca2fca487cf69db4780700aae573469bbc39eed` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log) | `sha256:f4d5f9368fe075b6f89fe007dca2fca487cf69db4780700aae573469bbc39eed` |
 
 ## Provenance
 

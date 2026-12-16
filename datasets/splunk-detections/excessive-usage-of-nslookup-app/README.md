@@ -36,7 +36,7 @@ The following analytic detects excessive usage of the nslookup application, whic
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1048.003/nslookup_exfil/sysmon.log) | `sha256:85fb42529bce83d0788a792a6b511cd84e70682fc531401a93d86174601c3a50` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1048.003/nslookup_exfil/sysmon.log) | `sha256:85fb42529bce83d0788a792a6b511cd84e70682fc531401a93d86174601c3a50` |
 
 ## Provenance
 

@@ -38,7 +38,7 @@ The following analytic detects the restarting or re-enabling of services on Linu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.006/linux_services_restart/auditd_proctitle_service_restart.log) | `sha256:915ab50ad7b5cbf4bb435f1e5eed29d37d6e475da0d7ec2e776fd82fb96f3818` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.006/linux_services_restart/auditd_proctitle_service_restart.log) | `sha256:915ab50ad7b5cbf4bb435f1e5eed29d37d6e475da0d7ec2e776fd82fb96f3818` |
 
 ## Provenance
 

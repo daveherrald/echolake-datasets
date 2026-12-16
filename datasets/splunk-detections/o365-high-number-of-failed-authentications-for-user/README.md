@@ -31,7 +31,7 @@ The following analytic identifies an O365 account experiencing more than 20 fail
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365:management:activity | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.001/o365_high_number_authentications_for_user/o365_high_number_authentications_for_user.log) | `sha256:290be7bb862b8875698081116506ee57d0c074d5b8cd17fbf774583a29ecff94` |
+| o365:management:activity | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.001/o365_high_number_authentications_for_user/o365_high_number_authentications_for_user.log) | `sha256:290be7bb862b8875698081116506ee57d0c074d5b8cd17fbf774583a29ecff94` |
 
 ## Provenance
 

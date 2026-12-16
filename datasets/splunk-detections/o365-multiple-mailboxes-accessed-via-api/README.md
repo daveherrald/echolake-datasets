@@ -32,7 +32,7 @@ The following analytic detects when a high number of Office 365 Exchange mailbox
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/o365_multiple_mailboxes_accessed_via_api/o365_multiple_mailboxes_accessed_via_api.log) | `sha256:cb3acfebbf05a2db04cc4edc1d2657612951c4e1792bcf6a001b259c9a831d5e` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/o365_multiple_mailboxes_accessed_via_api/o365_multiple_mailboxes_accessed_via_api.log) | `sha256:cb3acfebbf05a2db04cc4edc1d2657612951c4e1792bcf6a001b259c9a831d5e` |
 
 ## Provenance
 

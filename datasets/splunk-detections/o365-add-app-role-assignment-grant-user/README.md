@@ -32,7 +32,7 @@ The following analytic detects the addition of an application role assignment gr
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_new_federation/o365_new_federation.json) | `sha256:d28750ced64d812af55e2da1c03041bd6938e5ecc3f18a4699094099682a875a` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_new_federation/o365_new_federation.json) | `sha256:d28750ced64d812af55e2da1c03041bd6938e5ecc3f18a4699094099682a875a` |
 
 ## Provenance
 

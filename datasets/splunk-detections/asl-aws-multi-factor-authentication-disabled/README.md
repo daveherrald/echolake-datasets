@@ -33,7 +33,7 @@ The following analytic detects attempts to disable multi-factor authentication (
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/aws_mfa_disabled/asl_ocsf_cloudtrail.json) | `sha256:6e7fa5d16944c96b3f08bb797a9ba2f43d3beed1269635aefa7ce96882e59a12` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/aws_mfa_disabled/asl_ocsf_cloudtrail.json) | `sha256:6e7fa5d16944c96b3f08bb797a9ba2f43d3beed1269635aefa7ce96882e59a12` |
 
 ## Provenance
 

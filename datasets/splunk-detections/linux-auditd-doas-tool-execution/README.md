@@ -33,7 +33,7 @@ The following analytic detects the execution of the 'doas' tool on a Linux host.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548.003/linux_auditd_doas_new/linux_auditd_new_doas.log) | `sha256:4fb92111f170a7d99ce7e151a1a99edd3d99510b0c7f44735a8f6dd9fcc352e0` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548.003/linux_auditd_doas_new/linux_auditd_new_doas.log) | `sha256:4fb92111f170a7d99ce7e151a1a99edd3d99510b0c7f44735a8f6dd9fcc352e0` |
 
 ## Provenance
 

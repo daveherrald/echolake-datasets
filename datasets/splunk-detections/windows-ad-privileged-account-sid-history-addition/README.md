@@ -33,7 +33,7 @@ The following analytic identifies when the SID of a privileged user is added to 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1134.005/mimikatz/windows-security-xml.log) | `sha256:df8ed3327aa5f3f673775a308adc146fda1dd087e6545cae72db72dd0e4959d4` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1134.005/mimikatz/windows-security-xml.log) | `sha256:df8ed3327aa5f3f673775a308adc146fda1dd087e6545cae72db72dd0e4959d4` |
 
 ## Provenance
 

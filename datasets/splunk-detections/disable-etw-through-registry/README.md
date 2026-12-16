@@ -33,7 +33,7 @@ The following analytic detects modifications to the registry that disable the Ev
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/ransomware_ttp/data2/windows-sysmon.log) | `sha256:b719f8681acc246580b2bfc27e7d4fde91adffbdc42cf91d08a0731c5d879ba4` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/ransomware_ttp/data2/windows-sysmon.log) | `sha256:b719f8681acc246580b2bfc27e7d4fde91adffbdc42cf91d08a0731c5d879ba4` |
 
 ## Provenance
 

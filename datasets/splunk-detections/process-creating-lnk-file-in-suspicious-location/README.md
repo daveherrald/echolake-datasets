@@ -36,7 +36,7 @@ The following analytic detects a process creating a `.lnk` file in suspicious lo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.002/lnk_file_temp_folder/windows-sysmon.log) | `sha256:b48513d5cc0f5ee9edcf487f426fda6812e746b3d8250c8c90c02031f9e282d9` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.002/lnk_file_temp_folder/windows-sysmon.log) | `sha256:b48513d5cc0f5ee9edcf487f426fda6812e746b3d8250c8c90c02031f9e282d9` |
 
 ## Provenance
 

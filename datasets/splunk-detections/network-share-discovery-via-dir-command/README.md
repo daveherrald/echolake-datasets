@@ -31,7 +31,7 @@ The following analytic detects access to Windows administrative SMB shares (Admi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/net_share_discovery_via_dir/smb_access_security_xml.log) | `sha256:b7e6fff909146efbae287e6704ecab9160a36da2e3d72b658684bc07f7370ade` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/net_share_discovery_via_dir/smb_access_security_xml.log) | `sha256:b7e6fff909146efbae287e6704ecab9160a36da2e3d72b658684bc07f7370ade` |
 
 ## Provenance
 

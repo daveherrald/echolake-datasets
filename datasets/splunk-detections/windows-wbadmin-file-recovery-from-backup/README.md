@@ -37,7 +37,7 @@ If confirmed malicious, this action could enable attackers to regain operational
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1565.001/wbadmin_recovery/wbadmin_recovery.log) | `sha256:b84e4684fd9c52ab2cd065313bfc6d40ea327539ce40f5c6f1d53d38d4751af0` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1565.001/wbadmin_recovery/wbadmin_recovery.log) | `sha256:b84e4684fd9c52ab2cd065313bfc6d40ea327539ce40f5c6f1d53d38d4751af0` |
 
 ## Provenance
 

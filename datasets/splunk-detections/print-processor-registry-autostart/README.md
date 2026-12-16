@@ -34,7 +34,7 @@ The following analytic detects suspicious modifications or new entries in the Pr
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/print_reg/sysmon_print.log) | `sha256:fb716a8fa15b9a772c5750211faa75d8e72ed0ff2218d7be4fecce1c7cb58808` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/print_reg/sysmon_print.log) | `sha256:fb716a8fa15b9a772c5750211faa75d8e72ed0ff2218d7be4fecce1c7cb58808` |
 
 ## Provenance
 

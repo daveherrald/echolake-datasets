@@ -35,7 +35,7 @@ The following analytic detects the execution of a COM CLSID through PowerShell. 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.015/pwh_com_object/windows-powershell-xml.log) | `sha256:4dcc608c6f827d40fd1be046334c12e8b6ec2c0363b6cb0b69fefcef7c295b03` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.015/pwh_com_object/windows-powershell-xml.log) | `sha256:4dcc608c6f827d40fd1be046334c12e8b6ec2c0363b6cb0b69fefcef7c295b03` |
 
 ## Provenance
 

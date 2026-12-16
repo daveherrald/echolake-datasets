@@ -31,7 +31,7 @@ The following analytic identifies all SIP (Subject Interface Package) providers 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| powershell://SubjectInterfacePackage | `PwSh:SubjectInterfacePackage` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1553.003/sip/sip_inventory.log) | `sha256:cb3d505da591666d7125bbf6672a3329f56744cf4c04b5a447ee15646d329311` |
+| powershell://SubjectInterfacePackage | `PwSh:SubjectInterfacePackage` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1553.003/sip/sip_inventory.log) | `sha256:cb3d505da591666d7125bbf6672a3329f56744cf4c04b5a447ee15646d329311` |
 
 ## Provenance
 

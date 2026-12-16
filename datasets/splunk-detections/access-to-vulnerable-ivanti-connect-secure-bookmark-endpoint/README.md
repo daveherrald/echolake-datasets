@@ -32,7 +32,7 @@ The following analytic identifies access to the /api/v1/configuration/users/user
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/ivanti_bookmark_web_access.log) | `sha256:3dc8594b9ca06ec70cf6eeff4598d68214c133c3828364a61785ca69eafa2f98` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/ivanti_bookmark_web_access.log) | `sha256:3dc8594b9ca06ec70cf6eeff4598d68214c133c3828364a61785ca69eafa2f98` |
 
 ## Provenance
 

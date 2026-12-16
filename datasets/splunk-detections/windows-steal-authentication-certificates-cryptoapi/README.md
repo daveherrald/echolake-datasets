@@ -32,7 +32,7 @@ The following analytic detects the extraction of authentication certificates usi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-CAPI2/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/capi2-operational.log) | `sha256:b284a95b7ae710a9f00c15db4d779f32490cee68a19c515735862c016c3dafb2` |
+| XmlWinEventLog:Microsoft-Windows-CAPI2/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/capi2-operational.log) | `sha256:b284a95b7ae710a9f00c15db4d779f32490cee68a19c515735862c016c3dafb2` |
 
 ## Provenance
 

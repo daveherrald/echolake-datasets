@@ -35,7 +35,7 @@ The following analytic identifies the creation of a new service on a remote endp
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log) | `sha256:2dd1965c9bc9390fabace178135420380be76452a3785661e5f7fbbb04bb2370` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log) | `sha256:2dd1965c9bc9390fabace178135420380be76452a3785661e5f7fbbb04bb2370` |
 
 ## Provenance
 

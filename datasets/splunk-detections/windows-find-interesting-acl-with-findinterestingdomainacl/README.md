@@ -31,7 +31,7 @@ The following analytic detects the execution of the `Find-InterestingDomainAcl` 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/AD_discovery/windows-powershell-interestingACL-xml.log) | `sha256:76ed7d237df8a158d84a655f43d0960e0c91e26e1b936412f8cb2880a6384dd7` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/AD_discovery/windows-powershell-interestingACL-xml.log) | `sha256:76ed7d237df8a158d84a655f43d0960e0c91e26e1b936412f8cb2880a6384dd7` |
 
 ## Provenance
 

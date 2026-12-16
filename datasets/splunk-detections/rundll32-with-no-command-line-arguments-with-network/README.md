@@ -38,7 +38,7 @@ The following analytic detects the execution of rundll32.exe without command lin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon.log) | `sha256:9065443020ab3e7c6b4787bce83ecd2cca09353ba9f91ef3c4e990b1f41f0a55` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon.log) | `sha256:9065443020ab3e7c6b4787bce83ecd2cca09353ba9f91ef3c4e990b1f41f0a55` |
 
 ## Provenance
 

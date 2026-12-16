@@ -33,7 +33,7 @@ The following analytic identifies the use of protocol handlers executed via the 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/protocol_handlers/protocolhandlers.log) | `sha256:fc059a757bc0e0fc5188ad2eb1c9b478f9227bde97f83c87df8a4aa8e8a234e5` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/protocol_handlers/protocolhandlers.log) | `sha256:fc059a757bc0e0fc5188ad2eb1c9b478f9227bde97f83c87df8a4aa8e8a234e5` |
 
 ## Provenance
 

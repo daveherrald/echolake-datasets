@@ -32,7 +32,7 @@ The following analytic detects the execution of the c99 utility with sudo privil
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/c99/sysmon_linux.log) | `sha256:1c6f8f9fd08952d4ae33d2094a7be0ae12557482fa94522e4d91a9a839dbab9a` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/c99/sysmon_linux.log) | `sha256:1c6f8f9fd08952d4ae33d2094a7be0ae12557482fa94522e4d91a9a839dbab9a` |
 
 ## Provenance
 

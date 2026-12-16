@@ -43,7 +43,7 @@ move laterally, or exfiltrate data, posing a severe threat to the network's secu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon_dllhost.log) | `sha256:5403695c743517b297d5efcec9c609c1a77bb8ac12632df549f0b7bffd2c4959` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon_dllhost.log) | `sha256:5403695c743517b297d5efcec9c609c1a77bb8ac12632df549f0b7bffd2c4959` |
 
 ## Provenance
 

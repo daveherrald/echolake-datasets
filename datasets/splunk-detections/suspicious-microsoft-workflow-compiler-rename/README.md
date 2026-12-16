@@ -39,7 +39,7 @@ The following analytic detects the renaming of microsoft.workflow.compiler.exe, 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1127/atomic_red_team/windows-sysmon.log) | `sha256:489de09c57bf14e5ea903b96ce1d742fa538d3f9389cfc484fcf4b3612158c96` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1127/atomic_red_team/windows-sysmon.log) | `sha256:489de09c57bf14e5ea903b96ce1d742fa538d3f9389cfc484fcf4b3612158c96` |
 
 ## Provenance
 

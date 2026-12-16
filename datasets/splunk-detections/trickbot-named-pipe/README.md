@@ -33,7 +33,7 @@ The following analytic detects the creation or connection to a named pipe associ
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/trickbot/namedpipe/windows-sysmon.log) | `sha256:7e04565fa69ad55e4965b3255ed2885731790b719f6024f727d2497c3044f277` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/trickbot/namedpipe/windows-sysmon.log) | `sha256:7e04565fa69ad55e4965b3255ed2885731790b719f6024f727d2497c3044f277` |
 
 ## Provenance
 

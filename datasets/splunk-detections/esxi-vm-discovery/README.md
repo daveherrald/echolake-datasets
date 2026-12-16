@@ -33,7 +33,7 @@ This detection identifies the use of ESXCLI commands to discover virtual machine
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1673/esxi_vm_discovery/esxi_vm_discovery.log) | `sha256:eedcd884130ddbdafcf0df25c8d7366b782ec79aa3636f463f2c0ca9b0d320f9` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1673/esxi_vm_discovery/esxi_vm_discovery.log) | `sha256:eedcd884130ddbdafcf0df25c8d7366b782ec79aa3636f463f2c0ca9b0d320f9` |
 
 ## Provenance
 

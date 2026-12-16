@@ -32,7 +32,7 @@ The following analytic identifies instances where admin consent is granted to an
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/azure_ad_admin_consent/azure_ad_admin_consent.log) | `sha256:c111f6a37f01782328cb71bc944394c161733978b9eff68a99b72cdf63cad324` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/azure_ad_admin_consent/azure_ad_admin_consent.log) | `sha256:c111f6a37f01782328cb71bc944394c161733978b9eff68a99b72cdf63cad324` |
 
 ## Provenance
 

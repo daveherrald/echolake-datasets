@@ -32,7 +32,7 @@ The following analytic detects when the Kerberos Pre-Authentication flag is disa
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Security | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1558.004/powershell/windows-security.log) | `sha256:4899a063943947445c579098494cd4b64419338f791f7e020f470ab0ea4a8944` |
+| WinEventLog:Security | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1558.004/powershell/windows-security.log) | `sha256:4899a063943947445c579098494cd4b64419338f791f7e020f470ab0ea4a8944` |
 
 ## Provenance
 

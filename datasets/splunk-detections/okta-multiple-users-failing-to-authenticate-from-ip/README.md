@@ -31,7 +31,7 @@ The following analytic identifies instances where more than 10 unique user accou
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/okta_multiple_users_from_ip/okta_multiple_users_from_ip.log) | `sha256:7c37e04ca34ea47c8bc3120573bb33a767feec758aead237c58f2e1a20087ac7` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/okta_multiple_users_from_ip/okta_multiple_users_from_ip.log) | `sha256:7c37e04ca34ea47c8bc3120573bb33a767feec758aead237c58f2e1a20087ac7` |
 
 ## Provenance
 

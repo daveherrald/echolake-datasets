@@ -31,7 +31,7 @@ The following analytic detects a suspicious modification to the Windows registry
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/blackbyte/enablelinkedconnections/blackbyte_sysmon.log) | `sha256:af8d53074f26e61e7faf517b7d56759fd17a27e35781c1b75d207f82f7c4d6bc` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/blackbyte/enablelinkedconnections/blackbyte_sysmon.log) | `sha256:af8d53074f26e61e7faf517b7d56759fd17a27e35781c1b75d207f82f7c4d6bc` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects the execution of the Invoke-ShareFinder PowerShel
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/powerview_sharefinder/windows-powershell.log) | `sha256:c809d36b6f54a3a41a658bcab02f0f32c85d08d0e4b2d47e3760d42d43f03864` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/powerview_sharefinder/windows-powershell.log) | `sha256:c809d36b6f54a3a41a658bcab02f0f32c85d08d0e4b2d47e3760d42d43f03864` |
 
 ## Provenance
 

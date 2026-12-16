@@ -33,7 +33,7 @@ The following analytic detects the use of the findstr command to search for unse
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security.log) | `sha256:56f0d804116265ef36d0b507e774f8538c4dd7a5734cdc8fb747d61f992203c2` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security.log) | `sha256:56f0d804116265ef36d0b507e774f8538c4dd7a5734cdc8fb747d61f992203c2` |
 
 ## Provenance
 

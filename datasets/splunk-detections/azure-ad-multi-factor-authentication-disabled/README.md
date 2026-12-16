@@ -33,7 +33,7 @@ The following analytic detects attempts to disable multi-factor authentication (
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/azuread/azure-audit.log) | `sha256:ba48107ae4f511aa080ed73fa0279c773ccbfd45c12397aa73e8abe63222c6a2` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/azuread/azure-audit.log) | `sha256:ba48107ae4f511aa080ed73fa0279c773ccbfd45c12397aa73e8abe63222c6a2` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ This analytic detects the use of WMIC to delete volume shadow copies, which is a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1490/shadowcopy_del/wmicshadowcopydelete_sysmon.log) | `sha256:b943f1ca687118745fae96c11af10a07f8d91f7b34d6c24757579ee55ad539b7` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1490/shadowcopy_del/wmicshadowcopydelete_sysmon.log) | `sha256:b943f1ca687118745fae96c11af10a07f8d91f7b34d6c24757579ee55ad539b7` |
 
 ## Provenance
 

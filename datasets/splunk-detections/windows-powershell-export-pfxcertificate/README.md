@@ -34,7 +34,7 @@ The following analytic detects the use of the PowerShell cmdlet `export-pfxcerti
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/4104_export_pfxcertificate.log) | `sha256:ae8027241d18e99a9ba932811af9609375cd161a90f16bb260ce4886a4afd9e3` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/4104_export_pfxcertificate.log) | `sha256:ae8027241d18e99a9ba932811af9609375cd161a90f16bb260ce4886a4afd9e3` |
 
 ## Provenance
 

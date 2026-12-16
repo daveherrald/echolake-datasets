@@ -32,7 +32,7 @@ The following analytic identifies instances where admin consent is granted to an
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/o365_admin_consent/o365_admin_consent.log) | `sha256:865fb664283b162535ef27b3cf817c19cf989c15c55d7a6a4c8d0efa296da606` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/o365_admin_consent/o365_admin_consent.log) | `sha256:865fb664283b162535ef27b3cf817c19cf989c15c55d7a6a4c8d0efa296da606` |
 
 ## Provenance
 

@@ -35,7 +35,7 @@ The following analytic detects the use of 'schtasks.exe' to schedule forced syst
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/schtask_shutdown/windows-sysmon.log) | `sha256:cafa411c6706fab418e8f26735a96298de18bc7d041d8702a8c2ad0c819eb98e` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/schtask_shutdown/windows-sysmon.log) | `sha256:cafa411c6706fab418e8f26735a96298de18bc7d041d8702a8c2ad0c819eb98e` |
 
 ## Provenance
 

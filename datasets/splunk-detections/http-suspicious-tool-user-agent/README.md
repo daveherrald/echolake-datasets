@@ -31,7 +31,7 @@ This Splunk query analyzes web access logs to identify and categorize non-browse
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/request_smuggling/nginx_scripting_tools.log) | `sha256:029918dcc44563d959fc56680c28623527ecb4835a6306ecb636c66bb1385da3` |
+| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/request_smuggling/nginx_scripting_tools.log) | `sha256:029918dcc44563d959fc56680c28623527ecb4835a6306ecb636c66bb1385da3` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects API calls to enable S3 bucket replication service
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1119/aws_exfil_datasync/cloudtrail.json) | `sha256:3e61b4eba628eaf58e86401d834e2fa277a01e5fa65e30c34f8c60138332707c` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1119/aws_exfil_datasync/cloudtrail.json) | `sha256:3e61b4eba628eaf58e86401d834e2fa277a01e5fa65e30c34f8c60138332707c` |
 
 ## Provenance
 

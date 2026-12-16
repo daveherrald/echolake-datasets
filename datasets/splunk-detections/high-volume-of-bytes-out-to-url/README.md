@@ -32,7 +32,7 @@ The following analytic detects a high volume of outbound web traffic, specifical
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567/web_upload_nginx/web_upload_nginx.log) | `sha256:82b6c267e8eac610f41db7f061b6a060e894a753a5389fc7d60220b55a465f0e` |
+| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567/web_upload_nginx/web_upload_nginx.log) | `sha256:82b6c267e8eac610f41db7f061b6a060e894a753a5389fc7d60220b55a465f0e` |
 
 ## Provenance
 

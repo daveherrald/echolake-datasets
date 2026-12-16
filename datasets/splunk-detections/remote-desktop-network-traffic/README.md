@@ -35,7 +35,7 @@ The following analytic detects unusual Remote Desktop Protocol (RDP) traffic on 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| conn.log | `bro:conn:json` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/remote_desktop_connection/zeek_conn.log) | `sha256:57926a175cad5cf4a5df8aa208ad02d68ff07c8b65eb0b5138d8a8bfcc8e1590` |
+| conn.log | `bro:conn:json` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/remote_desktop_connection/zeek_conn.log) | `sha256:57926a175cad5cf4a5df8aa208ad02d68ff07c8b65eb0b5138d8a8bfcc8e1590` |
 
 ## Provenance
 

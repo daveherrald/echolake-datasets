@@ -34,9 +34,9 @@ The following analytic detects the rapid creation and deletion of Windows accoun
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Security | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-security.log) | `sha256:c6f43003a4defb5bd31776d931de18c4576a8e22de486790fa519aa76a06b153` |
-| WinEventLog:System | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-system.log) | `sha256:2f64c266ac0aa27c2c76762028c19e2c8d273fd9d4087c2b54ff6c3b9d7abf98` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon.log) | `sha256:334fff113e8d15026a7a1a0d3343643ce7e8a73552b1f33ee476eaa7826cbe42` |
+| WinEventLog:Security | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-security.log) | `sha256:c6f43003a4defb5bd31776d931de18c4576a8e22de486790fa519aa76a06b153` |
+| WinEventLog:System | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-system.log) | `sha256:2f64c266ac0aa27c2c76762028c19e2c8d273fd9d4087c2b54ff6c3b9d7abf98` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon.log) | `sha256:334fff113e8d15026a7a1a0d3343643ce7e8a73552b1f33ee476eaa7826cbe42` |
 
 ## Provenance
 

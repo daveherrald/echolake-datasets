@@ -34,7 +34,7 @@ This detection identifies when all virtual machines on an ESXi host are abruptly
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1529/esxi_bulk_vm_termination/esxi_bulk_vm_termination.log) | `sha256:258f5f3a6a43b615b162fac10b865bfdf75ab450c4735437b4d81d5ab8f17534` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1529/esxi_bulk_vm_termination/esxi_bulk_vm_termination.log) | `sha256:258f5f3a6a43b615b162fac10b865bfdf75ab450c4735437b4d81d5ab8f17534` |
 
 ## Provenance
 

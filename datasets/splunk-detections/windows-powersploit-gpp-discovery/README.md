@@ -31,7 +31,7 @@ The following analytic detects the execution of the Get-GPPPassword PowerShell c
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.006/powershell_gpp_discovery/win-powershell.log) | `sha256:a1a710999a7432a1c4d01e25a3f6852cbe9e93ffcb6a2f4a51fef66d04fcc9a0` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.006/powershell_gpp_discovery/win-powershell.log) | `sha256:a1a710999a7432a1c4d01e25a3f6852cbe9e93ffcb6a2f4a51fef66d04fcc9a0` |
 
 ## Provenance
 

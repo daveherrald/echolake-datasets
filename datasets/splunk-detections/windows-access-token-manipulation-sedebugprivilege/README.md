@@ -47,7 +47,7 @@ The following analytic detects a process enabling the "SeDebugPrivilege" privile
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/sedebugprivilege_token/security-xml.log) | `sha256:0240dfa757167378cee3c3630c66fab48ef52defa25b0bad0f4fea6d391b5c5a` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/brute_ratel/sedebugprivilege_token/security-xml.log) | `sha256:0240dfa757167378cee3c3630c66fab48ef52defa25b0bad0f4fea6d391b5c5a` |
 
 ## Provenance
 

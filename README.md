@@ -96,9 +96,13 @@ See [datasets/bots/README.md](datasets/bots/README.md) for full details.
 
 These are third-party datasets created and published by Splunk. EchoLake adds manifests and integrity metadata for replay. The directories whose names end in `-2026` contain documented time-shifted variants.
 
+Replay payloads are published in the public [EchoLake Boss of the SOC repository on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-bots).
+
 ## Splunk Detection Datasets
 
 1,866 datasets of sample attack data paired with detection logic from Splunk's [Security Content](https://github.com/splunk/security_content) project. Rule and sample-data links are pinned to immutable revisions, and each sample reference includes a SHA-256 integrity value.
+
+Replay payloads are published in the public [EchoLake Splunk Security Content Attack Data repository on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections).
 
 See [datasets/splunk-detections/README.md](datasets/splunk-detections/README.md) for full details.
 

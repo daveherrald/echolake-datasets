@@ -50,7 +50,7 @@ interference from Windows Defender.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/defender_exclusion_sysmon/sysmon.log) | `sha256:9898052d0f26516f344af733a7f58bcfe863848cdf1195549d94737c350bcd28` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/defender_exclusion_sysmon/sysmon.log) | `sha256:9898052d0f26516f344af733a7f58bcfe863848cdf1195549d94737c350bcd28` |
 
 ## Provenance
 

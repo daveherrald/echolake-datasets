@@ -32,7 +32,7 @@ The following analytic identifies a successful Console Login authentication even
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/aws_login_sfa/cloudtrail.json) | `sha256:395d8a667d12577fe83116c5fd0d850ea1b27dd21b1e303d08529869a5872b9a` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/aws_login_sfa/cloudtrail.json) | `sha256:395d8a667d12577fe83116c5fd0d850ea1b27dd21b1e303d08529869a5872b9a` |
 
 ## Provenance
 
