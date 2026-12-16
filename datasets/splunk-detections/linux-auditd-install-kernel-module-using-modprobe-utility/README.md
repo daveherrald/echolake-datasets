@@ -35,7 +35,7 @@ The following analytic detects the installation of a Linux kernel module using t
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.006/linux_auditd_modprobe_new/linux_auditd_new_modprobe.log) | `sha256:66aefc5e9518639993c9739948451a6593899d63e6ee93b0b685191c02627caf` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.006/linux_auditd_modprobe_new/linux_auditd_new_modprobe.log) | `sha256:66aefc5e9518639993c9739948451a6593899d63e6ee93b0b685191c02627caf` |
 
 ## Provenance
 

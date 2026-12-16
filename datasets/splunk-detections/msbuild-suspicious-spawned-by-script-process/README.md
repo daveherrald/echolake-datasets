@@ -34,7 +34,7 @@ The following analytic detects the suspicious spawning of MSBuild.exe by Windows
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1127.001/regsvr32_silent/sysmon.log) | `sha256:ebe13229c08ec03d69122a66ccb8ce223549ed11044d5e08af6b1054c77bb291` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1127.001/regsvr32_silent/sysmon.log) | `sha256:ebe13229c08ec03d69122a66ccb8ce223549ed11044d5e08af6b1054c77bb291` |
 
 ## Provenance
 

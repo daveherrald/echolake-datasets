@@ -35,7 +35,7 @@ The following analytic detects the execution of suspicious command-line argument
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/conti/inf1/windows-sysmon.log) | `sha256:18e8fa48c78c064b56d99a59d7b7845d67df9afc28fdcfa308acee75960b17c8` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/conti/inf1/windows-sysmon.log) | `sha256:18e8fa48c78c064b56d99a59d7b7845d67df9afc28fdcfa308acee75960b17c8` |
 
 ## Provenance
 

@@ -36,7 +36,7 @@ The following analytic detects the use of PowerShell to delete shadow copies via
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/single_event_delete_shadowcopy.log) | `sha256:17928635e5b9155232e07977b274b5c2cfa949b099dafebfbe28e894c839cad8` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/single_event_delete_shadowcopy.log) | `sha256:17928635e5b9155232e07977b274b5c2cfa949b099dafebfbe28e894c839cad8` |
 
 ## Provenance
 

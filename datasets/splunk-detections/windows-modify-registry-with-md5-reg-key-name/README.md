@@ -31,7 +31,7 @@ The following analytic detects potentially malicious registry modifications char
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/njrat_md5_registry_entry/njrat_reg_binary.log) | `sha256:4ddbf311f3159886e51a718202b2d45616798833a08fc1ac99d342f839187112` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/njrat_md5_registry_entry/njrat_reg_binary.log) | `sha256:4ddbf311f3159886e51a718202b2d45616798833a08fc1ac99d342f839187112` |
 
 ## Provenance
 

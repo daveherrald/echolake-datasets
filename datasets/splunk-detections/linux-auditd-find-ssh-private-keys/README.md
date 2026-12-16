@@ -35,7 +35,7 @@ The following analytic detects suspicious attempts to find SSH private keys, whi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.004/linux_auditd_find_ssh_files/auditd_execve_find_ssh.log) | `sha256:e0173cb75d255d82004af19d065bb4da9515b15679444c200ecc292ff3baa81f` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1552.004/linux_auditd_find_ssh_files/auditd_execve_find_ssh.log) | `sha256:e0173cb75d255d82004af19d065bb4da9515b15679444c200ecc292ff3baa81f` |
 
 ## Provenance
 

@@ -50,7 +50,7 @@ The following analytic detects non-Firefox processes accessing the Firefox profi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1555/non_chrome_process_accessing_chrome_default_dir/windows-xml.log) | `sha256:f8cfe7081aaf210146945fe0fa68a8aea843c3b08149172a0147b0065722a3e8` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1555/non_chrome_process_accessing_chrome_default_dir/windows-xml.log) | `sha256:f8cfe7081aaf210146945fe0fa68a8aea843c3b08149172a0147b0065722a3e8` |
 
 ## Provenance
 

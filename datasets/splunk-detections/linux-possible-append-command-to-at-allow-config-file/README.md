@@ -33,7 +33,7 @@ The following analytic detects suspicious command lines that append user entries
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.002/at_execution/sysmon_linux.log) | `sha256:31264a654c6073d29d463a7fec45c18f48b26a5f42f137075420e5382db89b84` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.002/at_execution/sysmon_linux.log) | `sha256:31264a654c6073d29d463a7fec45c18f48b26a5f42f137075420e5382db89b84` |
 
 ## Provenance
 

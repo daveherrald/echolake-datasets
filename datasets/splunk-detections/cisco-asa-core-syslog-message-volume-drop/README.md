@@ -32,7 +32,7 @@ Adversaries may intentionally suppress or reduce the volume of core Cisco ASA sy
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:asa` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_asa/arcane_door/cisco_asa.log) | `sha256:8cf972ca97ab98b064a78b0b61a27d46d4b755f9dcd2c99ae96bf94a7400ced0` |
+| not_applicable | `cisco:asa` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_asa/arcane_door/cisco_asa.log) | `sha256:8cf972ca97ab98b064a78b0b61a27d46d4b755f9dcd2c99ae96bf94a7400ced0` |
 
 ## Provenance
 

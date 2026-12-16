@@ -34,7 +34,7 @@ The following analytic detects a process attempting to delete a scheduled task's
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/taskschedule/sd_delete_windows-sysmon.log) | `sha256:dc674b9030db4675edb2c205c71e8366850e7c7dc8ab3d94de1001a2c35a691f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/taskschedule/sd_delete_windows-sysmon.log) | `sha256:dc674b9030db4675edb2c205c71e8366850e7c7dc8ab3d94de1001a2c35a691f` |
 
 ## Provenance
 

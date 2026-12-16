@@ -31,7 +31,7 @@ The following analytic detects when a content search is initiated within the Off
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/o365_compliance_content_search_started/o365_compliance_content_search_started.log) | `sha256:192e7df641dc2ae704140c8791de6d1071f20aca900166e4db456f44b1234ad4` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/o365_compliance_content_search_started/o365_compliance_content_search_started.log) | `sha256:192e7df641dc2ae704140c8791de6d1071f20aca900166e4db456f44b1234ad4` |
 
 ## Provenance
 

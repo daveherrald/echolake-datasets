@@ -31,7 +31,7 @@ The following analytic detects the use of the Get-CimInstance cmdlet with the -C
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/get_ciminstance_windows-powershell.log) | `sha256:3fd8f82c45ba84705a26a4490510ae8972ad4c9b8e96e30dfee0211cd4c88c90` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/atomic_red_team/get_ciminstance_windows-powershell.log) | `sha256:3fd8f82c45ba84705a26a4490510ae8972ad4c9b8e96e30dfee0211cd4c88c90` |
 
 ## Provenance
 

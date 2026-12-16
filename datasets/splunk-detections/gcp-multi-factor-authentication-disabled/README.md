@@ -33,7 +33,7 @@ The following analytic detects an attempt to disable multi-factor authentication
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| gws:reports:admin | `gws:reports:admin` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/gcp_disable_mfa/gws_admin.log) | `sha256:f3d2fa6a1e78857bf03d606276a19fecb3c26869c423052c401ce34be4be1924` |
+| gws:reports:admin | `gws:reports:admin` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/gcp_disable_mfa/gws_admin.log) | `sha256:f3d2fa6a1e78857bf03d606276a19fecb3c26869c423052c401ce34be4be1924` |
 
 ## Provenance
 

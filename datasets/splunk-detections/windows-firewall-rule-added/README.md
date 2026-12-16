@@ -33,7 +33,7 @@ This detection identifies instances where a Windows Firewall rule is added by mo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.004/firewall_win_event/added_rule/MPSSVC_Rule-Level_Policy_Change-4946.log) | `sha256:3f712cfe84c2aa58513654cafe8355be921aa7436fa9ad9782a9c80575b29624` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.004/firewall_win_event/added_rule/MPSSVC_Rule-Level_Policy_Change-4946.log) | `sha256:3f712cfe84c2aa58513654cafe8355be921aa7436fa9ad9782a9c80575b29624` |
 
 ## Provenance
 

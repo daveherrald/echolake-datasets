@@ -41,7 +41,7 @@ The following analytic detects non-Chrome processes attempting to access the Chr
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/browser_ext_access/security-ext-raw.log) | `sha256:aff1cf9ba8f548939cdae5c96bfa31b2f8d2f6760d5faaddcbeb275d303fd2a3` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/browser_ext_access/security-ext-raw.log) | `sha256:aff1cf9ba8f548939cdae5c96bfa31b2f8d2f6760d5faaddcbeb275d303fd2a3` |
 
 ## Provenance
 

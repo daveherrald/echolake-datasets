@@ -31,7 +31,7 @@ The following analytic detects potential Remote Code Execution (RCE) attempts ex
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ws_ftp/wsftpweb.log) | `sha256:6612f1c70e2117fd92e0bade2dcaa76dd89e1fb2d9f4a347d220a2c6eb63ddb6` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ws_ftp/wsftpweb.log) | `sha256:6612f1c70e2117fd92e0bade2dcaa76dd89e1fb2d9f4a347d220a2c6eb63ddb6` |
 
 ## Provenance
 

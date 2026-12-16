@@ -40,7 +40,7 @@ The following analytic identifies the execution of the native mimikatz.exe binar
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003/credential_extraction/mimikatzwindows-sysmon.log) | `sha256:a414909e4bd23f96d8d1be73157a5c1bcb3d360a2db1949e81dc4cdb06b88879` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003/credential_extraction/mimikatzwindows-sysmon.log) | `sha256:a414909e4bd23f96d8d1be73157a5c1bcb3d360a2db1949e81dc4cdb06b88879` |
 
 ## Provenance
 

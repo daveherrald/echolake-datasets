@@ -40,7 +40,7 @@ This analytic detects modifications to privileged groups in Active Directory, in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-security-esxadmins.log) | `sha256:c7bde8b973fa27199ece3f04bbf6f99a26e317c77c36cd1249af3cdbe6cae767` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/atomic_red_team/windows-security-esxadmins.log) | `sha256:c7bde8b973fa27199ece3f04bbf6f99a26e317c77c36cd1249af3cdbe6cae767` |
 
 ## Provenance
 

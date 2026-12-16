@@ -31,7 +31,7 @@ The following analytic identifies instances where a user has denied consent to a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/azure_ad_user_consent_declined/azure_ad_user_consent_declined.log) | `sha256:f6f733aae61194210162e663c7c833b2e9dbc6efff48ab1680c1a9cb5e1c31ca` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/azure_ad_user_consent_declined/azure_ad_user_consent_declined.log) | `sha256:f6f733aae61194210162e663c7c833b2e9dbc6efff48ab1680c1a9cb5e1c31ca` |
 
 ## Provenance
 

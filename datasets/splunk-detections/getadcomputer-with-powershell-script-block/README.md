@@ -34,7 +34,7 @@ The following analytic detects the execution of the `Get-AdComputer` PowerShell 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/sbl_xml.log) | `sha256:6f0c23eeef584afd7403cbdad06206b6f0861d7d01c8051a7478eae00b012487` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/sbl_xml.log) | `sha256:6f0c23eeef584afd7403cbdad06206b6f0861d7d01c8051a7478eae00b012487` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects when a new certificate is requested or granted ag
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/certify_abuse/certify_esc1_abuse_winsecurity.log) | `sha256:eff127ee1bff7e55f2413f4a344bb28121f560720a694e73f54450285586f15f` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/certify_abuse/certify_esc1_abuse_winsecurity.log) | `sha256:eff127ee1bff7e55f2413f4a344bb28121f560720a694e73f54450285586f15f` |
 
 ## Provenance
 

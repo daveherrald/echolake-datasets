@@ -34,7 +34,7 @@ The following analytic detects the addition of new credentials to Service Princi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.001/azure_ad_service_principal_credentials/azure-audit.log) | `sha256:0a6de8d20356feb056af2d90a17d82012348236f70b67b60a57f680016b7326e` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.001/azure_ad_service_principal_credentials/azure-audit.log) | `sha256:0a6de8d20356feb056af2d90a17d82012348236f70b67b60a57f680016b7326e` |
 
 ## Provenance
 

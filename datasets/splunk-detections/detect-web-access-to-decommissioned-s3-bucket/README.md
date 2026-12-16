@@ -32,8 +32,8 @@ This detection identifies web requests to domains that match previously decommis
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/cloudtrail.json) | `sha256:ef07feb9a4350482e319a4bda9724fd36c452b0e7a19ef8c8dc7dfbf7e5fc38f` |
-| aws_cloudfront_accesslogs | `aws:cloudfront:accesslogs` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/web_cloudfront_access.log) | `sha256:bc6c4d434eeadbd6f7d5524278f9b55ebf7e1e8904b260abd4d2a6a803c9850a` |
+| cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/cloudtrail.json) | `sha256:ef07feb9a4350482e319a4bda9724fd36c452b0e7a19ef8c8dc7dfbf7e5fc38f` |
+| aws_cloudfront_accesslogs | `aws:cloudfront:accesslogs` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/web_cloudfront_access.log) | `sha256:bc6c4d434eeadbd6f7d5524278f9b55ebf7e1e8904b260abd4d2a6a803c9850a` |
 
 ## Provenance
 

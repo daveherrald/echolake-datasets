@@ -38,7 +38,7 @@ The following analytic detects the usage of wevtutil.exe with the "clear-log" pa
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070.001/windows_pwh_log_cleared/wevtutil_clear_log.log) | `sha256:663e23a177f175a8f6f1ce2cfa276e63d2e8acf910812eed6906cb3db8a56d81` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070.001/windows_pwh_log_cleared/wevtutil_clear_log.log) | `sha256:663e23a177f175a8f6f1ce2cfa276e63d2e8acf910812eed6906cb3db8a56d81` |
 
 ## Provenance
 

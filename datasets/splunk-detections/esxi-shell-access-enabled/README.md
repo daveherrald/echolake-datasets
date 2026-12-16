@@ -32,7 +32,7 @@ This detection identifies when the ESXi Shell is enabled on a host, which may in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021/esxi_shell_enabled/esxi_shell_enabled.log) | `sha256:73511f8303132563a8da03b915ecd939a4ba54a6254537df804fc817a112bae7` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021/esxi_shell_enabled/esxi_shell_enabled.log) | `sha256:73511f8303132563a8da03b915ecd939a4ba54a6254537df804fc817a112bae7` |
 
 ## Provenance
 

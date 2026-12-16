@@ -31,7 +31,7 @@ The following analytic identifies the suspicious remote thread execution of the 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/remote_thread/sysmon_wermgr_remote.log) | `sha256:f9c08a8b0ba987f31920be2f8e4663c088bf5af77504452f8401dccdb2ada9ae` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/qakbot/remote_thread/sysmon_wermgr_remote.log) | `sha256:f9c08a8b0ba987f31920be2f8e4663c088bf5af77504452f8401dccdb2ada9ae` |
 
 ## Provenance
 

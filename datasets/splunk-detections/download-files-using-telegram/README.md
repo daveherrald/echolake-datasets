@@ -36,7 +36,7 @@ The following analytic detects suspicious file downloads by the Telegram applica
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/minergate/windows-sysmon.log) | `sha256:0856c2b0ed029c0e657fc3c958922ae391a03a657cafa8f23be1ff0c516d0255` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/minergate/windows-sysmon.log) | `sha256:0856c2b0ed029c0e657fc3c958922ae391a03a657cafa8f23be1ff0c516d0255` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects the use of the AWK command with elevated privileg
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/awk/sysmon_linux.log) | `sha256:0b3d4895b73f06f77339e62b8f29248ccec14a3dcc0a0606bcb94c15832e2b52` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/awk/sysmon_linux.log) | `sha256:0b3d4895b73f06f77339e62b8f29248ccec14a3dcc0a0606bcb94c15832e2b52` |
 
 ## Provenance
 

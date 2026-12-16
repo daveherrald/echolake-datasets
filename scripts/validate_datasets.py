@@ -24,7 +24,20 @@ HUGGING_FACE_COMMIT_URL = re.compile(
     r"[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*/"
     r"resolve/[0-9a-f]{40}/[^?#]+$"
 )
-MIGRATED_REMOTE_FAMILIES = {"bots", "kelsonite", "splunk-detections"}
+MIGRATED_REMOTE_FAMILIES = {
+    "art",
+    "bots",
+    "cloud-data-exfiltration",
+    "ctid-log_clearing",
+    "ctid-log_clearing_full",
+    "ctid-named_pipes",
+    "ctid-process_injection",
+    "currentis-operation-black-start",
+    "kelsonite",
+    "paws-operation-yarn-ball",
+    "php2shell",
+    "splunk-detections",
+}
 MAX_ERROR_DETAILS = 100
 
 

@@ -31,7 +31,7 @@ Detects agentic AI jailbreak attempts that try to establish persistent control o
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| csv | `csv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/m365_copilot/copilot_prompt_logs.csv) | `sha256:40cd34109cba4d1d117b7a56d33c13a9035253f254e20cbc8eba85c8549fec38` |
+| csv | `csv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/m365_copilot/copilot_prompt_logs.csv) | `sha256:40cd34109cba4d1d117b7a56d33c13a9035253f254e20cbc8eba85c8549fec38` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic identifies low, informational, or unknown severity findin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_image_scanning/aws_ecr_scanning_findings_events.json) | `sha256:1236491f0f0998f25ad03935b294756f94d51ed931cb27d447e005c2425d7c48` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_image_scanning/aws_ecr_scanning_findings_events.json) | `sha256:1236491f0f0998f25ad03935b294756f94d51ed931cb27d447e005c2425d7c48` |
 
 ## Provenance
 

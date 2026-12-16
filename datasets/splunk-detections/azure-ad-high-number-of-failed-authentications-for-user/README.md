@@ -32,7 +32,7 @@ The following analytic identifies an Azure AD account experiencing more than 20 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.001/azure_ad_high_number_of_failed_authentications_for_user/azuread.log) | `sha256:1d5c729dc5e864ca2894cceae832ff4119f17a709e1ec33838b3f60baab3af87` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.001/azure_ad_high_number_of_failed_authentications_for_user/azuread.log) | `sha256:1d5c729dc5e864ca2894cceae832ff4119f17a709e1ec33838b3f60baab3af87` |
 
 ## Provenance
 

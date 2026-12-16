@@ -34,7 +34,7 @@ The following analytic detects multiple failed multi-factor authentication (MFA)
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| gws:reports:login | `gws:reports:login` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/multiple_failed_mfa_gws/gws_login.log) | `sha256:47564819e66c99b9991c5690f41eef4ccf1d6f4ee2f676f4a38c02855e088d1b` |
+| gws:reports:login | `gws:reports:login` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/multiple_failed_mfa_gws/gws_login.log) | `sha256:47564819e66c99b9991c5690f41eef4ccf1d6f4ee2f676f4a38c02855e088d1b` |
 
 ## Provenance
 

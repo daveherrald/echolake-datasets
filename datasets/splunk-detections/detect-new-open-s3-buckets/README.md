@@ -31,7 +31,7 @@ The following analytic identifies the creation of open/public S3 buckets in AWS.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1530/aws_s3_public_bucket/aws_cloudtrail_events.json) | `sha256:a7812406c446a6a2c9864f2fe3b07e6b177c18b893dbd2ed0b11b649ddfc7eda` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1530/aws_s3_public_bucket/aws_cloudtrail_events.json) | `sha256:a7812406c446a6a2c9864f2fe3b07e6b177c18b893dbd2ed0b11b649ddfc7eda` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects suspicious process access by spoolsv.exe, potenti
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-sysmon.log) | `sha256:9e71f4c59caa60932c40fe56e8f1ea51c13baf113709775044ce5828a35ebd6f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-sysmon.log) | `sha256:9e71f4c59caa60932c40fe56e8f1ea51c13baf113709775044ce5828a35ebd6f` |
 
 ## Provenance
 

@@ -36,7 +36,7 @@ The following analytic detects the execution of the 'shred' command on a Linux m
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_auditd_shred/auditd_proctitle_shred.log) | `sha256:b56f11257d79b23dda6a48b466e9a4e6ce843e44e8f6256c9989e3154a4eff56` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_auditd_shred/auditd_proctitle_shred.log) | `sha256:b56f11257d79b23dda6a48b466e9a4e6ce843e44e8f6256c9989e3154a4eff56` |
 
 ## Provenance
 

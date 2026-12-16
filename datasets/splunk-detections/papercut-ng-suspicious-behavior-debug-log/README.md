@@ -32,7 +32,7 @@ The following analytic identifies potential exploitation attempts on a PaperCut 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| papercutng | `papercutng` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/papercut/server.log) | `sha256:22962ca7392d81cbd38ee02661c03062e1376f63360526d1079474d42093332c` |
+| papercutng | `papercutng` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/papercut/server.log) | `sha256:22962ca7392d81cbd38ee02661c03062e1376f63360526d1079474d42093332c` |
 
 ## Provenance
 

@@ -22,6 +22,14 @@ The `-2026` versions are identical to the originals except that all timestamps h
 
 Gzip-compressed native logs in text, JSONL, and Windows Event Log XML formats. Each manifest records the format and sourcetype for every object.
 
+## Distribution
+
+Replay payloads are published in the public
+[EchoLake Boss of the SOC repository on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-bots).
+Every manifest pins the full Hub commit and records a SHA-256 checksum. The
+original private S3 objects remain the source archive, and each Hub release has
+a separate commit-addressed S3 mirror.
+
 ## Integrity maintenance
 
 Every remote object in the BOTS manifests has an immutable SHA-256 digest. A completed checkpoint is treated as final, so an ordinary rerun performs no S3 requests. To refresh the catalog after an intentional source change, build a separate checkpoint first:

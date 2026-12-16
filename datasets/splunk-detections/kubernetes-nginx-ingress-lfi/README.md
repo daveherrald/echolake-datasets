@@ -31,7 +31,7 @@ The following analytic detects local file inclusion (LFI) attacks targeting Kube
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| kubernetes | `kube:container:controller` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1212/kubernetes_nginx_lfi_attack/kubernetes_nginx_lfi_attack.log) | `sha256:60e877db8cab698bf8e0299c4b05f1bf44e538732ae16d8588bf6f48c4ef9904` |
+| kubernetes | `kube:container:controller` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1212/kubernetes_nginx_lfi_attack/kubernetes_nginx_lfi_attack.log) | `sha256:60e877db8cab698bf8e0299c4b05f1bf44e538732ae16d8588bf6f48c4ef9904` |
 
 ## Provenance
 

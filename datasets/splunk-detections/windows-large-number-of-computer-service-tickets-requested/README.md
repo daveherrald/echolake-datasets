@@ -33,7 +33,7 @@ The following analytic detects a high volume of Kerberos service ticket requests
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/large_number_computer_service_tickets/windows-security.log) | `sha256:3c2f0c3b7bdba8b4b4887581c7d7331f387a7a7926430eecdba9095473ee8925` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/large_number_computer_service_tickets/windows-security.log) | `sha256:3c2f0c3b7bdba8b4b4887581c7d7331f387a7a7926430eecdba9095473ee8925` |
 
 ## Provenance
 

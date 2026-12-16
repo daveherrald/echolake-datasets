@@ -35,7 +35,7 @@ The following analytic identifies the creation of a new kernel mode driver using
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/sc_kernel.log) | `sha256:0cee03d7cb87d913abba84c916afd8d8f5fa2afb641dd0b140f98b233aed5a22` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/drivers/sc_kernel.log) | `sha256:0cee03d7cb87d913abba84c916afd8d8f5fa2afb641dd0b140f98b233aed5a22` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ This analytic is looking for when an ACL is applied to an OU which denies listin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/dacl_abuse/hidden_ou_windows-security-xml.log) | `sha256:bc93baaea9c8e66f2602f128074683e6b69b6e0c8206f93ab816f4786e38b67b` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/dacl_abuse/hidden_ou_windows-security-xml.log) | `sha256:bc93baaea9c8e66f2602f128074683e6b69b6e0c8206f93ab816f4786e38b67b` |
 
 ## Provenance
 

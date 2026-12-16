@@ -32,7 +32,7 @@ The following analytic identifies the assignment of sensitive and privileged Azu
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/o365_azure_workload_events/o365_azure_workload_events.log) | `sha256:425490f713e83ea96714014ce4ac8f7c09a4d3eb43c41a3a2977a88830fea5dc` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/o365_azure_workload_events/o365_azure_workload_events.log) | `sha256:425490f713e83ea96714014ce4ac8f7c09a4d3eb43c41a3a2977a88830fea5dc` |
 
 ## Provenance
 

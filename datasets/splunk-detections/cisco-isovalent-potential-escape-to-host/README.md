@@ -32,7 +32,7 @@ This analytic detects potential container escape or reconnaissance attempts by m
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1611/cisco_isovalent_k8_escape/cisco_isovalent.log) | `sha256:b27a22a9bcae4e4fdb597ebb7a5b9dcbfe80609608ec76ee833d3f303a684bd5` |
+| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1611/cisco_isovalent_k8_escape/cisco_isovalent.log) | `sha256:b27a22a9bcae4e4fdb597ebb7a5b9dcbfe80609608ec76ee833d3f303a684bd5` |
 
 ## Provenance
 

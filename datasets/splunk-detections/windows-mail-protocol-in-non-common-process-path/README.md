@@ -31,7 +31,7 @@ The following analytic detects a Windows application establishing an SMTP connec
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/agent_tesla/agent_tesla_smtp/sysmon.log) | `sha256:5406650ca0739861eecf0db74077c3bfeb7d499bae51e199c62d7e220a7af748` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/agent_tesla/agent_tesla_smtp/sysmon.log) | `sha256:5406650ca0739861eecf0db74077c3bfeb7d499bae51e199c62d7e220a7af748` |
 
 ## Provenance
 

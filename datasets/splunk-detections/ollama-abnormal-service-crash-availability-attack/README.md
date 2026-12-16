@@ -31,7 +31,7 @@ Detects critical service crashes, fatal errors, and abnormal process termination
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| app.log | `ollama:server` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/ollama/app.log) | `sha256:235644816f41c36d3b4106de98581f60510932db90e8e1efa26198942feb8007` |
+| app.log | `ollama:server` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/ollama/app.log) | `sha256:235644816f41c36d3b4106de98581f60510932db90e8e1efa26198942feb8007` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic identifies potential exploitation of Windows Exchange ser
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| proxyshell | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/proxyshell/proxyshell-risk.log) | `sha256:8b82b73170923cafaaf33618f15b2fa5730f7f72d8a3c49bf83606f31d58d891` |
+| proxyshell | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/proxyshell/proxyshell-risk.log) | `sha256:8b82b73170923cafaaf33618f15b2fa5730f7f72d8a3c49bf83606f31d58d891` |
 
 ## Provenance
 

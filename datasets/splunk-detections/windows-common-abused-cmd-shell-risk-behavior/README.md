@@ -47,7 +47,7 @@ The following analytic identifies instances where four or more distinct detectio
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| risk | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/risk_behavior/abused_commandline/risk_recon.log) | `sha256:2852ad51e673f627b421195a0b398501b516b8be7428f366a5810a55a9ee9640` |
+| risk | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/risk_behavior/abused_commandline/risk_recon.log) | `sha256:2852ad51e673f627b421195a0b398501b516b8be7428f366a5810a55a9ee9640` |
 
 ## Provenance
 

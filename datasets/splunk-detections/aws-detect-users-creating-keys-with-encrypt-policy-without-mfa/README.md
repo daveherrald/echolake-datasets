@@ -32,7 +32,7 @@ The following analytic detects the creation of AWS KMS keys with an encryption p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1486/aws_kms_key/aws_cloudtrail_events.json) | `sha256:8c6869476565588356d30a0c20d3767b2d64de8f871af2e97b2b0d57c4cc64b7` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1486/aws_kms_key/aws_cloudtrail_events.json) | `sha256:8c6869476565588356d30a0c20d3767b2d64de8f871af2e97b2b0d57c4cc64b7` |
 
 ## Provenance
 

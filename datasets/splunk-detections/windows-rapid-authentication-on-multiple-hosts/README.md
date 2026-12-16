@@ -32,7 +32,7 @@ The following analytic detects a source computer authenticating to 30 or more re
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security.log) | `sha256:a76e4028d98dd2aff247e846c90d648fcf2c6481574312b985ed637e8f22654d` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security.log) | `sha256:a76e4028d98dd2aff247e846c90d648fcf2c6481574312b985ed637e8f22654d` |
 
 ## Provenance
 

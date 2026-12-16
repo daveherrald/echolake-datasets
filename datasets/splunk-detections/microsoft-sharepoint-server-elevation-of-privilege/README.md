@@ -31,7 +31,7 @@ The following analytic detects potential exploitation attempts against Microsoft
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/sharepoint/sharepointeop.log) | `sha256:b9e9d86a90a6dc35d8ddfd88225a68ad000ca5363a9ca7f69255b179d2d71795` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/sharepoint/sharepointeop.log) | `sha256:b9e9d86a90a6dc35d8ddfd88225a68ad000ca5363a9ca7f69255b179d2d71795` |
 
 ## Provenance
 

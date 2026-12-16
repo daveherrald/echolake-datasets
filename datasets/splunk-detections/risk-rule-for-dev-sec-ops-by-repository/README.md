@@ -31,7 +31,7 @@ The following analytic identifies high-risk activities within repositories by co
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_ecr_risk_dataset.log | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/risk_dataset/aws_ecr_risk_dataset.log) | `sha256:a64c7c5a2c4cfc8517957e532126759a110bfb834e6f77462587915f2c803dac` |
+| aws_ecr_risk_dataset.log | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/risk_dataset/aws_ecr_risk_dataset.log) | `sha256:a64c7c5a2c4cfc8517957e532126759a110bfb834e6f77462587915f2c803dac` |
 
 ## Provenance
 

@@ -35,7 +35,7 @@ The following analytic detects suspicious attempts to find credentials stored in
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1555.005/linux_auditd_find_password_db/auditd_execve_pwd_mgr.log) | `sha256:39db8895bc4dca2bd908f9dc09e1a0701c5827f3ee8090c5cb07ca2052f1cc9e` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1555.005/linux_auditd_find_password_db/auditd_execve_pwd_mgr.log) | `sha256:39db8895bc4dca2bd908f9dc09e1a0701c5827f3ee8090c5cb07ca2052f1cc9e` |
 
 ## Provenance
 

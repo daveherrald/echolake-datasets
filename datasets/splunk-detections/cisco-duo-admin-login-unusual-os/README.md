@@ -31,7 +31,7 @@ The following analytic identifies Duo admin login attempts from operating system
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| duo | `cisco:duo:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_unusual_admin_login/cisco_duo_activity.json) | `sha256:f227990d742fbca024a6a2e6eefabef088c3558849985ae2ef14deb2c97bc9fb` |
+| duo | `cisco:duo:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_unusual_admin_login/cisco_duo_activity.json) | `sha256:f227990d742fbca024a6a2e6eefabef088c3558849985ae2ef14deb2c97bc9fb` |
 
 ## Provenance
 

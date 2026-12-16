@@ -32,7 +32,7 @@ The following analytic detects multiple failed attempts to assume an AWS IAM rol
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1580/aws_iam_assume_role_policy_brute_force/aws_iam_assume_role_policy_brute_force.json) | `sha256:93d0288274b8b32c8289df0f2226cea26adf3ccc9989f5e7c1a9fff1b25ae258` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1580/aws_iam_assume_role_policy_brute_force/aws_iam_assume_role_policy_brute_force.json) | `sha256:93d0288274b8b32c8289df0f2226cea26adf3ccc9989f5e7c1a9fff1b25ae258` |
 
 ## Provenance
 

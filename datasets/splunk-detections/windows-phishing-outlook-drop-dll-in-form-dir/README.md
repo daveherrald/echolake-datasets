@@ -31,7 +31,7 @@ The following analytic detects the creation of a DLL file by an outlook.exe proc
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566/outlook_dropped_dll/outlook_phishing_form_dll.log) | `sha256:f0d3ae297ea4da4d0d7ea634a7a9dfc8b51bf8f0ec8602d610fe607205a0c0d0` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566/outlook_dropped_dll/outlook_phishing_form_dll.log) | `sha256:f0d3ae297ea4da4d0d7ea634a7a9dfc8b51bf8f0ec8602d610fe607205a0c0d0` |
 
 ## Provenance
 

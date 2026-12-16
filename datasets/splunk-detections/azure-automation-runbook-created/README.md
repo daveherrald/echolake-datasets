@@ -31,7 +31,7 @@ The following analytic detects the creation of a new Azure Automation Runbook wi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| mscs:azure:audit | `mscs:azure:audit` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azure_automation_runbook/azure-activity.log) | `sha256:e9f580e9d787107b96211d2129d3ed9b9b9dd5a4478bc456acb27a561c945b66` |
+| mscs:azure:audit | `mscs:azure:audit` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/azure_automation_runbook/azure-activity.log) | `sha256:e9f580e9d787107b96211d2129d3ed9b9b9dd5a4478bc456acb27a561c945b66` |
 
 ## Provenance
 

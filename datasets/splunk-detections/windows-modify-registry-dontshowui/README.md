@@ -31,7 +31,7 @@ The following analytic detects modifications to the Windows Error Reporting regi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/wer_dontshowui/dontshowui_sys.log) | `sha256:e80d336729e1f1bdbb265d0250fc3a98f7b997950bddd66a7718fb1fdec08d76` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/wer_dontshowui/dontshowui_sys.log) | `sha256:e80d336729e1f1bdbb265d0250fc3a98f7b997950bddd66a7718fb1fdec08d76` |
 
 ## Provenance
 

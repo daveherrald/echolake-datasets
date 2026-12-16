@@ -34,7 +34,7 @@ The following analytic detects the suspicious add user account type. This behavi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/linux_auditd_add_user_type/linux_auditd_add_user_type.log) | `sha256:02a215dce6d3fe714956104aa529a7a608840f53419b38d69efa1e752d91de82` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/linux_auditd_add_user_type/linux_auditd_add_user_type.log) | `sha256:02a215dce6d3fe714956104aa529a7a608840f53419b38d69efa1e752d91de82` |
 
 ## Provenance
 

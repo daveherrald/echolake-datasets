@@ -31,7 +31,7 @@ The following analytic detects an AWS CloudTrail event where a user with permiss
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_updateloginprofile/aws_cloudtrail_events.json) | `sha256:8103aa638715ea463e633dc616076d7c6ff1838d796d712647cbd9a7f630278b` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_updateloginprofile/aws_cloudtrail_events.json) | `sha256:8103aa638715ea463e633dc616076d7c6ff1838d796d712647cbd9a7f630278b` |
 
 ## Provenance
 

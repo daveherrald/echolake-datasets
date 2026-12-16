@@ -31,7 +31,7 @@ The following analytic identifies the registration of a new Multi-Factor Authent
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/asl_ocsf_cloudtrail.json) | `sha256:a4cbcf8c6d05debe74c954569ac514110bb9346f01201c008c194da2fcad3d2f` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/asl_ocsf_cloudtrail.json) | `sha256:a4cbcf8c6d05debe74c954569ac514110bb9346f01201c008c194da2fcad3d2f` |
 
 ## Provenance
 

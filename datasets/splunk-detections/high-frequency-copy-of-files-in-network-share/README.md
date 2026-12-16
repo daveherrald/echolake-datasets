@@ -33,7 +33,7 @@ The following analytic detects a high frequency of file copying or moving within
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/high_frequency_copy_of_files_in_network_share/windows-xml.log) | `sha256:e21a1fb8a7fd9f6d9c56c767a6afe887b75ff6a4c27084da64407164d69de522` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1537/high_frequency_copy_of_files_in_network_share/windows-xml.log) | `sha256:e21a1fb8a7fd9f6d9c56c767a6afe887b75ff6a4c27084da64407164d69de522` |
 
 ## Provenance
 

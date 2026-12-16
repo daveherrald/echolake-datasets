@@ -32,7 +32,7 @@ The following analytic identifies a statistically significant increase in access
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/4662_ad_enum/4662_priv_events.log) | `sha256:1bad18760ace634ca3163b3409b5e5d06478d62e2c56ff6db8b3120eaf2bd38c` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1087.002/4662_ad_enum/4662_priv_events.log) | `sha256:1bad18760ace634ca3163b3409b5e5d06478d62e2c56ff6db8b3120eaf2bd38c` |
 
 ## Provenance
 

@@ -41,7 +41,7 @@ The following analytic identifies the execution of `nltest.exe` with command-lin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1482/atomic_red_team/windows-sysmon.log) | `sha256:e84ac5f6c9b1798ae2df464b8238179736c70f42306b02863cf4d3d79cfc5e3f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1482/atomic_red_team/windows-sysmon.log) | `sha256:e84ac5f6c9b1798ae2df464b8238179736c70f42306b02863cf4d3d79cfc5e3f` |
 
 ## Provenance
 

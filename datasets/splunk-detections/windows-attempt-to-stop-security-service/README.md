@@ -38,7 +38,7 @@ The following analytic detects attempts to stop security-related services on an 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/win_defend_service_stop/windows-sysmon.log) | `sha256:f9dc84160d71a405117cbf792cb724bfe2779d1e0406e9be387ba591ceaacd71` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/win_defend_service_stop/windows-sysmon.log) | `sha256:f9dc84160d71a405117cbf792cb724bfe2779d1e0406e9be387ba591ceaacd71` |
 
 ## Provenance
 

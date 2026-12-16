@@ -32,7 +32,7 @@ The following analytic detects a Kerberos Ticket Granting Ticket (TGT) request u
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/kerberos_tgt_request_using_rc4_encryption/windows-xml.log) | `sha256:3a13b5380b75184d34fe181d4c5ae5a94bf7bf5a671c3a320ebf0c7b738c5ffc` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/kerberos_tgt_request_using_rc4_encryption/windows-xml.log) | `sha256:3a13b5380b75184d34fe181d4c5ae5a94bf7bf5a671c3a320ebf0c7b738c5ffc` |
 
 ## Provenance
 

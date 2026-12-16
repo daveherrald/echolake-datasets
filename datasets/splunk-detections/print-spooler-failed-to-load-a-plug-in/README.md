@@ -33,7 +33,7 @@ The following analytic detects driver load errors in the Windows PrintService Ad
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Microsoft-Windows-PrintService/Admin | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_admin.log) | `sha256:494d2ecc8b6ef3387088f6eadd1e25e6d03df159bf461ce314cc7f24245e71a6` |
+| WinEventLog:Microsoft-Windows-PrintService/Admin | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_admin.log) | `sha256:494d2ecc8b6ef3387088f6eadd1e25e6d03df159bf461ce314cc7f24245e71a6` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic detects suspicious database file and directory discovery 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1083/linux_auditd_find_db/linux_auditd_find_db.log) | `sha256:75b966d793aa00b6ab7df0ad35964b7a1cc9afca230942640ef12a09a50925b3` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1083/linux_auditd_find_db/linux_auditd_find_db.log) | `sha256:75b966d793aa00b6ab7df0ad35964b7a1cc9afca230942640ef12a09a50925b3` |
 
 ## Provenance
 

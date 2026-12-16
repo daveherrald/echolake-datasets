@@ -36,7 +36,7 @@ The following analytic detects the execution of an arbitrary DLL by the Windows 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055.001/rasautou/windows-sysmon.log) | `sha256:14017e4054137da4ab9a94f17ba71b5ac4a2750dfd0d56f24f269801747580e6` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1055.001/rasautou/windows-sysmon.log) | `sha256:14017e4054137da4ab9a94f17ba71b5ac4a2750dfd0d56f24f269801747580e6` |
 
 ## Provenance
 

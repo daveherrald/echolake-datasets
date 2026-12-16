@@ -34,7 +34,7 @@ The following analytic detects suspicious file permissions modifications using t
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.002/linux_auditd_chattr_i/auditd_proctitle_chattr.log) | `sha256:7a04bee8117fe563b70b190b7d555671056c6f7e9e6e49c0d4c6c1ff114697ef` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.002/linux_auditd_chattr_i/auditd_proctitle_chattr.log) | `sha256:7a04bee8117fe563b70b190b7d555671056c6f7e9e6e49c0d4c6c1ff114697ef` |
 
 ## Provenance
 

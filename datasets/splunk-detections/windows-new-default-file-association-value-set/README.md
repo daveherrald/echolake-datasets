@@ -36,7 +36,7 @@ The following analytic detects registry changes to the default file association 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.001/txtfile_reg/sysmon.log) | `sha256:1404cf2c976187dedd699c009d64a95ec09966d176ae940956ce0645c88f2806` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1546.001/txtfile_reg/sysmon.log) | `sha256:1404cf2c976187dedd699c009d64a95ec09966d176ae940956ce0645c88f2806` |
 
 ## Provenance
 

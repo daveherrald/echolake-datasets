@@ -31,7 +31,7 @@ The following analytic identifies a suspicious modification of the Windows regis
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/warzone_rat/maxconnectionperserver/registry_event.log) | `sha256:d4f30cc1ec0dec0af7cd1d505a540ac406088090213ef22206ed9fba0d36218b` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/warzone_rat/maxconnectionperserver/registry_event.log) | `sha256:d4f30cc1ec0dec0af7cd1d505a540ac406088090213ef22206ed9fba0d36218b` |
 
 ## Provenance
 

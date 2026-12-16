@@ -31,7 +31,7 @@ The following analytic detects the upload of a new container image to AWS Elasti
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_container_upload/aws_ecr_container_upload.json) | `sha256:50e8726582a8e3a893ad9825e0b48b0c594d2766593949244fd36c1052ad171d` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_container_upload/aws_ecr_container_upload.json) | `sha256:50e8726582a8e3a893ad9825e0b48b0c594d2766593949244fd36c1052ad171d` |
 
 ## Provenance
 

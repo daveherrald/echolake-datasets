@@ -31,7 +31,7 @@ The following analytic detects when the "risk-based step-up consent" security se
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| O365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/o365_disable_blockconsent_for_riskapps/o365_disable_blockconsent_for_riskapps.log) | `sha256:38f565b683e63d66de110e6c99623d47e865ed52860a3e6dc5d788eb4e4d3c4e` |
+| O365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/o365_disable_blockconsent_for_riskapps/o365_disable_blockconsent_for_riskapps.log) | `sha256:38f565b683e63d66de110e6c99623d47e865ed52860a3e6dc5d788eb4e4d3c4e` |
 
 ## Provenance
 

@@ -35,7 +35,7 @@ The following analytic detects the unusual invocation of the Windows Console Hos
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1564.003/headless/4688_conhost_headless.log) | `sha256:7e329e1817d5fbd70f755cf9f41760ffb0c4a17fab72614b4b3d541aa0830487` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1564.003/headless/4688_conhost_headless.log) | `sha256:7e329e1817d5fbd70f755cf9f41760ffb0c4a17fab72614b4b3d541aa0830487` |
 
 ## Provenance
 

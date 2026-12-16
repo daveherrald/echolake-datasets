@@ -33,7 +33,7 @@ as AMOS stealer was seen using this pattern in order to check if the host is a V
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| osquery | `osquery:results` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.002/amos_stealer/amos_stealer.log) | `sha256:7f35270f16a81ac348de41c253f409a0ce8120eb2bef1d60d6e128b04922b3f5` |
+| osquery | `osquery:results` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.002/amos_stealer/amos_stealer.log) | `sha256:7f35270f16a81ac348de41c253f409a0ce8120eb2bef1d60d6e128b04922b3f5` |
 
 ## Provenance
 

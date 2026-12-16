@@ -33,7 +33,7 @@ The following analytic identifies the use of cleartext protocols that risk leaki
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/connection_event/connection_events.log) | `sha256:37e737d87c4e8396396f3a69621c127bd943eb733036deb7abaa5a5a7276371d` |
+| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/connection_event/connection_events.log) | `sha256:37e737d87c4e8396396f3a69621c127bd943eb733036deb7abaa5a5a7276371d` |
 
 ## Provenance
 

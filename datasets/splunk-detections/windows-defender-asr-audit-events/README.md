@@ -37,7 +37,7 @@ This detection searches for Windows Defender ASR audit events. ASR is a feature 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Microsoft-Windows-Windows Defender/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/defender/asr_audit.log) | `sha256:22bdb374cb93709e6c6641a4e73ce46645b08f59677f5a04378e0405a2896b23` |
+| WinEventLog:Microsoft-Windows-Windows Defender/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/defender/asr_audit.log) | `sha256:22bdb374cb93709e6c6641a4e73ce46645b08f59677f5a04378e0405a2896b23` |
 
 ## Provenance
 

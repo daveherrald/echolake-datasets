@@ -31,8 +31,8 @@ The following analytic detects the execution of the `Get-DomainGroupMember` cmdl
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-powershell-xml-powerview.log) | `sha256:d858d3007de6f0ead16c0d8e9dfa2bacf4874400292140babc4db8cd93b71f73` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-xml.log) | `sha256:456108abe874528e59c1775cce5850729986225b4351690c3bb304e28c5682c6` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-powershell-xml-powerview.log) | `sha256:d858d3007de6f0ead16c0d8e9dfa2bacf4874400292140babc4db8cd93b71f73` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1069.002/AD_discovery/windows-xml.log) | `sha256:456108abe874528e59c1775cce5850729986225b4351690c3bb304e28c5682c6` |
 
 ## Provenance
 

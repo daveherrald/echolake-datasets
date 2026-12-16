@@ -33,7 +33,7 @@ The following analytic identifies a successful single-factor authentication even
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| gws:reports:login | `gws:reports:login` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/gcp_single_factor_auth/gws_login.log) | `sha256:904f9822a9bc726d5e3be035c8fc55dd60cc4a6de8b3a0d39f16496d205fdcc6` |
+| gws:reports:login | `gws:reports:login` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/gcp_single_factor_auth/gws_login.log) | `sha256:904f9822a9bc726d5e3be035c8fc55dd60cc4a6de8b3a0d39f16496d205fdcc6` |
 
 ## Provenance
 

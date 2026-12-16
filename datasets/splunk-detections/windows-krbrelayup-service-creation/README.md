@@ -32,7 +32,7 @@ The following analytic detects the creation of a service with the default name "
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1543.003/windows_krbrelayup_service_creation/windows-xml.log) | `sha256:9e13bad9bf4516f4b96f4db6c97d7eb5a2f3581686f126028ac3cc6fa7f792d1` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1543.003/windows_krbrelayup_service_creation/windows-xml.log) | `sha256:9e13bad9bf4516f4b96f4db6c97d7eb5a2f3581686f126028ac3cc6fa7f792d1` |
 
 ## Provenance
 

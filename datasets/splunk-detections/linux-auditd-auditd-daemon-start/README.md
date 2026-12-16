@@ -31,7 +31,7 @@ The following analytic detects the (re)initialization of the Linux audit daemon 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.012/auditd_daemon_type/linux_auditd_daemon.log) | `sha256:711ee340179d64281c7d018b1aea954b17d68bfc4baf557adb0c39d6996de4c6` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.012/auditd_daemon_type/linux_auditd_daemon.log) | `sha256:711ee340179d64281c7d018b1aea954b17d68bfc4baf557adb0c39d6996de4c6` |
 
 ## Provenance
 

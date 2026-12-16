@@ -38,7 +38,7 @@ standards and reduces the risk of credential-based attacks.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| duo | `cisco:duo:administrator` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_bypass_code/cisco_duo_activity.json) | `sha256:858d3cfb2f5ad7dfb9f02b8fa37c60a8bb8b923a26a2d15082991d02ac0d2189` |
+| duo | `cisco:duo:administrator` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_bypass_code/cisco_duo_activity.json) | `sha256:858d3cfb2f5ad7dfb9f02b8fa37c60a8bb8b923a26a2d15082991d02ac0d2189` |
 
 ## Provenance
 

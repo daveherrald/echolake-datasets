@@ -33,7 +33,7 @@ The following analytic identifies the use of the w32tm.exe utility with the /str
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/dcrat/dcrat_delay_execution/sysmon.log) | `sha256:5b0ef47a054421cfb1628485f145640362ed51ff85754abea13a75966689e54f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/dcrat/dcrat_delay_execution/sysmon.log) | `sha256:5b0ef47a054421cfb1628485f145640362ed51ff85754abea13a75966689e54f` |
 
 ## Provenance
 

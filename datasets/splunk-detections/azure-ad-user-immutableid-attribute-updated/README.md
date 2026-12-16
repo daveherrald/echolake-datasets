@@ -32,7 +32,7 @@ The following analytic identifies the modification of the SourceAnchor (Immutabl
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/azure_ad_set_immutableid/azure-audit.log) | `sha256:0d94384457988341c6be23cb71385b75ee04f93cfab5360c03d13ee4141351f6` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/azure_ad_set_immutableid/azure-audit.log) | `sha256:0d94384457988341c6be23cb71385b75ee04f93cfab5360c03d13ee4141351f6` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects potential data exfiltration using plain HTTP POST
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| stream | `stream:http` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1048.003/plain_exfil_data/stream_http_events.log) | `sha256:35d41a7aceedac9aac08b0ca011a65254963310a9a588dff21c4d9323cdac91d` |
+| stream | `stream:http` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1048.003/plain_exfil_data/stream_http_events.log) | `sha256:35d41a7aceedac9aac08b0ca011a65254963310a9a588dff21c4d9323cdac91d` |
 
 ## Provenance
 

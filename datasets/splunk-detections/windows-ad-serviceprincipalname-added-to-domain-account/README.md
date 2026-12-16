@@ -32,7 +32,7 @@ The following analytic detects the addition of a Service Principal Name (SPN) to
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/service_principal_name_added/windows-security.log) | `sha256:e4bb944fefe4df3227e273737b96a4ec45a9b14a7ee1d3a2aca0bc8b7297e7a7` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098/service_principal_name_added/windows-security.log) | `sha256:e4bb944fefe4df3227e273737b96a4ec45a9b14a7ee1d3a2aca0bc8b7297e7a7` |
 
 ## Provenance
 

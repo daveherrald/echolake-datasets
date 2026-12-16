@@ -51,7 +51,7 @@ The following analytic detects the execution of tasks registered in Windows Task
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-TaskScheduler/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/winevent_windows_task_scheduler_event_action_started/windows-xml.log) | `sha256:cc3a1fce686c0502eef25c4cae4e1732c2cf59478238bf147404f0195b482fbf` |
+| XmlWinEventLog:Microsoft-Windows-TaskScheduler/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.005/winevent_windows_task_scheduler_event_action_started/windows-xml.log) | `sha256:cc3a1fce686c0502eef25c4cae4e1732c2cf59478238bf147404f0195b482fbf` |
 
 ## Provenance
 

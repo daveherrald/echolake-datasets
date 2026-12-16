@@ -35,7 +35,7 @@ The following analytic identifies `Wsmprovhost.exe` spawning a LOLBAS execution 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.006/lateral_movement_lolbas/windows-sysmon.log) | `sha256:9f1c677780ef9b423033b9c4b9d97a914c3bf1eada80a30c21834e8aba42ce81` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.006/lateral_movement_lolbas/windows-sysmon.log) | `sha256:9f1c677780ef9b423033b9c4b9d97a914c3bf1eada80a30c21834e8aba42ce81` |
 
 ## Provenance
 

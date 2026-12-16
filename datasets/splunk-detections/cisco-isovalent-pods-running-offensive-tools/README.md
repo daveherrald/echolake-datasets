@@ -31,7 +31,7 @@ The following analytic detects execution of known offensive tooling from within 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_isovalent/cisco_isovalent.log) | `sha256:2cb7e1ad95df218a8823f7f7d517be3f57ee067716c7efb35edc9bb0e1fa7914` |
+| not_applicable | `cisco:isovalent:processExec` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_isovalent/cisco_isovalent.log) | `sha256:2cb7e1ad95df218a8823f7f7d517be3f57ee067716c7efb35edc9bb0e1fa7914` |
 
 ## Provenance
 

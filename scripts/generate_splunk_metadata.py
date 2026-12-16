@@ -4,13 +4,13 @@
 from __future__ import annotations
 
 import argparse
-import csv
 import hashlib
 import json
 import re
 import subprocess
 import sys
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -26,6 +26,9 @@ CATALOG_PATH = DATA_ROOT / "splunk_catalog.json"
 ATTACK_PATH = DATA_ROOT / "mitre_attack_enterprise_18_1.json"
 UNMAPPED_PATH = DATA_ROOT / "splunk_unmapped_reviews.yaml"
 BOTS_HASHES_PATH = DATA_ROOT / "bots_sha256.json"
+HUGGING_FACE_LOCK_PATH = (
+    REPO_ROOT / "publishing" / "huggingface" / "releases.lock.json"
+)
 LOCK_PATH = SPLUNK_ROOT / "upstream.lock.yaml"
 APACHE_LICENSE_PATH = SPLUNK_ROOT / "LICENSE"
 MITRE_LICENSE_PATH = SPLUNK_ROOT / "MITRE-ATTACK-LICENSE.txt"
@@ -128,6 +131,12 @@ def source_rule_path(dataset_dir: Path, manifest: dict[str, Any]) -> str:
 
 def attack_data_path(uri: str) -> str:
     path = urlparse(uri).path
+    hub_match = re.search(
+        r"/releases/attack-data/[0-9a-f]{40}/(.+)\Z",
+        path,
+    )
+    if hub_match:
+        return re.sub(r"/+", "/", hub_match.group(1)).lstrip("/")
     match = re.search(
         r"/(?:media/)?[Ss]plunk/attack_data/(?:raw/)?(?:refs/heads/)?[^/]+/(.+)\Z",
         path,
@@ -314,8 +323,34 @@ def build_attack_lookup(stix_path: Path, lock: dict[str, Any], used_ids: set[str
     }
 
 
+@lru_cache(maxsize=None)
+def published_release(slug: str) -> dict[str, str] | None:
+    if not HUGGING_FACE_LOCK_PATH.is_file():
+        return None
+    value = json.loads(HUGGING_FACE_LOCK_PATH.read_text(encoding="utf-8"))
+    release = (value.get("releases") or {}).get(slug)
+    if release is None:
+        return None
+    repo_id = release.get("repo_id")
+    commit = release.get("commit")
+    if not isinstance(repo_id, str) or not re.fullmatch(
+        r"[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*",
+        repo_id,
+    ):
+        raise ValueError(f"Invalid Hugging Face repo_id for {slug}")
+    if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise ValueError(f"Invalid Hugging Face commit for {slug}")
+    return {"repo_id": repo_id, "commit": commit}
+
+
 def pinned_attack_uri(revision: str, path: str) -> str:
-    return f"https://media.githubusercontent.com/media/splunk/attack_data/{revision}/{path}"
+    release = published_release("splunk-detections")
+    if release is None:
+        return f"https://media.githubusercontent.com/media/splunk/attack_data/{revision}/{path}"
+    return (
+        f"https://huggingface.co/datasets/{release['repo_id']}/resolve/"
+        f"{release['commit']}/releases/attack-data/{revision}/{path}"
+    )
 
 
 def technique_url(technique_id: str) -> str:
@@ -588,6 +623,20 @@ def family_readme(lock: dict[str, Any], catalog: dict[str, Any]) -> str:
     references = [ref for entry in entries for ref in entry["references"]]
     mapped = sum(bool(entry["mitre_ids"]) for entry in entries)
     unique_paths = len({ref["path"] for ref in references})
+    release = published_release("splunk-detections")
+    distribution = []
+    if release is not None:
+        distribution = [
+            "## Distribution",
+            "",
+            (
+                "Replay payloads are published in the public "
+                f"[EchoLake Splunk Security Content Attack Data repository on Hugging Face]"
+                f"(https://huggingface.co/datasets/{release['repo_id']})."
+            ),
+            "Every manifest pins the full Hub commit and records a SHA-256 checksum. Each Hub release also has a commit-addressed S3 mirror.",
+            "",
+        ]
     return "\n".join(
         [
             "# Splunk Detection Datasets",
@@ -610,6 +659,7 @@ def family_readme(lock: dict[str, Any], catalog: dict[str, Any]) -> str:
             "",
             "The immutable source definitions are recorded in [upstream.lock.yaml](upstream.lock.yaml). Each dataset README links to its pinned rule and sample objects.",
             "",
+            *distribution,
             "## Metadata maintenance",
             "",
             "Check generated manifests and documentation:",
@@ -650,11 +700,36 @@ def expected_bots_manifest(path: Path, bot_hashes: dict[str, str]) -> dict[str, 
         if "echo" in defaults:
             raise ValueError(f"Both defaults.echo and defaults.replay are present in {path}")
         defaults["echo"] = defaults.pop("replay")
+    metadata = data.get("metadata") or {}
+    dataset = str(metadata.get("name") or path.parent.name)
+    version = str(metadata.get("version") or "1.0.0")
+    source_prefix = f"s3://echolake-datasets/native/{dataset}/"
+    release_prefix = f"releases/{dataset}/{version}/"
+    release = published_release("bots")
     for reference in (data.get("files") or {}).get("references") or []:
         uri = str(reference["uri"])
-        checksum = bot_hashes.get(uri)
+        if uri.startswith(source_prefix):
+            relative = uri[len(source_prefix) :]
+            source_uri = uri
+        elif release is not None:
+            expected_hub_prefix = (
+                f"https://huggingface.co/datasets/{release['repo_id']}/resolve/"
+                f"{release['commit']}/{release_prefix}"
+            )
+            if not uri.startswith(expected_hub_prefix):
+                raise ValueError(f"Unsupported BOTS release URI in {path}: {uri}")
+            relative = uri[len(expected_hub_prefix) :]
+            source_uri = source_prefix + relative
+        else:
+            raise ValueError(f"Unsupported BOTS URI in {path}: {uri}")
+        checksum = bot_hashes.get(source_uri)
         if not checksum or not re.fullmatch(r"[0-9a-f]{64}", checksum):
-            raise ValueError(f"Missing BOTS SHA-256 for {uri}")
+            raise ValueError(f"Missing BOTS SHA-256 for {source_uri}")
+        if release is not None:
+            reference["uri"] = (
+                f"https://huggingface.co/datasets/{release['repo_id']}/resolve/"
+                f"{release['commit']}/{release_prefix}{relative}"
+            )
         reference["checksum"] = f"sha256:{checksum}"
     return data
 

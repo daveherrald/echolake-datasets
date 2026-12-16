@@ -34,8 +34,8 @@ The following analytic identifies the provisioning of a new MFA device shortly a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/windows_pw_reset.log) | `sha256:03183e2caa2f1d10061cdbdde206878ba0feeaffb14cc73a324a9d8f19c36c5d` |
-| PINGID | `_json` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/pingid.log) | `sha256:163c609b082050aa5fb9ac9704e46dc14472f77de7db8576789fb7408cfcda68` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/windows_pw_reset.log) | `sha256:03183e2caa2f1d10061cdbdde206878ba0feeaffb14cc73a324a9d8f19c36c5d` |
+| PINGID | `_json` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/pingid.log) | `sha256:163c609b082050aa5fb9ac9704e46dc14472f77de7db8576789fb7408cfcda68` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects a suspicious registry modification that disables 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/ransomware_disable_reg/sysmon.log) | `sha256:a0781f5804e422166b179ac889b4979d406055530077f71b66b4b7020772d5d4` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/ransomware_disable_reg/sysmon.log) | `sha256:a0781f5804e422166b179ac889b4979d406055530077f71b66b4b7020772d5d4` |
 
 ## Provenance
 

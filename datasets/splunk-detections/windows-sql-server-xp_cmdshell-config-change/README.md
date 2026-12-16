@@ -33,7 +33,7 @@ This detection identifies when the xp_cmdshell configuration is modified in SQL 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.001/simulation/windows-application.log) | `sha256:fc55ab528a4fbe7e1df9fa0d09d8569e13dcb680867f6723a4f9632df507ec0a` |
+| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.001/simulation/windows-application.log) | `sha256:fc55ab528a4fbe7e1df9fa0d09d8569e13dcb680867f6723a4f9632df507ec0a` |
 
 ## Provenance
 

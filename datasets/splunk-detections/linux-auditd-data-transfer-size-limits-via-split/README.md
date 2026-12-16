@@ -35,7 +35,7 @@ The following analytic detects suspicious data transfer activities that involve 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1030/linux_auditd_split_b_exec/auditd_execve_split.log) | `sha256:6594f2541ea8143fb7f11b1f38496888f7603d2ba91002a40914d1e4a9977e05` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1030/linux_auditd_split_b_exec/auditd_execve_split.log) | `sha256:6594f2541ea8143fb7f11b1f38496888f7603d2ba91002a40914d1e4a9977e05` |
 
 ## Provenance
 

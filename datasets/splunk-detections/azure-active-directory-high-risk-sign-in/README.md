@@ -32,7 +32,7 @@ The following analytic detects high-risk sign-in attempts against Azure Active D
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/azuread_highrisk/azure-audit.log) | `sha256:5a16a7ce14735550230b2f770f47b6be3b7e9d57cabb95e8cd38b3778698c3aa` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/azuread_highrisk/azure-audit.log) | `sha256:5a16a7ce14735550230b2f770f47b6be3b7e9d57cabb95e8cd38b3778698c3aa` |
 
 ## Provenance
 

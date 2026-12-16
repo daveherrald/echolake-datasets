@@ -31,7 +31,7 @@ The following analytic detects instances where the Windows InstallUtil.exe binar
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon.log) | `sha256:5f751c19cac61fa535293737e741d405f68cd650940e49913613f0b2e7e8e851` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon.log) | `sha256:5f751c19cac61fa535293737e741d405f68cd650940e49913613f0b2e7e8e851` |
 
 ## Provenance
 

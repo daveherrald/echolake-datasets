@@ -32,7 +32,7 @@ This detection identifies changes to the syslog configuration on an ESXi host us
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.003/esxi_syslog_config/esxi_syslog_config.log) | `sha256:699f09e84adb22f488ace9675c06d1ff65e81623425c7d817aeb57e9223e9647` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.003/esxi_syslog_config/esxi_syslog_config.log) | `sha256:699f09e84adb22f488ace9675c06d1ff65e81623425c7d817aeb57e9223e9647` |
 
 ## Provenance
 

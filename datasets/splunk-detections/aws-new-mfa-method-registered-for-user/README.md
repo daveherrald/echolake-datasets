@@ -31,7 +31,7 @@ The following analytic detects the registration of a new Multi-Factor Authentica
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/cloudtrail.json) | `sha256:3947a363443b869c10b890febe58c27a75bd1208b729a35b02e05eb328d97617` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/cloudtrail.json) | `sha256:3947a363443b869c10b890febe58c27a75bd1208b729a35b02e05eb328d97617` |
 
 ## Provenance
 

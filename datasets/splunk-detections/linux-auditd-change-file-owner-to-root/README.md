@@ -34,7 +34,7 @@ The following analytic detects the use of the 'chown' command to change a file o
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.002/linux_auditd_chown_root/auditd_proctitle_chown_root.log) | `sha256:605a6d045c86b3593bb09eb1371cf99a91b8d4428ce167c272e4cff585f44b83` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.002/linux_auditd_chown_root/auditd_proctitle_chown_root.log) | `sha256:605a6d045c86b3593bb09eb1371cf99a91b8d4428ce167c272e4cff585f44b83` |
 
 ## Provenance
 

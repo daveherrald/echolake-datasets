@@ -34,7 +34,7 @@ The following analytic detects attempts to stop a service on Linux systems. It l
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_service_stop/linux_auditd_service_stop.log) | `sha256:2694c3bd995ba0c49f3e0a92b5988411a5b7439442288a3d22730d77e24fe2be` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_service_stop/linux_auditd_service_stop.log) | `sha256:2694c3bd995ba0c49f3e0a92b5988411a5b7439442288a3d22730d77e24fe2be` |
 
 ## Provenance
 

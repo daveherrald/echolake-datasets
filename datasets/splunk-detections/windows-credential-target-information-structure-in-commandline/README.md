@@ -36,7 +36,7 @@ Detects DNS-based Kerberos coercion attacks where adversaries inject marshaled c
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1071.004/kerberos_coercion/sysmon.log) | `sha256:a2a1993d49ed6dc9be332d000d82a2162658315bcdce3eaedb59f180ad13538a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1071.004/kerberos_coercion/sysmon.log) | `sha256:a2a1993d49ed6dc9be332d000d82a2162658315bcdce3eaedb59f180ad13538a` |
 
 ## Provenance
 

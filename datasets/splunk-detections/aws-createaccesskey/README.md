@@ -31,7 +31,7 @@ The following analytic identifies the creation of AWS IAM access keys by a user 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_createaccesskey/aws_cloudtrail_events.json) | `sha256:88c3aadd3cd9afc4db25fecd488b7eced3b1e0160f1f20592c043b327e853a8e` |
+| aws_cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/aws_createaccesskey/aws_cloudtrail_events.json) | `sha256:88c3aadd3cd9afc4db25fecd488b7eced3b1e0160f1f20592c043b327e853a8e` |
 
 ## Provenance
 

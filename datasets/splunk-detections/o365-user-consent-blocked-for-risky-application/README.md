@@ -31,7 +31,7 @@ The following analytic identifies instances where Office 365 has blocked a user'
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/o365_user_consent_blocked/o365_user_consent_blocked.log) | `sha256:514b26b4d42f751aad42275bc8508dd53566c7db2820dfaa126743b24bf43554` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/o365_user_consent_blocked/o365_user_consent_blocked.log) | `sha256:514b26b4d42f751aad42275bc8508dd53566c7db2820dfaa126743b24bf43554` |
 
 ## Provenance
 

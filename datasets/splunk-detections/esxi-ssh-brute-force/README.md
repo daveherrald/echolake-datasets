@@ -33,7 +33,7 @@ This detection identifies signs of SSH brute-force attacks by monitoring for a h
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110/esxi_ssh_brute_force/esxi_ssh_brute_force.log) | `sha256:19f8cb2e6f07b840f59333038e4c9ebf358104e8088be0c85497c711dab78e22` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110/esxi_ssh_brute_force/esxi_ssh_brute_force.log) | `sha256:19f8cb2e6f07b840f59333038e4c9ebf358104e8088be0c85497c711dab78e22` |
 
 ## Provenance
 

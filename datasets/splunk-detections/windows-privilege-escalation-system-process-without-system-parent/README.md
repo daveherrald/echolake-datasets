@@ -34,7 +34,7 @@ The following analytic detects any system integrity level process spawned by a n
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/windows_escalation_behavior/windows_escalation_behavior_sysmon.log) | `sha256:888defe1a65bbb87861535b7b84a511b0d464bcdfabeb88e3938f94434aa9437` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1068/windows_escalation_behavior/windows_escalation_behavior_sysmon.log) | `sha256:888defe1a65bbb87861535b7b84a511b0d464bcdfabeb88e3938f94434aa9437` |
 
 ## Provenance
 

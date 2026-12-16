@@ -32,7 +32,7 @@ The following analytic identifies HTTP POST requests to the Spring Cloud Functio
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| stream:http | `stream:http` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/all_functionrouter_http_streams.log) | `sha256:05f201bc81c3f58ed21491ad6a3893dde22197691c6b54c8696342d29fa1261b` |
+| stream:http | `stream:http` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/all_functionrouter_http_streams.log) | `sha256:05f201bc81c3f58ed21491ad6a3893dde22197691c6b54c8696342d29fa1261b` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ This detection identifies rapid-fire POST request attacks where an attacker send
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/request_smuggling/nginx_request_smuggling.log) | `sha256:6d30db9a56755a4961ca33e22ff47f3984de3682373c4c1b05da1b9facfbcede` |
+| nginx:plus:kv | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/request_smuggling/nginx_request_smuggling.log) | `sha256:6d30db9a56755a4961ca33e22ff47f3984de3682373c4c1b05da1b9facfbcede` |
 
 ## Provenance
 

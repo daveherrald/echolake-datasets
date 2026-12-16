@@ -32,7 +32,7 @@ The following analytic identifies a genuine Domain Controller (DC) promotion eve
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1207/dc_promo/windows-security-xml.log) | `sha256:65f515fa315dbcc05bdbf48be9cd7b0c384c912f56b2e2037046bdb16d621636` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1207/dc_promo/windows-security-xml.log) | `sha256:65f515fa315dbcc05bdbf48be9cd7b0c384c912f56b2e2037046bdb16d621636` |
 
 ## Provenance
 

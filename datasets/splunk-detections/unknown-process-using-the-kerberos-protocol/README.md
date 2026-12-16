@@ -32,8 +32,8 @@ The following analytic identifies a non-lsass.exe process making an outbound con
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Security | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/rubeus/windows-security.log) | `sha256:fd55bcef20bb0a5d9fd297fa7a5b37b4cb59fed9803efd21fa12eacfb01e1dc7` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/rubeus/windows-sysmon.log) | `sha256:b1003a978e3b60902f51e64d1a4559bb4375f93a0af336cde830e1980cc6e3dc` |
+| WinEventLog:Security | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/rubeus/windows-security.log) | `sha256:fd55bcef20bb0a5d9fd297fa7a5b37b4cb59fed9803efd21fa12eacfb01e1dc7` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1550/rubeus/windows-sysmon.log) | `sha256:b1003a978e3b60902f51e64d1a4559bb4375f93a0af336cde830e1980cc6e3dc` |
 
 ## Provenance
 

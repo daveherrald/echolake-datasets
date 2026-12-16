@@ -37,7 +37,7 @@ If confirmed malicious, this behavior is highly indicative of a successful infec
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/lumma_stealer/lumma_stealer_events.log) | `sha256:94f3acbdeb98527184106eb4546cfeebfca3e9f807932faade314181ad16ff0a` |
+| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/lumma_stealer/lumma_stealer_events.log) | `sha256:94f3acbdeb98527184106eb4546cfeebfca3e9f807932faade314181ad16ff0a` |
 
 ## Provenance
 

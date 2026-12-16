@@ -37,7 +37,7 @@ After changing the extension of all encrypted files to a new one, Prestige ranso
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/prestige_ransomware/sysmon.log) | `sha256:ae83b90c36ecb96cd81c449d225962f36ca4771a3c8a518ebd63fe4988a0dd86` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/prestige_ransomware/sysmon.log) | `sha256:ae83b90c36ecb96cd81c449d225962f36ca4771a3c8a518ebd63fe4988a0dd86` |
 
 ## Provenance
 

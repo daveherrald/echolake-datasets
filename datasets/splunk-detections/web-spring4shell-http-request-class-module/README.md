@@ -32,7 +32,7 @@ The following analytic detects HTTP requests containing payloads related to the 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| stream:http | `stream:http` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/http_request_body_streams.log) | `sha256:407c47d8bdea43936aa16352f450fe00afc3cfc7f61c4990c6aa60848be8a825` |
+| stream:http | `stream:http` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/spring4shell/http_request_body_streams.log) | `sha256:407c47d8bdea43936aa16352f450fe00afc3cfc7f61c4990c6aa60848be8a825` |
 
 ## Provenance
 

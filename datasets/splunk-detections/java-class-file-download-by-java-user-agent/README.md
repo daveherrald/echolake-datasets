@@ -31,7 +31,7 @@ The following analytic identifies a Java user agent performing a GET request for
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| stream:http | `stream:http` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/java/java.log) | `sha256:a64e5b6c1d91bf571d05e37f6dd514f9bca4923d05a87c460373e505c131fbfa` |
+| stream:http | `stream:http` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/java/java.log) | `sha256:a64e5b6c1d91bf571d05e37f6dd514f9bca4923d05a87c460373e505c131fbfa` |
 
 ## Provenance
 

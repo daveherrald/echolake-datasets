@@ -31,7 +31,7 @@ The following analytic detects CrowdStrike alerts for admin weak password policy
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/admin_weak_password_policy/crowdstrike_weak_password_admin_cleaned.log) | `sha256:b131c12fb88306b5f84a0e54d70ab30f052df2640d015137ef99ab29a1c9a31e` |
+| crowdstrike:identities | `crowdstrike:identities` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/crowdstrike_stream/admin_weak_password_policy/crowdstrike_weak_password_admin_cleaned.log) | `sha256:b131c12fb88306b5f84a0e54d70ab30f052df2640d015137ef99ab29a1c9a31e` |
 
 ## Provenance
 

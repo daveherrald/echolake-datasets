@@ -33,7 +33,7 @@ The following analytic detects the execution of odbcconf.exe with a response fil
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-rsp.log) | `sha256:7a61afd1c025f97f07210d45ab77b9efe7b1885442a7af82df7ceaf0174c6a8f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-rsp.log) | `sha256:7a61afd1c025f97f07210d45ab77b9efe7b1885442a7af82df7ceaf0174c6a8f` |
 
 ## Provenance
 

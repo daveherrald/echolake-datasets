@@ -31,7 +31,7 @@ The following analytic detects the launch of rarely used applications within the
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-AppLocker/MSI and Script | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/applocker/applocker.log) | `sha256:5e494fdf4a51102aaee474dc39b94671970d57349b25d4d3fa606822a79407f4` |
+| XmlWinEventLog:Microsoft-Windows-AppLocker/MSI and Script | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/applocker/applocker.log) | `sha256:5e494fdf4a51102aaee474dc39b94671970d57349b25d4d3fa606822a79407f4` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic detects the execution of the 'rmdir' command with '/s' an
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070/rmdir_delete_files_and_dir/rmdir.log) | `sha256:411c7c804d42e2d82391ec9ae441ccf40a9f8c186012577455213fdcda025181` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070/rmdir_delete_files_and_dir/rmdir.log) | `sha256:411c7c804d42e2d82391ec9ae441ccf40a9f8c186012577455213fdcda025181` |
 
 ## Provenance
 

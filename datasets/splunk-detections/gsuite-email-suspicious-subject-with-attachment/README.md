@@ -31,7 +31,7 @@ The following analytic identifies Gsuite emails with suspicious subjects and att
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_subj/gsuite_susp_subj_attach.log) | `sha256:0108e08ef975afa59405c86b19321a409e303c87516c0c09afe350ba2c81b398` |
+| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_subj/gsuite_susp_subj_attach.log) | `sha256:0108e08ef975afa59405c86b19321a409e303c87516c0c09afe350ba2c81b398` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects BitLockerToGo.exe execution, which has been obser
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218/bitlockertogo/4688_bitlockertogo_windows-security.log) | `sha256:933b1a7a87a09f99a71cd2d53d4a1fd30bbe60b1ceb51849d2b93c0c36c9bbc7` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1218/bitlockertogo/4688_bitlockertogo_windows-security.log) | `sha256:933b1a7a87a09f99a71cd2d53d4a1fd30bbe60b1ceb51849d2b93c0c36c9bbc7` |
 
 ## Provenance
 

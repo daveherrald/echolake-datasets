@@ -33,7 +33,7 @@ The following analytic detects a suspicious process making DNS queries to known,
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1102/njrat_ngrok_connection/ngrok.log) | `sha256:8b8e8e0b926f0e7a3e8775e7e53e1dc16c7a4e4ff18c11cd884b6974721381aa` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1102/njrat_ngrok_connection/ngrok.log) | `sha256:8b8e8e0b926f0e7a3e8775e7e53e1dc16c7a4e4ff18c11cd884b6974721381aa` |
 
 ## Provenance
 

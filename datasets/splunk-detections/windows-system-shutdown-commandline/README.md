@@ -40,7 +40,7 @@ The following analytic identifies the execution of the Windows shutdown command 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/dcrat/shutdown_commandline/sysmon.log) | `sha256:0b32f27661d9b1a972c60a4fe82a5b4a041f49c2a8ac4219e06c9af759d4ce6b` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/dcrat/shutdown_commandline/sysmon.log) | `sha256:0b32f27661d9b1a972c60a4fe82a5b4a041f49c2a8ac4219e06c9af759d4ce6b` |
 
 ## Provenance
 

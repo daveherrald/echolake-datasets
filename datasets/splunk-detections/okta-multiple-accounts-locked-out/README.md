@@ -31,7 +31,7 @@ The following analytic detects multiple Okta accounts being locked out within a 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110/okta_multiple_accounts_lockout/okta_multiple_accounts_lockout.log) | `sha256:7d2c4716df07ec5044ebae5f17fa81d48d3e915343ab337a5aea236e8e8bf330` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110/okta_multiple_accounts_lockout/okta_multiple_accounts_lockout.log) | `sha256:7d2c4716df07ec5044ebae5f17fa81d48d3e915343ab337a5aea236e8e8bf330` |
 
 ## Provenance
 

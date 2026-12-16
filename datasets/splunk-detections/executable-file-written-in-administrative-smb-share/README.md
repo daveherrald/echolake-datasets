@@ -41,7 +41,7 @@ The following analytic detects executable files (.exe or .dll) being written to 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/trickbot/exe_smbshare/windows-xml.log) | `sha256:037d6c5491fb157c5f708034461db0dcbe156ed5e551cd82c98c9e28c2769090` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/trickbot/exe_smbshare/windows-xml.log) | `sha256:037d6c5491fb157c5f708034461db0dcbe156ed5e551cd82c98c9e28c2769090` |
 
 ## Provenance
 

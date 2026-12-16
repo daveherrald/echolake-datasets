@@ -32,7 +32,7 @@ The following analytic identifies the addition of a new federated domain in an O
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_new_federated_domain_added/o365_add_federated_domain.log) | `sha256:869657dfd6c84e3760c6e95d3c81a3160c3127143a76999835398abc6be9c820` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.003/o365_new_federated_domain_added/o365_add_federated_domain.log) | `sha256:869657dfd6c84e3760c6e95d3c81a3160c3127143a76999835398abc6be9c820` |
 
 ## Provenance
 

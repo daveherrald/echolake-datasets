@@ -31,7 +31,7 @@ The following analytic detects potential scanning activities within a Kubernetes
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| kubernetes | `_json` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1046/kubernetes_scanning/kubernetes_scanning.json) | `sha256:c79a28e5b8ce12898af556e09417e01aa929fd11c7a840754ce7ba65eceb13db` |
+| kubernetes | `_json` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1046/kubernetes_scanning/kubernetes_scanning.json) | `sha256:c79a28e5b8ce12898af556e09417e01aa929fd11c7a840754ce7ba65eceb13db` |
 
 ## Provenance
 

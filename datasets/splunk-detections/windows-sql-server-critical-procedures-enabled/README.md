@@ -31,7 +31,7 @@ This detection identifies when critical SQL Server configuration options are mod
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.001/simulation/adhocdq_windows_application.log) | `sha256:6e60c50ae133a338bd8b7dbd0031041d714409fd6093a95adfe3eed98dd78a37` |
+| XmlWinEventLog:Application | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.001/simulation/adhocdq_windows_application.log) | `sha256:6e60c50ae133a338bd8b7dbd0031041d714409fd6093a95adfe3eed98dd78a37` |
 
 ## Provenance
 

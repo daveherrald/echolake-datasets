@@ -40,7 +40,7 @@ The following analytic detects suspicious PowerShell script execution via EventC
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/t1592/pwh_av_recon/windows-powershell-xml.log) | `sha256:d4672a94cc8edf19b869628158a3a4280b7db338ea12f15eb7d90f92d34c7fd2` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/t1592/pwh_av_recon/windows-powershell-xml.log) | `sha256:d4672a94cc8edf19b869628158a3a4280b7db338ea12f15eb7d90f92d34c7fd2` |
 
 ## Provenance
 

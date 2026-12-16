@@ -34,7 +34,7 @@ The following analytic detects suspicious discovery of virtual disk files and di
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1083/linux_auditd_find_virtual_disk/auditd_execve_find_vhd.log) | `sha256:c9563e19e0f5611caf878855d1a0b33cf5d7f08484c5cfe733306e8ff2707387` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1083/linux_auditd_find_virtual_disk/auditd_execve_find_vhd.log) | `sha256:c9563e19e0f5611caf878855d1a0b33cf5d7f08484c5cfe733306e8ff2707387` |
 
 ## Provenance
 

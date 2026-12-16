@@ -32,7 +32,7 @@ The following analytic identifies attempts to access the Remote ShellServlet on 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/confluence/nginx_shellservlet.log) | `sha256:882dfb334bc8c0ec226d0c60938beae8c2b67390c3dd107ec74cae52c2eccd78` |
+| /var/log/nginx/access.log | `nginx:plus:kv` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/confluence/nginx_shellservlet.log) | `sha256:882dfb334bc8c0ec226d0c60938beae8c2b67390c3dd107ec74cae52c2eccd78` |
 
 ## Provenance
 

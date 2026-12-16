@@ -34,7 +34,7 @@ The following analytic detects the suspicious editing of cron jobs in Linux usin
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.003/crontab_edit_parameter/sysmon_linux.log) | `sha256:7adcca8fbccf071c41b030af0b7c4542b9bc70d7eaabf539780a950f69a2cfe4` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053.003/crontab_edit_parameter/sysmon_linux.log) | `sha256:7adcca8fbccf071c41b030af0b7c4542b9bc70d7eaabf539780a950f69a2cfe4` |
 
 ## Provenance
 

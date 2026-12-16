@@ -36,7 +36,7 @@ Such activity might be a strong indicator of exploitation of the aforementioned 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/emerging_threats/react2shell/react2shell_linux.log) | `sha256:52d7ad3faa5e13590da2c8872d9f9ac8d2b3fd645e4a1527fae083a3094f6d1b` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/emerging_threats/react2shell/react2shell_linux.log) | `sha256:52d7ad3faa5e13590da2c8872d9f9ac8d2b3fd645e4a1527fae083a3094f6d1b` |
 
 ## Provenance
 

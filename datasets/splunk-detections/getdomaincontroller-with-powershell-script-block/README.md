@@ -31,7 +31,7 @@ The following analytic detects the execution of the `Get-DomainController` comma
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/getdc.log) | `sha256:19f47bf683f15e43d0bee6c229a22610dd12b6c868c126cb97e96e8a656a400a` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/getdc.log) | `sha256:19f47bf683f15e43d0bee6c229a22610dd12b6c868c126cb97e96e8a656a400a` |
 
 ## Provenance
 

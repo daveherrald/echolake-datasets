@@ -31,7 +31,7 @@ The following analytic detects when the risk-based step-up consent security sett
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure Ad | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/azuread_disable_blockconsent_for_riskapps/azuread_disable_blockconsent_for_riskapps.log) | `sha256:c6e4b73be59d9d930f170c28849534050fe411fe86ec062f2514cd1a505eac0e` |
+| Azure Ad | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562/azuread_disable_blockconsent_for_riskapps/azuread_disable_blockconsent_for_riskapps.log) | `sha256:c6e4b73be59d9d930f170c28849534050fe411fe86ec062f2514cd1a505eac0e` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic detects the creation or modification of Windows Scheduled
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053/valleyrat_schedtask/valleyrat_schedtask.log) | `sha256:04415e7dde9622955cfd0df20ab1e66d0de08e605dd8fb8f53341048f67161f9` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1053/valleyrat_schedtask/valleyrat_schedtask.log) | `sha256:04415e7dde9622955cfd0df20ab1e66d0de08e605dd8fb8f53341048f67161f9` |
 
 ## Provenance
 

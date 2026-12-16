@@ -32,7 +32,7 @@ The following analytic identifies potential server-side template injection attem
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| pan:threat | `pan:threat` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/vmware/vmware_scanning_pan_threat.log) | `sha256:ef88283f3fa3894065a08002053e5db74e4ccf1c39ef46300c15a6c8636df8a8` |
+| pan:threat | `pan:threat` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/vmware/vmware_scanning_pan_threat.log) | `sha256:ef88283f3fa3894065a08002053e5db74e4ccf1c39ef46300c15a6c8636df8a8` |
 
 ## Provenance
 

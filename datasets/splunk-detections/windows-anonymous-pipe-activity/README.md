@@ -36,7 +36,7 @@ The following analytic detects the creation or connection of anonymous pipes for
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1559/anonymous_pipe/anonymouspipe.log) | `sha256:52f733e56634f951983afb6ce25e1205dda7afa4f79b371128751ceae8b2d3a2` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1559/anonymous_pipe/anonymouspipe.log) | `sha256:52f733e56634f951983afb6ce25e1205dda7afa4f79b371128751ceae8b2d3a2` |
 
 ## Provenance
 

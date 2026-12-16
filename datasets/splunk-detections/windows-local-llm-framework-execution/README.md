@@ -36,7 +36,7 @@ If confirmed malicious, this could lead to unauthorized access to sensitive data
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/local_llms/sysmon_local_llms.log) | `sha256:4916f9587730db30bb5228a4b3e7c29ffde1d625f8f9ac830d8783e20b7ebcc8` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/local_llms/sysmon_local_llms.log) | `sha256:4916f9587730db30bb5228a4b3e7c29ffde1d625f8f9ac830d8783e20b7ebcc8` |
 
 ## Provenance
 

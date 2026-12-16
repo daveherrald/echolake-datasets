@@ -32,7 +32,7 @@ The following analytic identifies the execution of Node.js with elevated privile
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/node/sysmon_linux.log) | `sha256:258564f3095d844874fa1ff720f7a5c08f7eac21c1fd5bb0c39296b16ae4c7c6` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/node/sysmon_linux.log) | `sha256:258564f3095d844874fa1ff720f7a5c08f7eac21c1fd5bb0c39296b16ae4c7c6` |
 
 ## Provenance
 

@@ -34,7 +34,7 @@ The following analytic detects the creation of SSH key files in the ~/.ssh/ dire
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.004/ssh_authorized_keys/sysmon_linux.log) | `sha256:54f44dde127ccb048ef43b9e4978e5d17710b30da3b7df45b8a3adaac841bb77` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.004/ssh_authorized_keys/sysmon_linux.log) | `sha256:54f44dde127ccb048ef43b9e4978e5d17710b30da3b7df45b8a3adaac841bb77` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic identifies the assignment of the Application Administrato
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/azure_ad_assign_privileged_role/azure-audit.log) | `sha256:ab75d612bf81678393f1f26d53ae8fe884098ebace05306af8ee2a8d575bfcda` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.003/azure_ad_assign_privileged_role/azure-audit.log) | `sha256:ab75d612bf81678393f1f26d53ae8fe884098ebace05306af8ee2a8d575bfcda` |
 
 ## Provenance
 

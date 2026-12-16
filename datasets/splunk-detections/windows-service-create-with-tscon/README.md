@@ -36,7 +36,7 @@ The following analytic detects potential RDP Hijacking attempts by identifying t
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1563.002/rdphijack/tscon_windows-sysmon.log) | `sha256:8378b41d38011d79df39f53ccf08cd251471d55d35029f97bf8a8037b49c4c3d` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1563.002/rdphijack/tscon_windows-sysmon.log) | `sha256:8378b41d38011d79df39f53ccf08cd251471d55d35029f97bf8a8037b49c4c3d` |
 
 ## Provenance
 

@@ -47,7 +47,7 @@ The following analytic identifies the execution of suspicious processes typicall
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.003/generic_webshell_exploit/generic_webshell_exploit.log) | `sha256:397c2d7a65ecd2cedc6f1e2a1dda3917d9793e3b7ef3b4ede6b0583d568445d1` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1505.003/generic_webshell_exploit/generic_webshell_exploit.log) | `sha256:397c2d7a65ecd2cedc6f1e2a1dda3917d9793e3b7ef3b4ede6b0583d568445d1` |
 
 ## Provenance
 

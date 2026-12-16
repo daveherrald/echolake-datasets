@@ -31,7 +31,7 @@ The following analytic detects modifications to the registry aimed at bypassing 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/uac_bypass/windows-sysmon2.log) | `sha256:cd32f8271438c50abc45a38425a4d04485214a1978cbe9bf58c0c0885368557a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/uac_bypass/windows-sysmon2.log) | `sha256:cd32f8271438c50abc45a38425a4d04485214a1978cbe9bf58c0c0885368557a` |
 
 ## Provenance
 

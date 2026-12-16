@@ -33,7 +33,7 @@ The following analytic detects when a device is the target of numerous NTLM auth
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-NTLM/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/ntlm_bruteforce/ntlm_bruteforce.log) | `sha256:63a209ac79763e9a54a69559d35e33d848b430dbc719c6ca9258409f34c24aea` |
+| XmlWinEventLog:Microsoft-Windows-NTLM/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.003/ntlm_bruteforce/ntlm_bruteforce.log) | `sha256:63a209ac79763e9a54a69559d35e33d848b430dbc719c6ca9258409f34c24aea` |
 
 ## Provenance
 

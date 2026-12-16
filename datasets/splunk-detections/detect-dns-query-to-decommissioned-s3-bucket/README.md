@@ -32,8 +32,8 @@ This detection identifies DNS queries to domains that match previously decommiss
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| cloudtrail | `aws:cloudtrail` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/cloudtrail.json) | `sha256:ef07feb9a4350482e319a4bda9724fd36c452b0e7a19ef8c8dc7dfbf7e5fc38f` |
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/dns.log) | `sha256:f34fa6bcce97ede8a1a65b3f134799b5b850bc1790353e5b19898868b0d29e51` |
+| cloudtrail | `aws:cloudtrail` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/cloudtrail.json) | `sha256:ef07feb9a4350482e319a4bda9724fd36c452b0e7a19ef8c8dc7dfbf7e5fc38f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/decommissioned_buckets/dns.log) | `sha256:f34fa6bcce97ede8a1a65b3f134799b5b850bc1790353e5b19898868b0d29e51` |
 
 ## Provenance
 

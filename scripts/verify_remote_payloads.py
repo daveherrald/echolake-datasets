@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import ssl
 import sys
+import time
 from pathlib import Path
 from typing import Any
 from urllib.request import Request, urlopen
@@ -48,20 +49,36 @@ def load_references(path: Path) -> list[dict[str, Any]]:
     return [item for item in references if isinstance(item, dict)]
 
 
-def verify_reference(uri: str, expected: str, timeout: float) -> tuple[int, str]:
+def verify_reference(
+    uri: str,
+    expected: str,
+    timeout: float,
+    attempts: int = 4,
+) -> tuple[int, str]:
     if not expected.startswith("sha256:"):
         raise ValueError(f"unsupported checksum: {expected!r}")
-    request = Request(uri, headers={"User-Agent": USER_AGENT})
-    digest = hashlib.sha256()
-    size = 0
-    with urlopen(request, timeout=timeout, context=TLS_CONTEXT) as response:
-        while chunk := response.read(CHUNK_SIZE):
-            digest.update(chunk)
-            size += len(chunk)
-    actual = f"sha256:{digest.hexdigest()}"
-    if actual != expected:
-        raise ValueError(f"checksum mismatch: expected {expected}, got {actual}")
-    return size, actual
+    last_error: Exception | None = None
+    for attempt in range(attempts):
+        request = Request(uri, headers={"User-Agent": USER_AGENT})
+        digest = hashlib.sha256()
+        size = 0
+        try:
+            with urlopen(request, timeout=timeout, context=TLS_CONTEXT) as response:
+                while chunk := response.read(CHUNK_SIZE):
+                    digest.update(chunk)
+                    size += len(chunk)
+        except (OSError, TimeoutError) as error:
+            last_error = error
+            if attempt + 1 < attempts:
+                time.sleep(min(2**attempt, 4))
+                continue
+            raise
+        actual = f"sha256:{digest.hexdigest()}"
+        if actual != expected:
+            raise ValueError(f"checksum mismatch: expected {expected}, got {actual}")
+        return size, actual
+    assert last_error is not None
+    raise last_error
 
 
 def parse_args() -> argparse.Namespace:

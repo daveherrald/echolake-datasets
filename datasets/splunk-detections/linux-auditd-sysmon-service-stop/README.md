@@ -34,7 +34,7 @@ The following analytic detects the suspicious sysmon service stop. This behavior
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_sysmon_service_stop/linux_auditd_sysmon_service_stop.log) | `sha256:368123d10bcd09ee1f864df5020523c554c72f572e25c1d215633b0cfd9720ec` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_sysmon_service_stop/linux_auditd_sysmon_service_stop.log) | `sha256:368123d10bcd09ee1f864df5020523c554c72f572e25c1d215633b0cfd9720ec` |
 
 ## Provenance
 

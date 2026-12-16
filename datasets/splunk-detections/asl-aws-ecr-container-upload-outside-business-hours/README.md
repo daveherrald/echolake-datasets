@@ -31,7 +31,7 @@ The following analytic detects the upload of new containers to AWS Elastic Conta
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_container_upload/asl_ocsf_cloudtrail.json) | `sha256:16d2eaf226e564bbc09ec123b1ccbc0a451aef21f1b6e52bc1ce5b90e69892a5` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.003/aws_ecr_container_upload/asl_ocsf_cloudtrail.json) | `sha256:16d2eaf226e564bbc09ec123b1ccbc0a451aef21f1b6e52bc1ce5b90e69892a5` |
 
 ## Provenance
 

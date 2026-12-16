@@ -32,7 +32,7 @@ The following analytic detects when two-factor authentication (2FA) requirements
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| github | `github:cloud:audit` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/github_disable_two_factor_requirement/github.json) | `sha256:fc1f3b20b8b290b411b7e14b9a992001263e110af3e896dbcdc0467f1af1353a` |
+| github | `github:cloud:audit` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/github_disable_two_factor_requirement/github.json) | `sha256:fc1f3b20b8b290b411b7e14b9a992001263e110af3e896dbcdc0467f1af1353a` |
 
 ## Provenance
 

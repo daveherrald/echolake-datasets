@@ -32,8 +32,8 @@ This detection identifies when an Active Directory Group Policy is deleted using
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_deleted/windows-security.log) | `sha256:d061522eef597679ada26b0580687d38e8bede3895f1e975df538b25e0499dec` |
-| ActiveDirectory | `ActiveDirectory` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_deleted/windows-admon.log) | `sha256:9ce24202106e5e1ae492258a5211bbd2a6d961fa91b1b24c746999374bebf8bb` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_deleted/windows-security.log) | `sha256:d061522eef597679ada26b0580687d38e8bede3895f1e975df538b25e0499dec` |
+| ActiveDirectory | `ActiveDirectory` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1484.001/group_policy_deleted/windows-admon.log) | `sha256:9ce24202106e5e1ae492258a5211bbd2a6d961fa91b1b24c746999374bebf8bb` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the presence of any version of the 3CXDesktopApp,
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.002/3CX/3cx_windows-sysmon.log) | `sha256:b477e96a199201c1bbb9c74bbe3993849a37d2c08c37389c6b3551d3856e4c0f` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1195.002/3CX/3cx_windows-sysmon.log) | `sha256:b477e96a199201c1bbb9c74bbe3993849a37d2c08c37389c6b3551d3856e4c0f` |
 
 ## Provenance
 

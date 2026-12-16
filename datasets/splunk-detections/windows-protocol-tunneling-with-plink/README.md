@@ -34,7 +34,7 @@ This analytic detects the use of Plink (including renamed versions like pvhost.e
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/plink/plink-windows-sysmon.log) | `sha256:f91acd093ca3d71aeee3a413362fba9b3d6928f3e759615e02116aeaa4b3aa7c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/plink/plink-windows-sysmon.log) | `sha256:f91acd093ca3d71aeee3a413362fba9b3d6928f3e759615e02116aeaa4b3aa7c` |
 
 ## Provenance
 

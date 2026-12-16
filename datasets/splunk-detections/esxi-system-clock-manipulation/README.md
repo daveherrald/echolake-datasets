@@ -32,7 +32,7 @@ This detection identifies a significant change to the system clock on an ESXi ho
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| vmware:esxlog | `vmw-syslog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070/esxi_system_clock_manipulation/esxi_system_clock_manipulation.log) | `sha256:7cb44861fb8575eb9e3c3176dea650c85f8f670a7156247b7744d65639c5f43c` |
+| vmware:esxlog | `vmw-syslog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1070/esxi_system_clock_manipulation/esxi_system_clock_manipulation.log) | `sha256:7cb44861fb8575eb9e3c3176dea650c85f8f670a7156247b7744d65639c5f43c` |
 
 ## Provenance
 

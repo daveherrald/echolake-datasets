@@ -34,7 +34,7 @@ The following analytic detects the suspicious auditd service stop. This behavior
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_auditd_service_stop/linux_auditd_auditd_service_stop.log) | `sha256:7ee1d10da00560c5e1055f10b1869d6abafd83ad8d0e7bb794c203fff931968c` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1489/linux_auditd_auditd_service_stop/linux_auditd_auditd_service_stop.log) | `sha256:7ee1d10da00560c5e1055f10b1869d6abafd83ad8d0e7bb794c203fff931968c` |
 
 ## Provenance
 

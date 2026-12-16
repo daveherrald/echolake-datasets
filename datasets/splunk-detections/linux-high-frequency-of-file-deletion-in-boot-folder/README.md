@@ -34,7 +34,7 @@ The following analytic detects a high frequency of file deletions in the /boot/ 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/rm_boot_dir/sysmon_linux.log) | `sha256:fcdb695b0184227a23383aa1ff9b515f9641a9c4dad868bb6553cc2c5e8437c5` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/rm_boot_dir/sysmon_linux.log) | `sha256:fcdb695b0184227a23383aa1ff9b515f9641a9c4dad868bb6553cc2c5e8437c5` |
 
 ## Provenance
 

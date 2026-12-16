@@ -33,7 +33,7 @@ The following analytic identifies suspicious PowerShell script execution via Eve
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/win32process.log) | `sha256:e501011a01c92becc4ea2d9aec8dad9196e503bcab8d7c725477fefe9c65140e` |
+| XmlWinEventLog:Microsoft-Windows-PowerShell/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/powershell_script_block_logging/win32process.log) | `sha256:e501011a01c92becc4ea2d9aec8dad9196e503bcab8d7c725477fefe9c65140e` |
 
 ## Provenance
 

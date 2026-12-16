@@ -32,7 +32,7 @@ The following analytic detects the creation of a batch file (.bat) within the Wi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.002/batch_file_in_system32/windows-sysmon.log) | `sha256:d600880b46feede4788b7d1512d97e255a34f0a398af45975d51363627dcf5c5` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204.002/batch_file_in_system32/windows-sysmon.log) | `sha256:d600880b46feede4788b7d1512d97e255a34f0a398af45975d51363627dcf5c5` |
 
 ## Provenance
 

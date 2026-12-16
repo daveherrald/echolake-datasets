@@ -34,7 +34,7 @@ The following analytic detects suspicious use of the `modprobe` command to unloa
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.006/linux_auditd_modprobe_unload_module/auditd_execve_modprobe.log) | `sha256:d9ba18feae86b3b66eb3c7ae048b59d926d6739a0a224c2ee650730b05cbdce8` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1547.006/linux_auditd_modprobe_unload_module/auditd_execve_modprobe.log) | `sha256:d9ba18feae86b3b66eb3c7ae048b59d926d6739a0a224c2ee650730b05cbdce8` |
 
 ## Provenance
 

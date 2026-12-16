@@ -31,7 +31,7 @@ The following analytic is to leverage alerts from Microsoft Defender O365 Incide
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| m365_defender_incident_alerts | `ms365:defender:incident:alerts` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/defender_incident_alerts_single_event.log) | `sha256:e028b39824ef43f6e409cfae8fb776ee79cc7c67c57a5a3387d71b898e4b8b46` |
+| m365_defender_incident_alerts | `ms365:defender:incident:alerts` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/defender_incident_alerts_single_event.log) | `sha256:e028b39824ef43f6e409cfae8fb776ee79cc7c67c57a5a3387d71b898e4b8b46` |
 
 ## Provenance
 

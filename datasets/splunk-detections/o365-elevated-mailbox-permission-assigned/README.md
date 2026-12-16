@@ -31,7 +31,7 @@ The following analytic identifies the assignment of elevated mailbox permissions
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365:management:activity | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/suspicious_rights_delegation/suspicious_rights_delegation.json) | `sha256:e95af16205a3d5448ba47676490a82e32c3bf5eacffb6fb72047b1b3f1c9667f` |
+| o365:management:activity | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1114.002/suspicious_rights_delegation/suspicious_rights_delegation.json) | `sha256:e95af16205a3d5448ba47676490a82e32c3bf5eacffb6fb72047b1b3f1c9667f` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the modification of the Windows registry to disab
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/disable_notif_center/sysmon.log) | `sha256:129168aa1bad3ade79eed4261db3caba65274db6f7fab6764e9e794aa0225c2a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/disable_notif_center/sysmon.log) | `sha256:129168aa1bad3ade79eed4261db3caba65274db6f7fab6764e9e794aa0225c2a` |
 
 ## Provenance
 

@@ -38,7 +38,7 @@ making prompt detection and response essential to maintaining organizational sec
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| duo | `cisco:duo:administrator` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_allow_tampered_devices/cisco_duo_administrator.json) | `sha256:5d4bf93f8c0d7b075f3a9db935dca4ff934ecb9920dafbb1ae4965d1e30c125e` |
+| duo | `cisco:duo:administrator` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_allow_tampered_devices/cisco_duo_administrator.json) | `sha256:5d4bf93f8c0d7b075f3a9db935dca4ff934ecb9920dafbb1ae4965d1e30c125e` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the registration of a new Multi-Factor Authentica
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Azure AD | `azure:monitor:aad` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/azure_ad_new_mfa_method_registered_for_user/azuread.log) | `sha256:89e7ad5f69700243fee54a46e67f80b62fdabd33d479d5bb4b15b290a180b5fc` |
+| Azure AD | `azure:monitor:aad` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556.006/azure_ad_new_mfa_method_registered_for_user/azuread.log) | `sha256:89e7ad5f69700243fee54a46e67f80b62fdabd33d479d5bb4b15b290a180b5fc` |
 
 ## Provenance
 

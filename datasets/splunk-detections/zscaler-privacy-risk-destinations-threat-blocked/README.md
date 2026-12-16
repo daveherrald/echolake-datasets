@@ -31,7 +31,7 @@ The following analytic identifies blocked destinations within a network that are
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| zscaler | `zscalernss-web` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566/zscalar_web_proxy/zscalar_web_proxy.json) | `sha256:b8632cf219976d25cf72293f80dd3929e10ec22b5fdda37028dd0f818551c386` |
+| zscaler | `zscalernss-web` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566/zscalar_web_proxy/zscalar_web_proxy.json) | `sha256:b8632cf219976d25cf72293f80dd3929e10ec22b5fdda37028dd0f818551c386` |
 
 ## Provenance
 

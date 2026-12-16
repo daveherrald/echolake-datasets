@@ -32,7 +32,7 @@ The following analytic identifies multiple failed multi-factor authentication (M
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/okta_multiple_failed_mfa_requests/okta_multiple_failed_mfa_requests.log) | `sha256:b55e45e59d7458c15b42b7392f3fd0f44765c68e1a649850adeddb63e18b7ea1` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/okta_multiple_failed_mfa_requests/okta_multiple_failed_mfa_requests.log) | `sha256:b55e45e59d7458c15b42b7392f3fd0f44765c68e1a649850adeddb63e18b7ea1` |
 
 ## Provenance
 

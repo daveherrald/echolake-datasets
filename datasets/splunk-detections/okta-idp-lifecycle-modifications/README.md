@@ -31,7 +31,7 @@ The following analytic identifies modifications to Okta Identity Provider (IDP) 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/okta_idp/okta.log) | `sha256:68ad23906ec5fdf8a9fa46e259550f5a3662a419011de9bcf5792ee33ee43a6f` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/okta_idp/okta.log) | `sha256:68ad23906ec5fdf8a9fa46e259550f5a3662a419011de9bcf5792ee33ee43a6f` |
 
 ## Provenance
 

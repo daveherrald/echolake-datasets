@@ -39,7 +39,7 @@ before attackers can leverage the weakened controls, thereby reducing the risk a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| duo | `cisco:duo:administrator` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_bypass_2FA_other_countries/cisco_duo_administrator.json) | `sha256:b0ab0169e776928afa361de5d4132ef22d7f576d34282ba4e7b2f50d04e5e6ce` |
+| duo | `cisco:duo:administrator` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_bypass_2FA_other_countries/cisco_duo_administrator.json) | `sha256:b0ab0169e776928afa361de5d4132ef22d7f576d34282ba4e7b2f50d04e5e6ce` |
 
 ## Provenance
 

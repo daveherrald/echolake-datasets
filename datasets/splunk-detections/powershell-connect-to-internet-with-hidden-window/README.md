@@ -39,7 +39,7 @@ The following analytic detects PowerShell commands using the WindowStyle paramet
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/hidden_powershell/windows-sysmon.log) | `sha256:bac9c10fe7ae07c2ede09014c44f92df074055d9764a92cde4161c0c8e19ef96` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/hidden_powershell/windows-sysmon.log) | `sha256:bac9c10fe7ae07c2ede09014c44f92df074055d9764a92cde4161c0c8e19ef96` |
 
 ## Provenance
 

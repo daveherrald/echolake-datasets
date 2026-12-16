@@ -32,7 +32,7 @@ The following analytic detects attempts to exploit CVE-2022-40684, a Fortinet ap
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| pan:threat | `pan:threat` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/fortigate/fortinetcve202240684.log) | `sha256:0859a24067009985ce89e8b721b3641931b82f6937a6fb4720d17faf47f05f87` |
+| pan:threat | `pan:threat` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/fortigate/fortinetcve202240684.log) | `sha256:0859a24067009985ce89e8b721b3641931b82f6937a6fb4720d17faf47f05f87` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ This detection identifies the creation of Remote Desktop Protocol (RDP) bitmap c
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/bmc_creation/bmc_creation.log) | `sha256:02509f46c0827bf20cab033da354191ec78f76f78cee88ab469b800efa816089` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/bmc_creation/bmc_creation.log) | `sha256:02509f46c0827bf20cab033da354191ec78f76f78cee88ab469b800efa816089` |
 
 ## Provenance
 

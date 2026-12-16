@@ -51,7 +51,7 @@ The following analytic detects non-Chrome processes accessing the Chrome "Local 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/chrome_local_state_simulate_access/redline-localstate-smalldata-xml.log) | `sha256:9356476fd380c7bf1844b70849696b75f19917237c8f6eb318742161387ec712` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/chrome_local_state_simulate_access/redline-localstate-smalldata-xml.log) | `sha256:9356476fd380c7bf1844b70849696b75f19917237c8f6eb318742161387ec712` |
 
 ## Provenance
 

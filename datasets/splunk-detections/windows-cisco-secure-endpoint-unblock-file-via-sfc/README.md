@@ -33,7 +33,7 @@ The following analytic detects the use of the sfc.exe utility with the "-unblock
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering.log) | `sha256:f424d7dad8f504aa7c3c73d5b808a5378ec5e7f28f5e4ed3fd1cc93d9e01a9e6` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering.log) | `sha256:f424d7dad8f504aa7c3c73d5b808a5378ec5e7f28f5e4ed3fd1cc93d9e01a9e6` |
 
 ## Provenance
 

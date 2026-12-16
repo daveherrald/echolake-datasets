@@ -36,7 +36,7 @@ The following analytic detects attempts to read LSASS memory, indicative of cred
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon.log) | `sha256:a1905850598f1e943708c3329190e29c6cb046389c1575cb2afd6369b5f269f1` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon.log) | `sha256:a1905850598f1e943708c3329190e29c6cb046389c1575cb2afd6369b5f269f1` |
 
 ## Provenance
 

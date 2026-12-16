@@ -36,7 +36,7 @@ The following analytic detects executions of cmd.exe spawned by processes that a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.003/powershell_spawn_cmd/windows-sysmon.log) | `sha256:ee1f07df0c6c5b9f76cb139bdc5d575a4b50b7e832465b5c3ba9dd5ea5f32cec` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.003/powershell_spawn_cmd/windows-sysmon.log) | `sha256:ee1f07df0c6c5b9f76cb139bdc5d575a4b50b7e832465b5c3ba9dd5ea5f32cec` |
 
 ## Provenance
 

@@ -31,7 +31,7 @@ The following analytic identifies threats detected by Okta ThreatInsight, such a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Okta | `OktaIM2:log` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/okta_threatinsight_threat_detected/okta_threatinsight_threat_detected.log) | `sha256:b2bbe7f52709d78cc8a3c4c4a5d8b71564538d49292533dd2aa4f1c3194bdaed` |
+| Okta | `OktaIM2:log` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078.004/okta_threatinsight_threat_detected/okta_threatinsight_threat_detected.log) | `sha256:b2bbe7f52709d78cc8a3c4c4a5d8b71564538d49292533dd2aa4f1c3194bdaed` |
 
 ## Provenance
 

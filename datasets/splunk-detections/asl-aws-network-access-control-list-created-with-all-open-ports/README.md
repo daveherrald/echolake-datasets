@@ -31,7 +31,7 @@ The following analytic detects the creation of AWS Network Access Control Lists 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.007/aws_create_acl/asl_ocsf_cloudtrail.json) | `sha256:92a98410b1cd2a359e93ab02e89d2a2100e080c1662c79bac54cf0884149f354` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.007/aws_create_acl/asl_ocsf_cloudtrail.json) | `sha256:92a98410b1cd2a359e93ab02e89d2a2100e080c1662c79bac54cf0884149f354` |
 
 ## Provenance
 

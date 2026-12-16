@@ -33,7 +33,7 @@ If confirmed malicious, this behavior could be indicative of a potential exploit
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/react2shell/react2shell.log) | `sha256:01c4370bbcd4261c457fc9d7a8ab907f836eb7918b4e841150c77456cee9806a` |
+| not_applicable | `cisco:sfw:estreamer` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/cisco_secure_firewall_threat_defense/react2shell/react2shell.log) | `sha256:01c4370bbcd4261c457fc9d7a8ab907f836eb7918b4e841150c77456cee9806a` |
 
 ## Provenance
 

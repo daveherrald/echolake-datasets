@@ -35,7 +35,7 @@ The following analytic identifies network traffic directed to the Active Directo
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/soaphound/sysmon_soaphound.log) | `sha256:99d01ead83b5a6d435c25fc101a1886a698ca0880c8da769d6914bbd23a475cc` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/soaphound/sysmon_soaphound.log) | `sha256:99d01ead83b5a6d435c25fc101a1886a698ca0880c8da769d6914bbd23a475cc` |
 
 ## Provenance
 

@@ -32,7 +32,7 @@ The following analytic identifies potential Linux persistence and privilege esca
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| linuxrisk | `stash` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/linux_risk/linuxrisk.log) | `sha256:f60ee8d0931265ea7981f532179f22aa1cba97754964d151171fb308e2721be0` |
+| linuxrisk | `stash` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1548/linux_risk/linuxrisk.log) | `sha256:f60ee8d0931265ea7981f532179f22aa1cba97754964d151171fb308e2721be0` |
 
 ## Provenance
 

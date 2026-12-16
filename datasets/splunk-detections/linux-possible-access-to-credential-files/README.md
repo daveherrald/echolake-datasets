@@ -35,7 +35,7 @@ The following analytic detects attempts to access or dump the contents of /etc/p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.008/copy_file_stdoutpipe/sysmon_linux.log) | `sha256:c18efef784e7754f6fd498900656f7e1969e97d32e23c4bb6488e8df63ba39a6` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1003.008/copy_file_stdoutpipe/sysmon_linux.log) | `sha256:c18efef784e7754f6fd498900656f7e1969e97d32e23c4bb6488e8df63ba39a6` |
 
 ## Provenance
 

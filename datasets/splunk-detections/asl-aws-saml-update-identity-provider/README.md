@@ -31,7 +31,7 @@ The following analytic detects updates to the SAML provider in AWS. It leverages
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| aws_asl | `aws:asl` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/update_saml_provider/asl_ocsf_cloudtrail.json) | `sha256:b49986b2be8a363c5f3835b1d7f0d2de5a3536c7ba4d26ef7f46f5eef6fa2559` |
+| aws_asl | `aws:asl` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1078/update_saml_provider/asl_ocsf_cloudtrail.json) | `sha256:b49986b2be8a363c5f3835b1d7f0d2de5a3536c7ba4d26ef7f46f5eef6fa2559` |
 
 ## Provenance
 

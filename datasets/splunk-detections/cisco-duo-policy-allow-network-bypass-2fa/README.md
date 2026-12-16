@@ -38,7 +38,7 @@ enables SOC analysts to investigate and respond to potentially risky policy modi
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| duo | `cisco:duo:administrator` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_allow_network_bypass_2fa/cisco_duo_administrator.json) | `sha256:9665b55655c437d63bace9e1d299e6664100c87c6e7ef6d4423ca9ccf100062b` |
+| duo | `cisco:duo:administrator` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1556/cisco_duo_policy_allow_network_bypass_2fa/cisco_duo_administrator.json) | `sha256:9665b55655c437d63bace9e1d299e6664100c87c6e7ef6d4423ca9ccf100062b` |
 
 ## Provenance
 

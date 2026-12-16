@@ -31,7 +31,7 @@ The following analytic detects suspicious attachment file extensions in GSuite e
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_attachment_ext/gsuite_gmail_file_ext.log) | `sha256:02ef67f3ef073febe36b16bbd567cc9c494dbc9b57434e052d233dfb83d02505` |
+| http:gsuite | `gsuite:gmail:bigquery` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1566.001/gsuite_susp_attachment_ext/gsuite_gmail_file_ext.log) | `sha256:02ef67f3ef073febe36b16bbd567cc9c494dbc9b57434e052d233dfb83d02505` |
 
 ## Provenance
 

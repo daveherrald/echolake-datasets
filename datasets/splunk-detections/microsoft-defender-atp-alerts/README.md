@@ -31,7 +31,7 @@ The following analytic is to leverage alerts from Microsoft Defender ATP Alerts.
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| ms_defender_atp_alerts | `ms:defender:atp:alerts` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/defender_atp_alerts_single_event.log) | `sha256:f03e447fa624ba875113e5a0184609a99e9c6967527a280438045c14661a00b3` |
+| ms_defender_atp_alerts | `ms:defender:atp:alerts` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/suspicious_behaviour/alerts/defender_atp_alerts_single_event.log) | `sha256:f03e447fa624ba875113e5a0184609a99e9c6967527a280438045c14661a00b3` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects the assignment of the 'full_access_as_app' permis
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365:management:activity | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/o365_full_access_as_app_permission_assigned/o365_full_access_as_app_permission_assigned.log) | `sha256:bc4d95da2b4090786cf1b65b24f2b19b2a9d32c64bf6a6434ad8cf7fb68202ff` |
+| o365:management:activity | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1098.002/o365_full_access_as_app_permission_assigned/o365_full_access_as_app_permission_assigned.log) | `sha256:bc4d95da2b4090786cf1b65b24f2b19b2a9d32c64bf6a6434ad8cf7fb68202ff` |
 
 ## Provenance
 

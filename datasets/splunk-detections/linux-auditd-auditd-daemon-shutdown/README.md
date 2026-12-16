@@ -31,7 +31,7 @@ The following analytic detects the unexpected termination of the Linux Audit dae
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.012/auditd_daemon_end/linux_daemon_end.log) | `sha256:3cdf867e571d67baaa6f88269f524f82dd34c101ceca3939b9e8a10f7d47a2db` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.012/auditd_daemon_end/linux_daemon_end.log) | `sha256:3cdf867e571d67baaa6f88269f524f82dd34c101ceca3939b9e8a10f7d47a2db` |
 
 ## Provenance
 

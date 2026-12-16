@@ -33,7 +33,7 @@ This detection identifies potential exploitation of a critical SQL injection vul
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/suricata_ivanti_epm.log) | `sha256:1a73c2d3c4870399995ca4050026e9e5bd27c254d6a07cf8b711cd5821188c44` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/suricata_ivanti_epm.log) | `sha256:1a73c2d3c4870399995ca4050026e9e5bd27c254d6a07cf8b711cd5821188c44` |
 
 ## Provenance
 

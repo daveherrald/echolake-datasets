@@ -42,7 +42,7 @@ The following analytic detects PowerShell processes initiated with parameters th
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/encoded_powershell/windows-sysmon.log) | `sha256:b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059.001/encoded_powershell/windows-sysmon.log) | `sha256:b9c8438a0d8cd62714a38ed093fc583c3318d1cac768c6513ad40a3b8203fd05` |
 
 ## Provenance
 

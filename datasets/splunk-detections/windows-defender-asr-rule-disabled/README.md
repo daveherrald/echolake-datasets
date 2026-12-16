@@ -31,7 +31,7 @@ The following analytic identifies when a Windows Defender ASR rule disabled even
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Microsoft-Windows-Windows Defender/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/defender/asr_disabled_registry.log) | `sha256:738512f57f34e87ebfe4eeed2985d0a51b808a80d063e695217225f72f8db577` |
+| WinEventLog:Microsoft-Windows-Windows Defender/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1059/defender/asr_disabled_registry.log) | `sha256:738512f57f34e87ebfe4eeed2985d0a51b808a80d063e695217225f72f8db577` |
 
 ## Provenance
 

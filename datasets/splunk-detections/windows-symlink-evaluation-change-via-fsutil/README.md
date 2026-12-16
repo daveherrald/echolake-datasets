@@ -36,7 +36,7 @@ Such changes should be uncommon or even rare in enterprise environments and shou
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/fsutil_symlink_eval/fsutil_symlink_eval.log) | `sha256:055f282a2c4f1396db511c10ed4016241072fcbfb78e8de64f6614601c554109` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1222.001/fsutil_symlink_eval/fsutil_symlink_eval.log) | `sha256:055f282a2c4f1396db511c10ed4016241072fcbfb78e8de64f6614601c554109` |
 
 ## Provenance
 

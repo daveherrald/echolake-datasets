@@ -33,7 +33,7 @@ The following analytic detects an access request on the uninstall registry key. 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/recon_registry/recon-reg-redline-security-xml.log) | `sha256:81e16e2994ba2f9b20e5a1b925626d7d30fbdfa1b045b1253725c7e53b0ab649` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/redline/recon_registry/recon-reg-redline-security-xml.log) | `sha256:81e16e2994ba2f9b20e5a1b925626d7d30fbdfa1b045b1253725c7e53b0ab649` |
 
 ## Provenance
 

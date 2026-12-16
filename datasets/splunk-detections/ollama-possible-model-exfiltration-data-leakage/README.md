@@ -31,7 +31,7 @@ Detects data leakage and exfiltration attempts targeting Ollama model metadata a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| server.log | `ollama:server` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/ollama/server.log) | `sha256:4b147d8d35a897f6e136ed06e5d65e7baa55a9a95407bb0e9d778d5cd91cfa1e` |
+| server.log | `ollama:server` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/ollama/server.log) | `sha256:4b147d8d35a897f6e136ed06e5d65e7baa55a9a95407bb0e9d778d5cd91cfa1e` |
 
 ## Provenance
 

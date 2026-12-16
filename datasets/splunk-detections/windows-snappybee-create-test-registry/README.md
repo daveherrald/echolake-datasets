@@ -33,7 +33,7 @@ The following analytic detects modifications to the Windows registry under `SOFT
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/test_registry/test_reg.log) | `sha256:b4c5fd2eb1533b0cbd2a793c767a858d3493877822701be7944103cd9922ee06` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1112/test_registry/test_reg.log) | `sha256:b4c5fd2eb1533b0cbd2a793c767a858d3493877822701be7944103cd9922ee06` |
 
 ## Provenance
 

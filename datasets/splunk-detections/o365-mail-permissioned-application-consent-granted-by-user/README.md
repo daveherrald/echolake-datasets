@@ -31,7 +31,7 @@ The following analytic identifies instances where a user grants consent to an ap
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| o365 | `o365:management:activity` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/o365_user_consent_mail_permissions/o365_user_consent_mail_permissions.log) | `sha256:10a1faf829525b46b4ae20dac9dabe966b0bdad873f110d2988eac5a0e7d3120` |
+| o365 | `o365:management:activity` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1528/o365_user_consent_mail_permissions/o365_user_consent_mail_permissions.log) | `sha256:10a1faf829525b46b4ae20dac9dabe966b0bdad873f110d2988eac5a0e7d3120` |
 
 ## Provenance
 

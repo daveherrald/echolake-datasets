@@ -32,7 +32,7 @@ This analytic monitors Windows RDP client connection sequence events (EventCode 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| WinEventLog:Microsoft-Windows-TerminalServices-RDPClient/Operational | `WinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1133/rdp/terminalservices-rdpclient.log) | `sha256:1bd473de063470604eab282070e7d8099cd9f862c87ce037e4aeac91a123c445` |
+| WinEventLog:Microsoft-Windows-TerminalServices-RDPClient/Operational | `WinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1133/rdp/terminalservices-rdpclient.log) | `sha256:1bd473de063470604eab282070e7d8099cd9f862c87ce037e4aeac91a123c445` |
 
 ## Provenance
 

@@ -33,7 +33,7 @@ The following analytic detects an excessive number of `sc.exe` processes launche
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/sc_service_start_disabled/windows-sysmon.log) | `sha256:83ae68da1c0adccd5f8b9e8170aef56c815e3a36747b583be13cb93b4f28a38e` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/sc_service_start_disabled/windows-sysmon.log) | `sha256:83ae68da1c0adccd5f8b9e8170aef56c815e3a36747b583be13cb93b4f28a38e` |
 
 ## Provenance
 

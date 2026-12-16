@@ -31,7 +31,7 @@ The following analytic detects the execution of the 'gdrive' tool on a Linux hos
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567/gdrive/gdrive_linux.log) | `sha256:f06508f6810bcfc183393448f973db7185e0059fc1b716e45fe42cd620b9d701` |
+| Syslog:Linux-Sysmon/Operational | `sysmon:linux` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1567/gdrive/gdrive_linux.log) | `sha256:f06508f6810bcfc183393448f973db7185e0059fc1b716e45fe42cd620b9d701` |
 
 ## Provenance
 

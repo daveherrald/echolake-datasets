@@ -31,7 +31,7 @@ The following analytic detects the disablement of security steps in a CircleCI p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| circleci | `circleci` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1554/circle_ci_disable_security_step/circle_ci_disable_security_step.json) | `sha256:05532cf3a48a10002f7e4263750f52fdbbefc89b33a43955a6c229def27f8476` |
+| circleci | `circleci` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1554/circle_ci_disable_security_step/circle_ci_disable_security_step.json) | `sha256:05532cf3a48a10002f7e4263750f52fdbbefc89b33a43955a6c229def27f8476` |
 
 ## Provenance
 

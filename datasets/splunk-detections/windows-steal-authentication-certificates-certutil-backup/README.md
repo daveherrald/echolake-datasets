@@ -34,7 +34,7 @@ The following analytic detects CertUtil.exe performing a backup of the Certifica
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/backupdb_certutil_windows-sysmon.log) | `sha256:91e7f54ade428ec3c845774fe7ca2c8a7d9c479d2c8cb80bd50236c91ba4335c` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1649/atomic_red_team/backupdb_certutil_windows-sysmon.log) | `sha256:91e7f54ade428ec3c845774fe7ca2c8a7d9c479d2c8cb80bd50236c91ba4335c` |
 
 ## Provenance
 

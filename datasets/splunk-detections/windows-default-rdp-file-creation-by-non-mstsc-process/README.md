@@ -31,7 +31,7 @@ This detection monitors the creation or modification of the Default.rdp file by 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/susp_default_rdp_creation/default_rdp_dropped.log) | `sha256:23f802141a9dc33ca819fb13e03f4d3f3a55113dc08ea1b6cc8661432bec7818` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1021.001/susp_default_rdp_creation/default_rdp_dropped.log) | `sha256:23f802141a9dc33ca819fb13e03f4d3f3a55113dc08ea1b6cc8661432bec7818` |
 
 ## Provenance
 

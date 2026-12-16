@@ -43,7 +43,7 @@ The following analytic detects the creation of a Windows Service with a binary p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/windows_service_created_with_suspicious_service_path/windows-xml.log) | `sha256:e53292f778590f2661d8b6874e89590d02587ff14ca632e04a236259e38a679b` |
+| XmlWinEventLog:System | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/windows_service_created_with_suspicious_service_path/windows-xml.log) | `sha256:e53292f778590f2661d8b6874e89590d02587ff14ca632e04a236259e38a679b` |
 
 ## Provenance
 

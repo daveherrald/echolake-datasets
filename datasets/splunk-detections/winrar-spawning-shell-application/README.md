@@ -34,7 +34,7 @@ The following analytic detects the execution of Windows shell processes initiate
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/atomic_red_team/winrar.log) | `sha256:6ceebdfc03242508fa1619086033d558da80afaebb54d240efb2d616de8a537a` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1105/atomic_red_team/winrar.log) | `sha256:6ceebdfc03242508fa1619086033d558da80afaebb54d240efb2d616de8a537a` |
 
 ## Provenance
 

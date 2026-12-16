@@ -34,7 +34,7 @@ The following analytic detects attempts to authenticate using the built-in local
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.004/local_administrator_cred_stuffing/windows-security.log) | `sha256:97bd2372ef82f8d1a3af687e2f2e0ecaca6cab7af077f8fddb7df154643d3d77` |
+| XmlWinEventLog:Security | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1110.004/local_administrator_cred_stuffing/windows-security.log) | `sha256:97bd2372ef82f8d1a3af687e2f2e0ecaca6cab7af077f8fddb7df154643d3d77` |
 
 ## Provenance
 

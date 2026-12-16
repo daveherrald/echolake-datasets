@@ -33,7 +33,7 @@ The following analytic detects the creation of new user accounts on Linux system
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/linux_auditd_add_user/auditd_proctitle_user_add.log) | `sha256:2c8aa9b3b97046d45ef98ff93b569ab7aa7337f28965a2b08c47ab3850b663a1` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1136.001/linux_auditd_add_user/auditd_proctitle_user_add.log) | `sha256:2c8aa9b3b97046d45ef98ff93b569ab7aa7337f28965a2b08c47ab3850b663a1` |
 
 ## Provenance
 

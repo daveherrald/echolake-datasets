@@ -35,7 +35,7 @@ The following analytic detects DNS queries to common Ngrok domains, indicating p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ngrok/windows-sysmon.log) | `sha256:8e53cdfacaae106a1012799db25b07d7b1945f325f5ca5e30a8e1421aa76b974` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1572/ngrok/windows-sysmon.log) | `sha256:8e53cdfacaae106a1012799db25b07d7b1945f325f5ca5e30a8e1421aa76b974` |
 
 ## Provenance
 

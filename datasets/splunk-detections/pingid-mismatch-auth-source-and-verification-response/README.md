@@ -33,7 +33,7 @@ The following analytic identifies discrepancies between the IP address of an aut
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| PINGID | `_json` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/pingid.log) | `sha256:163c609b082050aa5fb9ac9704e46dc14472f77de7db8576789fb7408cfcda68` |
+| PINGID | `_json` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1621/pingid/pingid.log) | `sha256:163c609b082050aa5fb9ac9704e46dc14472f77de7db8576789fb7408cfcda68` |
 
 ## Provenance
 

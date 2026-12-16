@@ -32,7 +32,7 @@ The following analytic detects a process writing the dynwrapx.dll file to disk a
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/remcos/remcos/windows-sysmon.log) | `sha256:89cdffee4d988a574e15af98bcbb36f5c099c71ea6be536b6cab9d54616e6982` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/malware/remcos/remcos/windows-sysmon.log) | `sha256:89cdffee4d988a574e15af98bcbb36f5c099c71ea6be536b6cab9d54616e6982` |
 
 ## Provenance
 

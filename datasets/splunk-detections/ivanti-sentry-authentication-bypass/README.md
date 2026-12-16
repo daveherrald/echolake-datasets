@@ -31,7 +31,7 @@ The following analytic identifies unauthenticated access attempts to the System 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| suricata | `suricata` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/ivanti_sentry_CVE_2023_38035.log) | `sha256:1b139e92de06311bf6b1e3c5a7e40d45d8ac62c855825dd4ad368ae0ff45a244` |
+| suricata | `suricata` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1190/ivanti/ivanti_sentry_CVE_2023_38035.log) | `sha256:1b139e92de06311bf6b1e3c5a7e40d45d8ac62c855825dd4ad368ae0ff45a244` |
 
 ## Provenance
 

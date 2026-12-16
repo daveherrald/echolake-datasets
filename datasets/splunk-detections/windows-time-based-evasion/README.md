@@ -32,7 +32,7 @@ The following analytic detects potentially malicious processes that initiate a p
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1497.003/njrat_ping_delay_before_delete/ping_0.log) | `sha256:256cefcfeec4fc934b198a8f486eff1ad4167184ff4f1dead424e84fa6fefea2` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1497.003/njrat_ping_delay_before_delete/ping_0.log) | `sha256:256cefcfeec4fc934b198a8f486eff1ad4167184ff4f1dead424e84fa6fefea2` |
 
 ## Provenance
 

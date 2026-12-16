@@ -34,7 +34,7 @@ Monitoring these registry changes helps identify potential policy violations or 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1185/disable_chrome_update/disable_chrome_update.log) | `sha256:399a1f134928d5586631f43ff495e9bc8a87c042a4b9f9803b05c825bf1f4899` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1185/disable_chrome_update/disable_chrome_update.log) | `sha256:399a1f134928d5586631f43ff495e9bc8a87c042a4b9f9803b05c825bf1f4899` |
 
 ## Provenance
 

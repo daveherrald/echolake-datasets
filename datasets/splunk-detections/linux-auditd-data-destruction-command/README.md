@@ -33,7 +33,7 @@ The following analytic detects the execution of a Unix shell command designed to
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_auditd_no_preserve_root/auditd_proctitle_rm_rf.log) | `sha256:d8378d294001f47ad1102bb3d6a19f9be2b09c33563d2e8a94eb5c5c4ff420d3` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1485/linux_auditd_no_preserve_root/auditd_proctitle_rm_rf.log) | `sha256:d8378d294001f47ad1102bb3d6a19f9be2b09c33563d2e8a94eb5c5c4ff420d3` |
 
 ## Provenance
 

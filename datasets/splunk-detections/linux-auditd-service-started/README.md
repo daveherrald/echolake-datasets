@@ -34,7 +34,7 @@ The following analytic detects the suspicious service started. This behavior is 
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| auditd | `auditd` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/linux_service_start/auditd_proctitle_service_start.log) | `sha256:c9d8fbd9884d75b4b630bf9f1012765fce5747243f5140eeb7a71d264043d2c3` |
+| auditd | `auditd` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1569.002/linux_service_start/auditd_proctitle_service_start.log) | `sha256:c9d8fbd9884d75b4b630bf9f1012765fce5747243f5140eeb7a71d264043d2c3` |
 
 ## Provenance
 

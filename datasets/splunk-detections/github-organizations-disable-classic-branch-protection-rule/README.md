@@ -32,7 +32,7 @@ The following analytic detects when classic branch protection rules are disabled
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| github | `github:cloud:audit` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/github_disable_classic_branch_protection/github.json) | `sha256:d0b1a765d21b882508379ce1b3c449a6c56e2ec39cf248dd3cbf6be54330fdd5` |
+| github | `github:cloud:audit` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1562.001/github_disable_classic_branch_protection/github.json) | `sha256:d0b1a765d21b882508379ce1b3c449a6c56e2ec39cf248dd3cbf6be54330fdd5` |
 
 ## Provenance
 

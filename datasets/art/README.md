@@ -9,7 +9,7 @@ Each dataset captures the telemetry from a single ART test execution — process
 ## Current package facts
 
 - Datasets: 1,654
-- Bundled Windows Event XML files: 6,953
+- Published Windows Event XML files: 6,953
 - Packaged events: 3,983,202
 - EchoLake schema: `raw`
 - EchoLake sourcetype: `XmlWinEventLog`
@@ -30,6 +30,12 @@ Regenerate them after changing a packaged payload:
 python3 scripts/generate_art_metadata.py --write
 ```
 <!-- END GENERATED ART FACTS -->
+
+Replay payloads are published in the public
+[EchoLake Atomic Red Team repository on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-art).
+Every manifest pins the full Hub commit and records a SHA-256 checksum. The
+original payload files remain in this Git repository during the cutover safety
+period.
 
 ## Structure
 

@@ -34,7 +34,7 @@ The following analytic detects an unusual process execution pattern where a proc
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1036.009/32bit_process_execute_64bit/32bit_spawn_64bit.log) | `sha256:826f2bc1212f2e323b41430c041e2608e02b915d03d061b5bb1cd199d75611a3` |
+| XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | `XmlWinEventLog` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1036.009/32bit_process_execute_64bit/32bit_spawn_64bit.log) | `sha256:826f2bc1212f2e323b41430c041e2608e02b915d03d061b5bb1cd199d75611a3` |
 
 ## Provenance
 

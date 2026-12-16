@@ -31,7 +31,7 @@ The following analytic detects the creation of a DaemonSet in a Kubernetes clust
 
 | Source | Sourcetype | URL | SHA-256 |
 |---|---|---|---|
-| kubernetes | `_json` | [pinned data](https://media.githubusercontent.com/media/splunk/attack_data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204/kubernetes_audit_daemonset_created/kubernetes_audit_daemonset_created.json) | `sha256:ed7b4fc9ab8c5b26db18bd241e413893f2e21e52e34a9259c0123407dcc49895` |
+| kubernetes | `_json` | [pinned data](https://huggingface.co/datasets/daveherrald/echolake-splunk-detections/resolve/2e730e4304b6a7271ef1a4bdcd9dc390fcca91bf/releases/attack-data/f5cea3c0980ca3f3c4c5dafc72330278b35ddbd3/datasets/attack_techniques/T1204/kubernetes_audit_daemonset_created/kubernetes_audit_daemonset_created.json) | `sha256:ed7b4fc9ab8c5b26db18bd241e413893f2e21e52e34a9259c0123407dcc49895` |
 
 ## Provenance
 
