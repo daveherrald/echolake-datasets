@@ -1,5 +1,7 @@
 # Currentis Operation Black Start
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-currentis-operation-black-start/tree/fcaea3c614d7d7b0e9506090b482ad8b1f5e7446/releases/currentis-operation-black-start/2.2.0/data)
+
 A fictional ICS/OT intrusion at the fictional utility **Currentis Energy** (domain `currentis.local`), captured as replayable synthetic security telemetry for detection engineering, threat hunting, and SOC-investigation training. The scenario fuses a 2026-era agentic AI initial-access vector with a classic vendor-account IT-to-OT pivot, and ends not with a bang but with quiet pre-positioning on a wind-farm turbine controller.
 
 Everything here is synthetic, generated in an isolated lab with RFC1918 addressing. **GLACIER DRIFT** is a fictional threat actor modeled on, not attributed to, public reporting. No real organization, vendor, or target is involved.

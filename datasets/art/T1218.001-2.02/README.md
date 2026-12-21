@@ -21,13 +21,13 @@ Payload time range: `2026-03-17T16:46:18.753000Z` through `2026-03-17T16:48:20.7
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/powershell.xml.gz` | PowerShell | 0 | None |
-| `data/security.xml.gz` | Security | 576 | 4688, 4689, 4703 |
-| `data/sysmon.xml.gz` | Sysmon | 53 | 1, 7, 10, 17, 22 |
-| `data/system.xml.gz` | System | 0 | None |
-| `data/taskscheduler.xml.gz` | Task Scheduler | 0 | None |
-| `data/wmi.xml.gz` | WMI | 11 | 5857, 5858 |
-| `data/application.xml.gz` | Application | 8 | 1008, 1013, 1014, 1023, 1027, 1034, 1077 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/powershell.xml.gz) | PowerShell | 0 | None |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/security.xml.gz) | Security | 576 | 4688, 4689, 4703 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/sysmon.xml.gz) | Sysmon | 53 | 1, 7, 10, 17, 22 |
+| [`data/system.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/system.xml.gz) | System | 0 | None |
+| [`data/taskscheduler.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/taskscheduler.xml.gz) | Task Scheduler | 0 | None |
+| [`data/wmi.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/wmi.xml.gz) | WMI | 11 | 5857, 5858 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.001-2.02/3.0.0/data/application.xml.gz) | Application | 8 | 1008, 1013, 1014, 1023, 1027, 1034, 1077 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

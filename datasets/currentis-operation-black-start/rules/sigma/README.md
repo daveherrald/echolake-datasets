@@ -15,7 +15,7 @@ the stages from the beacon is the exercise.
 
 | Rule | Detects | Log | Level | ATT&CK |
 |------|---------|-----|-------|--------|
-| [c2_indicator_outbound](currentis_c2_indicator_outbound.yml) | Any outbound connection to the documented C2 indicator `121.43.243.13` (the threat-intel seed) | [`zeek_conn`](../../data/zeek_conn.jsonl.gz) | medium | [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1041](https://attack.mitre.org/techniques/T1041/) |
+| [c2_indicator_outbound](currentis_c2_indicator_outbound.yml) | Any outbound connection to the documented C2 indicator `121.43.243.13` (the threat-intel seed) | [`zeek_conn`](https://huggingface.co/datasets/daveherrald/echolake-currentis-operation-black-start/resolve/fcaea3c614d7d7b0e9506090b482ad8b1f5e7446/releases/currentis-operation-black-start/2.2.0/data/zeek_conn.jsonl.gz) | medium | [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1041](https://attack.mitre.org/techniques/T1041/) |
 
 ## Verification
 

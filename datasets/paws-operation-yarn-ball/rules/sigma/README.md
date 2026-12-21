@@ -17,7 +17,7 @@ capture attributes it to a Python service on PAWS-DC01.
 
 | Rule | Detects | Log | Level | ATT&CK |
 |------|---------|-----|-------|--------|
-| [defender_exclusion_temp_and_patch](paws_defender_exclusion_temp_and_patch.yml) | The `Add-MpPreference` script block excluding `C:\Windows\Temp` and `patch-kb5041234.exe` from Defender | [`powershell.xml.gz`](../../data/powershell.xml.gz) (script block logging) | high | [T1685](https://attack.mitre.org/techniques/T1685/) |
+| [defender_exclusion_temp_and_patch](paws_defender_exclusion_temp_and_patch.yml) | The `Add-MpPreference` script block excluding `C:\Windows\Temp` and `patch-kb5041234.exe` from Defender | [`powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-paws-operation-yarn-ball/resolve/e0aaf1d3056854cc960ea27ff24e05b9c7d0f962/releases/paws-operation-yarn-ball/1.1.0/data/powershell.xml.gz) (script block logging) | high | [T1685](https://attack.mitre.org/techniques/T1685/) |
 
 ## Verification
 

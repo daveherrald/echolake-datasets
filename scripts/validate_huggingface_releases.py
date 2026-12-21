@@ -33,10 +33,44 @@ def load_lock() -> dict[str, Any]:
     return value
 
 
+def inventory(directory: Path, release: dict[str, str]) -> dict[str, str]:
+    metadata = json.loads((directory / "release.json").read_text(encoding="utf-8"))
+    if metadata["repo_id"] != release["repo_id"] or metadata["release_tag"] != release["tag"]:
+        raise ValueError(f"release identity differs in {directory}")
+    records = metadata["files"]
+    expected = {item["path_in_repo"]: "sha256:" + item["sha256"] for item in records}
+    if not expected or len(expected) != len(records) or len(records) != metadata["file_count"]:
+        raise ValueError(f"duplicate paths or incorrect file count in {directory}")
+    if sum(item["bytes"] for item in records) != metadata["total_bytes"]:
+        raise ValueError(f"incorrect total bytes in {directory}")
+    sums = (directory / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
+    if sorted(sums) != sorted(f"{item['sha256']}  {item['path_in_repo']}" for item in records):
+        raise ValueError(f"SHA256SUMS disagrees with release.json in {directory}")
+    return expected
+
+
+def check_docs(directory: Path, urls: set[str]) -> None:
+    folders = {url.replace("/resolve/", "/tree/").rsplit("/", 1)[0] for url in urls}
+    for path in (directory / "README.md", directory / "rules/sigma/README.md"):
+        if not path.exists():
+            continue
+        links = set(re.findall(r"\]\(([^)\n]+)\)", path.read_text(encoding="utf-8")))
+        for link in links:
+            if ("/resolve/" in link or link.endswith(".gz")) and link not in urls:
+                raise ValueError(f"stale download link in {path}: {link}")
+        if path.parent == directory and directory.parent.name == "datasets":
+            if not folders.issubset(links):
+                raise ValueError(f"missing pinned Hugging Face folder in {path}")
+        if path.parent == directory and directory.parent.name == "art" and not urls <= links:
+            raise ValueError(f"missing ART downloads in {path}")
+
+
 def main() -> int:
     try:
         lock = load_lock()
         pairs: dict[tuple[str, str], str] = {}
+        inventories = {}
+        seen = set()
         for slug, release in lock["releases"].items():
             if not isinstance(release, dict):
                 raise ValueError(f"release lock entry is not a mapping: {slug}")
@@ -64,25 +98,7 @@ def main() -> int:
             pairs[pair] = slug
 
             publishing = REPOSITORY_ROOT / "publishing" / "huggingface" / slug
-            release_path = publishing / "release.json"
-            sums_path = publishing / "SHA256SUMS"
-            if release_path.exists() != sums_path.exists():
-                raise ValueError(f"partial publishing metadata for {slug}")
-            if release_path.exists():
-                metadata = json.loads(release_path.read_text(encoding="utf-8"))
-                if metadata.get("repo_id") != repo_id:
-                    raise ValueError(f"publishing repo_id differs for {slug}")
-                file_count = metadata.get("file_count")
-                if not isinstance(file_count, int) or file_count < 1:
-                    raise ValueError(f"invalid publishing file_count for {slug}")
-                sum_count = sum(
-                    bool(line.strip())
-                    for line in sums_path.read_text(encoding="utf-8").splitlines()
-                )
-                if sum_count != file_count:
-                    raise ValueError(
-                        f"SHA256SUMS count differs for {slug}: {sum_count} != {file_count}"
-                    )
+            inventories[pair] = inventory(publishing, release)
 
         used: Counter[tuple[str, str]] = Counter()
         for manifest_path in sorted((REPOSITORY_ROOT / "datasets").rglob("dataset.yaml")):
@@ -90,14 +106,15 @@ def main() -> int:
             if not isinstance(manifest, dict):
                 raise ValueError(f"manifest is not a mapping: {manifest_path}")
             references = (manifest.get("files") or {}).get("references") or []
+            urls = set()
             for index, reference in enumerate(references):
                 if not isinstance(reference, dict):
-                    continue
+                    raise ValueError(f"invalid reference in {manifest_path}")
                 uri = reference.get("uri")
                 if not isinstance(uri, str) or not uri.startswith(
                     "https://huggingface.co/datasets/"
                 ):
-                    continue
+                    raise ValueError(f"expected Hugging Face reference in {manifest_path}: {uri}")
                 match = URL_PATTERN.fullmatch(uri)
                 if not match:
                     raise ValueError(
@@ -114,7 +131,18 @@ def main() -> int:
                         f"Hub reference is absent from release lock in {manifest_path}: "
                         f"{pair[0]} at {pair[1]}"
                     )
+                target = match.group("path")
+                if inventories[pair].get(target) != checksum:
+                    raise ValueError(f"unknown path or checksum mismatch in {manifest_path}: {uri}")
+                seen.add((pair, target))
+                urls.add(uri)
                 used[pair] += 1
+            if urls:
+                check_docs(manifest_path.parent, urls)
+
+        missing = {(pair, path) for pair, items in inventories.items() for path in items} - seen
+        if missing:
+            raise ValueError(f"{len(missing)} unreferenced release files, including {min(missing)}")
 
         unused = [slug for pair, slug in pairs.items() if not used[pair]]
         if unused:
@@ -124,7 +152,7 @@ def main() -> int:
             f"{len(pairs):,} locked releases."
         )
         return 0
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, yaml.YAMLError) as error:
+    except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError) as error:
         print(f"ERROR {error}", file=sys.stderr)
         return 1
 

@@ -21,13 +21,13 @@ Payload time range: `2026-03-14T23:01:13.605000Z` through `2026-03-14T23:03:08.4
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/powershell.xml.gz` | PowerShell | 158 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
-| `data/security.xml.gz` | Security | 1,771 | 4624, 4625, 4627, 4634, 4648, 4672, 4688, 4689, 4696, 4703, 4826, 6416, 6417 |
-| `data/sysmon.xml.gz` | Sysmon | 385 | 1, 3, 4, 7, 10, 11, 12, 13, 17, 22 |
-| `data/system.xml.gz` | System | 84 | 1, 6, 12, 14, 15, 16, 18, 20, 24, 25, 27, 32, 37, 55, 98, 111, 112, 113, 132, 135, 153, 172, 238, 1025, 1282, 6005, 6009, 6013, 6155, 6156, 7026, 8013, 16962, 16977, 16983, 16993, 50036, 50103, 51046 |
-| `data/wmi.xml.gz` | WMI | 24 | 5857, 5858, 5859, 5860, 5861 |
-| `data/application.xml.gz` | Application | 68 | 1, 86, 900, 902, 1003, 1008, 1013, 1014, 1023, 1027, 1034, 1037, 1040, 1066, 1077, 1531, 1704, 4625, 5615, 5617, 16384, 16394 |
-| `data/taskscheduler.xml.gz` | Task Scheduler | 71 | 100, 102, 103, 110, 118, 129, 140, 200, 201, 202, 325, 400, 700 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/powershell.xml.gz) | PowerShell | 158 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/security.xml.gz) | Security | 1,771 | 4624, 4625, 4627, 4634, 4648, 4672, 4688, 4689, 4696, 4703, 4826, 6416, 6417 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/sysmon.xml.gz) | Sysmon | 385 | 1, 3, 4, 7, 10, 11, 12, 13, 17, 22 |
+| [`data/system.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/system.xml.gz) | System | 84 | 1, 6, 12, 14, 15, 16, 18, 20, 24, 25, 27, 32, 37, 55, 98, 111, 112, 113, 132, 135, 153, 172, 238, 1025, 1282, 6005, 6009, 6013, 6155, 6156, 7026, 8013, 16962, 16977, 16983, 16993, 50036, 50103, 51046 |
+| [`data/wmi.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/wmi.xml.gz) | WMI | 24 | 5857, 5858, 5859, 5860, 5861 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/application.xml.gz) | Application | 68 | 1, 86, 900, 902, 1003, 1008, 1013, 1014, 1023, 1027, 1034, 1037, 1040, 1066, 1077, 1531, 1704, 4625, 5615, 5617, 16384, 16394 |
+| [`data/taskscheduler.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1020-2.02/3.0.0/data/taskscheduler.xml.gz) | Task Scheduler | 71 | 100, 102, 103, 110, 118, 129, 140, 200, 201, 202, 325, 400, 700 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

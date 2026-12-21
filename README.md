@@ -1,6 +1,6 @@
 # EchoLake Datasets
 
-Curated security datasets for detection engineering, threat hunting, and security research.
+Curated security datasets for EchoLake. [Browse the replay files on Hugging Face](https://huggingface.co/datasets?author=daveherrald&search=echolake) or use the catalog below for individual releases.
 
 ## Datasets
 

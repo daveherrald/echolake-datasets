@@ -10,7 +10,7 @@ passes `sigma check`, and converts to Splunk, Loki, and Lucene (see
 
 | Rule | Detects | Log | Level | ATT&CK |
 |------|---------|-----|-------|--------|
-| [github_leaked_ssh_key_alert](cloudexfil_github_leaked_ssh_key_alert.yml) | GitHub secret scanning raising an alert for a pushed SSH private key | [`github_audit`](../../data/github_audit.jsonl.gz) | high | [T1552.004](https://attack.mitre.org/techniques/T1552/004/) |
+| [github_leaked_ssh_key_alert](cloudexfil_github_leaked_ssh_key_alert.yml) | GitHub secret scanning raising an alert for a pushed SSH private key | [`github_audit`](https://huggingface.co/datasets/daveherrald/echolake-cloud-data-exfiltration/resolve/2f4146a8ceb6a3da3068ab344519c622be216ab4/releases/cloud-data-exfiltration/1.1.1/data/github_audit.jsonl.gz) | high | [T1552.004](https://attack.mitre.org/techniques/T1552/004/) |
 
 The remaining stages of the chain (the SSH use of the leaked key, the IMDS
 credential theft, the training-bucket reads, the SFTP pull, the VPC egress) are

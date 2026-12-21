@@ -21,11 +21,11 @@ Payload time range: `2026-03-13T18:23:44.010000Z` through `2026-03-13T18:23:49.6
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/sysmon.xml.gz` | Sysmon | 42 | 1, 7, 10, 11, 13, 17 |
-| `data/security.xml.gz` | Security | 66 | 4688, 4689, 4703 |
-| `data/powershell.xml.gz` | PowerShell | 2,947 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
-| `data/application.xml.gz` | Application | 9 | 1, 16384 |
-| `data/taskscheduler.xml.gz` | Task Scheduler | 1 | 140 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1059.001-7/3.0.0/data/sysmon.xml.gz) | Sysmon | 42 | 1, 7, 10, 11, 13, 17 |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1059.001-7/3.0.0/data/security.xml.gz) | Security | 66 | 4688, 4689, 4703 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1059.001-7/3.0.0/data/powershell.xml.gz) | PowerShell | 2,947 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1059.001-7/3.0.0/data/application.xml.gz) | Application | 9 | 1, 16384 |
+| [`data/taskscheduler.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1059.001-7/3.0.0/data/taskscheduler.xml.gz) | Task Scheduler | 1 | 140 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

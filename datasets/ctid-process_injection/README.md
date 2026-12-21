@@ -1,5 +1,7 @@
 # ctid-process_injection: Process Injection
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-ctid-micro-emulations/tree/65eef7b9e41f1fbae5cb3a53aa9ad38b11fda948/releases/ctid-process_injection/1.0.0/data)
+
 **MITRE ATT&CK:** [T1055](https://attack.mitre.org/techniques/T1055) Process Injection, [T1055.002](https://attack.mitre.org/techniques/T1055/002) Portable Executable Injection
 **Tactics:** defense-evasion, privilege-escalation
 

@@ -1,5 +1,7 @@
 # ctid-log_clearing: Clear Windows Event Logs
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-ctid-micro-emulations/tree/65eef7b9e41f1fbae5cb3a53aa9ad38b11fda948/releases/ctid-log_clearing/1.0.0/data)
+
 **MITRE ATT&CK:** [T1070.001](https://attack.mitre.org/techniques/T1070/001) Clear Windows Event Logs
 **Tactics:** defense-evasion
 
