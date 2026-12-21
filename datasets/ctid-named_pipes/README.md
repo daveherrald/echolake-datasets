@@ -1,5 +1,7 @@
 # ctid-named_pipes: Named Pipes
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-ctid-micro-emulations/tree/65eef7b9e41f1fbae5cb3a53aa9ad38b11fda948/releases/ctid-named_pipes/1.0.0/data)
+
 **MITRE ATT&CK:** [T1559](https://attack.mitre.org/techniques/T1559) Inter-Process Communication
 **Tactics:** execution
 

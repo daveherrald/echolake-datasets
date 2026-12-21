@@ -1,5 +1,7 @@
 # Cloud Data Exfiltration
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-cloud-data-exfiltration/tree/2f4146a8ceb6a3da3068ab344519c622be216ab4/releases/cloud-data-exfiltration/1.1.1/data)
+
 A developer pushes an SSH private key to GitHub. Five minutes later, someone else uses that key to log into the developer's EC2 host, steals the instance role's credentials from the metadata service, and takes a bucket of ML training data over SFTP. The developer closes the secret-scanning alert and pushes a fix, and neither step revokes anything. This dataset holds the telemetry for all of it, plus three days of the account's ordinary background, as replayable logs for detection engineering, threat hunting and SOC investigation training.
 
 The scenario is built around one judgment: is the secret-scanning alert closed, or is the incident? Answering it means following the key from GitHub to the host, and the instance role from the host to CloudTrail.

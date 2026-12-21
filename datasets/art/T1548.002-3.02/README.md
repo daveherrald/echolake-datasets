@@ -21,9 +21,9 @@ Payload time range: `2026-03-17T17:17:06.003000Z` through `2026-03-17T17:17:08.0
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/powershell.xml.gz` | PowerShell | 1,680 | 4103, 4104, 4105, 4106 |
-| `data/security.xml.gz` | Security | 4 | 4688 |
-| `data/sysmon.xml.gz` | Sysmon | 5 | 1, 10 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-3.02/3.0.0/data/powershell.xml.gz) | PowerShell | 1,680 | 4103, 4104, 4105, 4106 |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-3.02/3.0.0/data/security.xml.gz) | Security | 4 | 4688 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-3.02/3.0.0/data/sysmon.xml.gz) | Sysmon | 5 | 1, 10 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

@@ -356,12 +356,19 @@ def render_readme(dataset_dir: Path, data: dict[str, Any], facts: list[FileFacts
     package_status = art_status.get("package_status")
     status_note = art_status.get("status_note")
 
+    downloads = {
+        local_payload_path(item): item["uri"]
+        for item in data["files"].get("references", [])
+    }
     rows = []
     for fact in facts:
+        label = f"`{fact.path}`"
+        if fact.path in downloads:
+            label = f"[{label}]({downloads[fact.path]})"
         channel = CHANNELS[fact.channel]["category"]
         event_ids = ", ".join(str(value) for value in fact.event_ids) or "None"
         rows.append(
-            f"| `{fact.path}` | {md_escape(channel)} | {fact.event_count:,} | {event_ids} |"
+            f"| {label} | {md_escape(channel)} | {fact.event_count:,} | {event_ids} |"
         )
 
     if time_range:

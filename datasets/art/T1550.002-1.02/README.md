@@ -21,10 +21,10 @@ Payload time range: `2026-03-17T17:17:55.003000Z` through `2026-03-17T17:17:57.8
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/application.xml.gz` | Application | 2 | 1 |
-| `data/powershell.xml.gz` | PowerShell | 1,051 | 4103, 4104, 4105, 4106 |
-| `data/security.xml.gz` | Security | 3 | 4688 |
-| `data/sysmon.xml.gz` | Sysmon | 3 | 1, 10 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1550.002-1.02/3.0.0/data/application.xml.gz) | Application | 2 | 1 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1550.002-1.02/3.0.0/data/powershell.xml.gz) | PowerShell | 1,051 | 4103, 4104, 4105, 4106 |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1550.002-1.02/3.0.0/data/security.xml.gz) | Security | 3 | 4688 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1550.002-1.02/3.0.0/data/sysmon.xml.gz) | Sysmon | 3 | 1, 10 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

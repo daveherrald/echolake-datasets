@@ -21,12 +21,12 @@ Payload time range: `2026-03-17T17:15:38.472000Z` through `2026-03-17T17:15:49.9
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/application.xml.gz` | Application | 1 | 16394 |
-| `data/powershell.xml.gz` | PowerShell | 0 | None |
-| `data/security.xml.gz` | Security | 141 | 4624, 4627, 4672, 4688, 4689, 4703 |
-| `data/sysmon.xml.gz` | Sysmon | 19 | 1, 7, 10, 11, 13, 17, 22 |
-| `data/taskscheduler.xml.gz` | Task Scheduler | 8 | 100, 102, 129, 140, 200, 201 |
-| `data/wmi.xml.gz` | WMI | 1 | 5857 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/application.xml.gz) | Application | 1 | 16394 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/powershell.xml.gz) | PowerShell | 0 | None |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/security.xml.gz) | Security | 141 | 4624, 4627, 4672, 4688, 4689, 4703 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/sysmon.xml.gz) | Sysmon | 19 | 1, 7, 10, 11, 13, 17, 22 |
+| [`data/taskscheduler.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/taskscheduler.xml.gz) | Task Scheduler | 8 | 100, 102, 129, 140, 200, 201 |
+| [`data/wmi.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1548.002-19.02/3.0.0/data/wmi.xml.gz) | WMI | 1 | 5857 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

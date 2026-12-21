@@ -146,17 +146,40 @@ def manifest_paths(config: ReleaseConfig) -> list[Path]:
 
 def collect(config: ReleaseConfig) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
+    lock_path = PUBLISHING_ROOT / "releases.lock.json"
+    releases = json.loads(lock_path.read_text())["releases"] if lock_path.exists() else {}
+    locked = releases.get(config.slug)
     for manifest in manifest_paths(config):
         authored = yaml.safe_load(manifest.read_text(encoding="utf-8")) or {}
         metadata = authored.get("metadata") or {}
         dataset_name = str(metadata.get("name") or manifest.parent.name)
         dataset_version = str(metadata.get("version") or "1.0.0")
-        bundled = (authored.get("files") or {}).get("bundled") or []
-        for item in bundled:
-            relative_payload = Path(str(item["path"]))
+        files = authored["files"]
+        bundled = files.get("bundled") or []
+        references = files.get("references") or []
+        if bool(bundled) == bool(references):
+            raise ValueError(f"expected one payload layout in {manifest}")
+        for item in bundled or references:
+            if references:
+                if not locked or locked["repo_id"] != config.repo_id:
+                    raise ValueError(f"missing matching lock for {manifest}")
+                prefix = (
+                    f"https://huggingface.co/datasets/{config.repo_id}/resolve/"
+                    f"{locked['commit']}/releases/{dataset_name}/{dataset_version}/"
+                )
+                if not item["uri"].startswith(prefix):
+                    raise ValueError(f"unexpected release URL in {manifest}")
+                relative_payload = Path(item["uri"][len(prefix):])
+            else:
+                relative_payload = Path(item["path"])
+            if relative_payload.is_absolute() or ".." in relative_payload.parts:
+                raise ValueError(f"invalid payload path in {manifest}")
             source = manifest.parent / relative_payload
             if not source.is_file():
-                raise ValueError(f"missing bundled payload: {source}")
+                raise ValueError(f"missing source payload: {source}")
+            digest = sha256(source)
+            if references and item.get("checksum") != f"sha256:{digest}":
+                raise ValueError(f"source checksum mismatch: {source}")
             path_in_repo = (
                 Path("releases")
                 / dataset_name
@@ -171,14 +194,14 @@ def collect(config: ReleaseConfig) -> list[dict[str, Any]]:
                     "source": source.relative_to(REPOSITORY_ROOT).as_posix(),
                     "authored_path": relative_payload.as_posix(),
                     "path_in_repo": path_in_repo,
-                    "sha256": sha256(source),
+                    "sha256": digest,
                     "bytes": source.stat().st_size,
                     "event_count": item.get("event_count"),
                     "sourcetype": item.get("sourcetype"),
                 }
             )
     if not records:
-        raise ValueError(f"no bundled payloads found for {config.slug}")
+        raise ValueError(f"no payloads found for {config.slug}")
     return records
 
 
@@ -257,6 +280,12 @@ def build(config: ReleaseConfig) -> None:
         "total_bytes": sum(record["bytes"] for record in records),
         "files": records,
     }
+    if (publishing / "release.json").exists():
+        previous = load_release(config)
+        if previous["release_tag"] == config.release_tag:
+            release["generated"] = previous["generated"]
+            if previous != release:
+                raise ValueError("release contents changed, assign a new release tag")
     readme = card(config, records)
     sums = "".join(
         f"{record['sha256']}  {record['path_in_repo']}\n" for record in records
@@ -318,6 +347,21 @@ def transformed_manifest(
     commit: str,
 ) -> str:
     text = path.read_text(encoding="utf-8")
+    references = yaml.safe_load(text)["files"].get("references") or []
+    if references:
+        if len(references) != len(records):
+            raise ValueError(f"reference count mismatch in {path}")
+        prefix = f"https://huggingface.co/datasets/{repo_id}/resolve/"
+        for ref, record in zip(references, records):
+            uri = ref["uri"]
+            revision, _, target = uri.removeprefix(prefix).partition("/")
+            if (not uri.startswith(prefix) or not COMMIT_PATTERN.fullmatch(revision)
+                    or target != record["path_in_repo"]
+                    or ref["checksum"] != "sha256:" + record["sha256"]
+                    or text.count(uri) != 1):
+                raise ValueError(f"unexpected release reference in {path}")
+            text = text.replace(uri, f"{prefix}{commit}/{target}")
+        return text
     lines = text.splitlines(keepends=True)
     files_index = next(
         (index for index, line in enumerate(lines) if line.rstrip() == "files:"),

@@ -1,5 +1,7 @@
 # PAWS Operation Yarn Ball: Scripted Intrusion Prelude
 
+[Browse replay files on Hugging Face](https://huggingface.co/datasets/daveherrald/echolake-paws-operation-yarn-ball/tree/e0aaf1d3056854cc960ea27ff24e05b9c7d0f962/releases/paws-operation-yarn-ball/1.1.0/data)
+
 This package is a March 18, 2026 capture from the Pawsitive Vibes Windows Active Directory lab. It contains background host and network activity across seven PAWS systems plus a short scripted intrusion prelude on PAWS-WS02.
 
 The stable dataset identifier remains `paws-operation-yarn-ball`. Version 1.1.0 narrows the public description and ATT&CK coverage to behavior supported by the bundled telemetry.
@@ -23,7 +25,7 @@ An Attack Flow covering only the evidenced prelude is attached (`attack_flow.jso
 
 ## Capture summary
 
-- **1,295,883 replayable events** across 12 bundled sources.
+- **1,295,883 replayable events** across 12 sources hosted on Hugging Face.
 - **Capture window:** 2026-03-18 00:00:00 through 14:48:57 UTC.
 - **Windows hosts:** PAWS-DC01, PAWS-EXEC01, PAWS-IT01, and PAWS-WS01 through PAWS-WS04.
 - **Windows telemetry:** Sysmon, Security, PowerShell, WMI, Task Scheduler, System, and Application logs.

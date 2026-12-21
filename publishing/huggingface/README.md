@@ -25,8 +25,10 @@ one immutable commit. EchoLake manifests pin the commit itself, so moving a tag
 or updating `main` cannot change replayed bytes. Every reference also records a
 SHA-256 checksum.
 
-S3 mirrors use immutable commit-addressed prefixes. Bucket-wide S3 Versioning is
-separate from this layout and is not required to identify a release.
+Each Hub commit has a separate S3 prefix. Anyone with sufficient permissions
+can still overwrite or delete objects at that prefix. The bucket has neither
+S3 Versioning nor Object Lock enabled. Verify the mirror against the release
+checksums before restoring files.
 
 ## Native files and Parquet
 

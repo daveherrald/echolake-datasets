@@ -21,13 +21,13 @@ Payload time range: `2026-03-13T23:28:10.602000Z` through `2026-03-13T23:30:16.9
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/sysmon.xml.gz` | Sysmon | 99 | 1, 3, 7, 10, 11, 13, 17, 22 |
-| `data/security.xml.gz` | Security | 558 | 4624, 4627, 4672, 4688, 4689, 4703 |
-| `data/powershell.xml.gz` | PowerShell | 171,305 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
-| `data/system.xml.gz` | System | 5 | 113, 10016, 10121, 10148 |
-| `data/application.xml.gz` | Application | 105 | 0, 1, 15, 900, 1003, 1008, 1013, 1014, 1023, 1027, 1034, 1077, 16384, 16394 |
-| `data/wmi.xml.gz` | WMI | 2 | 5857, 5860 |
-| `data/taskscheduler.xml.gz` | Task Scheduler | 5 | 140 |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/sysmon.xml.gz) | Sysmon | 99 | 1, 3, 7, 10, 11, 13, 17, 22 |
+| [`data/security.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/security.xml.gz) | Security | 558 | 4624, 4627, 4672, 4688, 4689, 4703 |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/powershell.xml.gz) | PowerShell | 171,305 | 4100, 4103, 4104, 4105, 4106, 40961, 40962, 53504 |
+| [`data/system.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/system.xml.gz) | System | 5 | 113, 10016, 10121, 10148 |
+| [`data/application.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/application.xml.gz) | Application | 105 | 0, 1, 15, 900, 1003, 1008, 1013, 1014, 1023, 1027, 1034, 1077, 16384, 16394 |
+| [`data/wmi.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/wmi.xml.gz) | WMI | 2 | 5857, 5860 |
+| [`data/taskscheduler.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1539-4/3.0.0/data/taskscheduler.xml.gz) | Task Scheduler | 5 | 140 |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 

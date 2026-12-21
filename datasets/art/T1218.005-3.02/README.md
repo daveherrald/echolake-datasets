@@ -23,8 +23,8 @@ Payload time range: Not available because the package contains no events. The ma
 
 | File | Channel | Events | Event IDs |
 |---|---|---:|---|
-| `data/powershell.xml.gz` | PowerShell | 0 | None |
-| `data/sysmon.xml.gz` | Sysmon | 0 | None |
+| [`data/powershell.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.005-3.02/3.0.1/data/powershell.xml.gz) | PowerShell | 0 | None |
+| [`data/sysmon.xml.gz`](https://huggingface.co/datasets/daveherrald/echolake-art/resolve/c9ea88b3e8daaf503b06eae8d1a07e6236e82b31/releases/art-T1218.005-3.02/3.0.1/data/sysmon.xml.gz) | Sysmon | 0 | None |
 
 All payloads use gzip-compressed native Windows Event XML, the `raw` EchoLake schema, and the `XmlWinEventLog` sourcetype.
 
